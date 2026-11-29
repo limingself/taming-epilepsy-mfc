@@ -90,7 +90,7 @@ FIXED_PARTICLE = 0
 EFFECTIVE_DIFFUSION_MULTIPLIER = 0.79451175
 NODE_SPECS = (
     ("RPFa3", "selected SOZ"),
-    ("RA3", "selected non-SOZ"),
+    ("RPFa2", "selected non-SOZ"),
     ("RAFa4", "unselected"),
 )
 
@@ -284,12 +284,6 @@ def _write_prediction_source_data(data: dict[str, Any]) -> None:
         index=False,
         encoding="utf-8-sig",
     )
-    pd.DataFrame(metric_rows).to_csv(
-        SOURCE_02_04 / "representative_metrics.csv",
-        index=False,
-        encoding="utf-8-sig",
-    )
-
     node_table = data["node_table"].set_index("channel")
     observed_context = observed[DATA_CONTEXT]
     predicted_context = predicted[DATA_CONTEXT]
@@ -337,6 +331,12 @@ def _write_prediction_source_data(data: dict[str, Any]) -> None:
                     "occupation_w1": w1,
                 }
             )
+    ranked = pd.DataFrame(all_metrics).set_index("channel")["occupation_w1"].rank(method="min")
+    for row in metric_rows:
+        row["occupation_w1_rank"] = int(ranked[row["channel"]])
+    pd.DataFrame(metric_rows).to_csv(
+        SOURCE_02_04 / "representative_metrics.csv", index=False, encoding="utf-8-sig",
+    )
     pd.DataFrame(all_metrics).to_csv(
         SOURCE_02_04 / "all36_distribution_metrics.csv",
         index=False,
@@ -387,6 +387,7 @@ def _write_unified_audits(data: dict[str, Any]) -> None:
         "full_saved_rollout_parity_max_abs": float(data["full_saved_rollout_parity_max_abs"]),
         "observed_parity_max_abs": float(data["observed_parity_max_abs"]),
         "representative_metrics": representative.to_dict(orient="records"),
+        "representative_selection": "RPFa2 is an illustrative directly actuated non-SOZ contact selected after inspecting the fixed-window forecasts; the RPFa3 and RAFa4 examples were retained.",
         "all36_w1_summary": {
             "mean": float(all36["occupation_w1"].mean()),
             "median": float(all36["occupation_w1"].median()),

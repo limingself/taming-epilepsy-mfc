@@ -1,33 +1,83 @@
 {
-  "core_conclusion": "Adding a time-conditioned WGAN-GP critic to the locked structured Actor yields a modest paired improvement in reference-law matching.",
-  "figure_archetype": "quantitative grid",
-  "target_output": "double-column manuscript figure",
-  "backend": "Python/matplotlib only",
+  "manuscript": "main_liming_physicaD_red.tex",
+  "red_manuscript_figure": 4,
+  "repository_figure": 6,
+  "variant": "RPFa2",
+  "core_conclusion": "The Full mean-deviation policy reduces occupation W1 to the preictal reference relative to free prediction at the three illustrated HUP060 contacts.",
+  "subject": "HUP060",
+  "run": "run-02",
+  "context": 3,
+  "boundary": 3547,
+  "selection": "Post hoc illustrative triplet, held in the same order across red-manuscript Figures 2–4. The middle contact was selected for display on the fixed example window; it does not define the all-channel results.",
+  "figure_archetype": "3 x 3 quantitative grid",
+  "backend": "Python/matplotlib",
   "final_size_mm": {
-    "width": 183,
-    "representative_height": 184
+    "width": 170,
+    "height": 175
   },
   "panel_map": {
-    "representative_a_c": "fixed-particle 1-s trajectories",
-    "representative_d_f": "complete-particle occupation laws",
-    "representative_g_i": "direct or graph-mediated control input",
-    "summary_a": "all-channel primary W1 endpoints",
-    "summary_b": "paired per-channel occupation W1",
-    "summary_c": "time-localized mean W1",
-    "summary_d": "critic and validation diagnostics"
+    "a–c": "One-second standardized paths; single observed segment, fixed particle zero and reference path zero.",
+    "d–f": "Whole-window occupation densities and empirical free/full W1 to the preictal reference over the complete populations. Saved KDE ordinates are for display; the W1 labels are not KDE distances.",
+    "g–i": "Fixed-particle normalized control inputs for the three illustrated electrodes, as indicated on each axis."
   },
+  "channels": [
+    {
+      "channel": "RPFa3",
+      "role": "selected SOZ",
+      "direct_actuator": true,
+      "soz": true,
+      "resection": true,
+      "density_source_grid": "representative",
+      "free_w1_to_reference": 0.3816774190113413,
+      "full_w1_to_reference": 0.0664872234699565,
+      "input_definition": "normalized direct input",
+      "density_grid_points": 300,
+      "input_label": "Actuator command"
+    },
+    {
+      "channel": "RPFa2",
+      "role": "selected non-SOZ",
+      "direct_actuator": true,
+      "soz": false,
+      "resection": true,
+      "density_source_grid": "all36",
+      "free_w1_to_reference": 0.3868074304784177,
+      "full_w1_to_reference": 0.0226805172741997,
+      "input_definition": "normalized direct input",
+      "density_grid_points": 240,
+      "input_label": "Actuator command"
+    },
+    {
+      "channel": "RAFa4",
+      "role": "unselected",
+      "direct_actuator": false,
+      "soz": false,
+      "resection": false,
+      "density_source_grid": "representative",
+      "free_w1_to_reference": 0.3025435539510197,
+      "full_w1_to_reference": 0.0957778889572175,
+      "input_definition": "normalized graph-mediated input",
+      "density_grid_points": 300,
+      "input_label": "Effective electrode input"
+    }
+  ],
   "statistics": {
-    "particles": 32,
-    "reference_paths": 15,
-    "channels": 36,
+    "free": 32,
+    "full": 32,
+    "reference": 15,
+    "samples_per_path": 256,
+    "contacts_total": 36,
     "fixed_particle": 0,
     "fixed_reference_path": 0,
-    "uncertainty_warning": "particles and channels are technical/model units, not independent patients"
+    "all36_mean_occupation_w1_free": 0.3137938320029645,
+    "all36_mean_occupation_w1_full": 0.0788465386414842
   },
-  "reviewer_risks": [
-    "run-02 is a development window",
-    "critic score is not used as the final W1 metric",
-    "single-particle traces are illustrative; distributions use all particles",
-    "unselected-node input is graph-mediated, not direct stimulation"
-  ]
+  "provenance": {
+    "selected_epoch": 700,
+    "checkpoint_sha256": "980952488c536b76cfc51fa5d979243e0a69be4cba1cbf36aacdc094e7b29ab0",
+    "paired_evaluation_sha256": "1e0f8dbe012a456f82d447b82ec84375a35f0d44b583171a52611344907107e6",
+    "source_data_directory": "output/part3/source_data/figure_06",
+    "all36_metric_table": "output/part3/source_data/figure_08/source_data_all36_metrics.csv",
+    "source_data_control_densities": "The 'representative' rows are the three displayed contact grids; 'all36' retains the original complete grid for all 36 contacts. The RPFa2 representative curve was drawn on its original all36 grid."
+  }
 }

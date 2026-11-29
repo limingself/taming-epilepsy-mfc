@@ -9,7 +9,11 @@ from scipy.stats import gaussian_kde, wasserstein_distance
 from threadpoolctl import threadpool_limits
 
 ARMS = ("state","delay","graph","full")
-CHANNELS = ("RPFa3","RA3","RAFa4")
+CHANNELS = ("RPFa3","RPFa2","RAFa4")
+SELECTION = ("Post hoc display selection: two directly actuated contacts (RPFa3: SOZ; "
+             "RPFa2: non-SOZ, resected) and one unactuated contact (RAFa4). "
+             "All 36 contacts contribute to the aggregate comparisons.")
+SELECTED = "selected_w1.csv"
 METRICS = "fixed_context_ablation_metrics.csv"
 DENSITY = "fixed_context_ablation_density_curves.csv"
 SUMMARY = "unified_ablation_summary.json"
@@ -24,13 +28,22 @@ def digest(p):
 
 def validate(out):
     audit = json.loads((out / SUMMARY).read_text(encoding="utf-8"))
-    for name in (METRICS,DENSITY):
+    if audit["display_channels"] != list(CHANNELS):
+        raise ValueError("Unexpected display channels or order")
+    for name in (METRICS,DENSITY,SELECTED):
         if digest(out/name) != audit["source_sha256"][name]:
             raise ValueError(f"Source Data checksum mismatch: {name}")
     with (out / METRICS).open(encoding="utf-8-sig",newline="") as f:
         rows=list(csv.DictReader(f))
     if len(rows)!=36 or len({r["channel"] for r in rows})!=36:
         raise ValueError("Expected 36 unique contacts")
+    by_channel={r["channel"]:r for r in rows}
+    with (out / SELECTED).open(encoding="utf-8-sig",newline="") as f:
+        if list(csv.DictReader(f)) != [by_channel[ch] for ch in CHANNELS]:
+            raise ValueError("Display table is not the corresponding subset of the 36 contacts")
+    with (out / DENSITY).open(encoding="utf-8-sig",newline="") as f:
+        if [r["channel"] for r in csv.DictReader(f)] != [ch for ch in CHANNELS for _ in range(450)]:
+            raise ValueError("Incorrect displayed KDE channel/grid structure")
     vals=np.array([[float(row[k]) for k in ARMS] for row in rows])
     np.testing.assert_allclose(vals.mean(0),[.177761414905,.144331757228,.158009792705,.109965067826],atol=1e-9,rtol=0)
     np.testing.assert_array_equal((np.diff(vals,axis=1)<0).sum(0),[31,3,27])
@@ -56,6 +69,10 @@ def build(rollouts,out,parity_reference=None):
     scores={k:[wasserstein_distance(obs[:,j],v[:,:,j].ravel()) for j in range(len(contacts))] for k,v in pred.items()}
     with (out / METRICS).open("w",encoding="utf-8",newline="") as f:
         w=csv.writer(f); w.writerow(("channel",*ARMS)); w.writerows(zip(contacts,*scores.values()))
+    with (out / SELECTED).open("w",encoding="utf-8",newline="") as f:
+        w=csv.writer(f); w.writerow(("channel",*ARMS))
+        for ch in CHANNELS:
+            w.writerow((ch,*(scores[k][contacts.index(ch)] for k in ARMS)))
     with (out / DENSITY).open("w",encoding="utf-8",newline="") as f, threadpool_limits(limits=1):
         w=csv.writer(f); w.writerow(("channel","amplitude","observed",*ARMS))
         for channel in CHANNELS:
@@ -76,7 +93,8 @@ def build(rollouts,out,parity_reference=None):
            "mean_occupation_w1":{k:float(np.mean(v)) for k,v in scores.items()},
            "n_improved_vs_previous":{b:int(np.sum(np.array(scores[b])<scores[a])) for a,b in zip(ARMS,ARMS[1:])},
            "full_saved_rollout_parity_max_abs":full_error,
-           "source_sha256":{n:digest(out/n) for n in (METRICS,DENSITY)}}
+           "display_channels":list(CHANNELS),"display_selection":SELECTION,
+           "source_sha256":{n:digest(out/n) for n in (METRICS,DENSITY,SELECTED)}}
     (out / SUMMARY).write_text(json.dumps(audit,indent=2)+"\n",encoding="utf-8")
     return validate(out)
 

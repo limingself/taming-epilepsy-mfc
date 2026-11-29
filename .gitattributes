@@ -24,3 +24,17 @@ output/part2/source_data/figure_05/fixed_context_ablation_metrics.csv -text whit
 output/part2/source_data/figure_05/unified_ablation_summary.json -text whitespace=cr-at-eol,-blank-at-eof
 output/part2/figure_05/*.svg -text whitespace=cr-at-eol,-blank-at-eof
 part2_rc_sde/figure_05_input_ablation.py -text whitespace=cr-at-eol,-blank-at-eof
+
+# Keep the exact approved Part-II exports and the inputs checked by the
+# public manifest portable between Windows working trees and GitHub archives.
+output/part2/figure_02/*.svg -text whitespace=cr-at-eol,-blank-at-eof
+output/part2/figure_02/selection_and_caption.json -text whitespace=cr-at-eol,-blank-at-eof
+output/part2/source_data/figures_02_04/representative_*.csv -text whitespace=cr-at-eol,-blank-at-eof
+output/part2/source_data/figures_02_04/unified_protocol_summary.json -text whitespace=cr-at-eol,-blank-at-eof
+output/part2/source_data/figure_05/selected_w1.csv -text whitespace=cr-at-eol,-blank-at-eof
+part2_rc_sde/README.md -text whitespace=cr-at-eol,-blank-at-eof
+part2_rc_sde/part2_model.py -text whitespace=cr-at-eol,-blank-at-eof
+part2_rc_sde/nested_ablation_source.py -text whitespace=cr-at-eol,-blank-at-eof
+part2_rc_sde/figure_02_rc_sde_prediction.py -text whitespace=cr-at-eol,-blank-at-eof
+part2_rc_sde/verify_physicad_fig234.py -text whitespace=cr-at-eol,-blank-at-eof
+output/README.md -text whitespace=cr-at-eol,-blank-at-eof

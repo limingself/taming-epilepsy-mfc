@@ -17,12 +17,29 @@ Read the cases in this order: **HUP060 → HUP065 (Fig. S4) → HUP080 (Fig. S5)
 
 | Result | Reproduction entry | Scope |
 |---|---|---|
-| HUP060 Fig. 3 | [Nested forecasting ablation](part2_rc_sde/figure_05_input_ablation.py) | Four nested predictors; unchanged from the verified Nov 24 figure. |
+| HUP060 Fig. 2 | [Prediction figure](output/part2/figure_02/hup060_fixed_context3_particle0_prediction_distribution_error_3x3.pdf) · [code](part2_rc_sde/figure_02_rc_sde_prediction.py) | Recorded trace versus particle 0, 32-particle occupation densities, and particle-0 absolute error. |
+| HUP060 Fig. 3 | [Ablation figure](output/part2/figure_05/hup060_context3_1s_free_state_delay_graph_ablation.pdf) · [code](part2_rc_sde/figure_05_input_ablation.py) | Four nested predictors; same models and same window as before, with the new middle display contact. |
+| HUP060 Fig. 4 | [Control figure](output/part3/figure_06/hup060_actor_wgan_mfc_preview.pdf) · [code](part3_mfc/figure_06_actor_wgan_control.py) | Free and controlled model outputs versus the preictal reference, with direct or graph-mediated input. |
 | HUP060 Fig. 7 | [Six-panel controller comparison](part3_mfc/figure_09_trivial_baselines.py) · [inputs and commands](part3_mfc/TRACKING_MPC.md) | All original comparisons plus tracking MPC; the previous split export is historical. |
 | HUP065 Fig. S4 | [PDF](patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.pdf) · [PNG](patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.png) · [per-contact metrics](patient_extensions/single_window_replay/publication/HUP065/contact_metrics.csv) | 64 contacts, 32 direct inputs. Mean time-resolved W1 fell 42.4% (64/64 contacts improved); mean occupation W1 fell 61.6% (54/64). |
 | HUP080 Fig. S5 | [PDF](patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.pdf) · [PNG](patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.png) · [per-contact metrics](patient_extensions/single_window_replay/publication/HUP080/contact_metrics.csv) | 96 contacts, 76 direct inputs. Mean time-resolved W1 fell 68.6% and mean occupation W1 fell 88.4%; both improved at 96/96 contacts. |
 
-Stable pipeline slot 05 corresponds to manuscript Fig. 3, slot 07 to Fig. 6, and slot 09 to Fig. 7. Fig. 7 compares methods on the same frozen HUP060 model and draw bank; realized input energy is an outcome, not a matched quantity.
+[Download Figs. 2–4 together (RPFa2 version)](output/physicad/Figures_2-4_RPFa2.pdf).
+All three use **RPFa3, RPFa2, RAFa4**, left to right. The middle contact
+(RPFa2, selected non-SOZ) was chosen after inspecting the fixed-window forecasts.
+Its particle-0 prediction has a correlation of 0.236 and an nRMSE of 1.188;
+the occupation W1 between the predictive ensemble and the recorded ictal amplitudes
+is 0.0671. Against the preictal reference, the uncontrolled and controlled
+occupation W1 values are 0.3868 and 0.0227, respectively. These are illustrative
+contacts, not the three best-performing electrodes.
+Across all 36 contacts, the four forecast arms retain their mean occupation W1
+of 0.178, 0.144, 0.158 and 0.110; the Full controller changes mean occupation
+W1 to the preictal reference from 0.314 to 0.079. No refit or window change is
+involved in this display revision.
+
+Stable pipeline slots 02/05/06 correspond to manuscript Figs. 2/3/4; slots 03/04
+are separate all-contact prediction figures. Slot 07 corresponds to manuscript
+Fig. 6, and slot 09 to Fig. 7. Fig. 7 compares methods on the same frozen HUP060 model and draw bank; realized input energy is an outcome, not a matched quantity.
 
 Full combines the frozen patient-specific Graph–RC dynamics, structured
 mean–deviation feedback, the existing empirical-law losses and WGAN-GP from
@@ -33,6 +50,7 @@ HUP060 uses 13/36 inputs and the Full checkpoint at update 700. The earlier [HUP
 ## Current commands
 
 ```powershell
+python part2_rc_sde/verify_physicad_fig234.py
 python verify_outputs.py --part 3
 python patient_extensions/single_window_replay/verify_publication.py
 python reproduce_all.py --part 3

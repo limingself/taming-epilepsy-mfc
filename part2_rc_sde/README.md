@@ -13,8 +13,11 @@ particle-wise innovation paths, and 1-s horizon.  The full arm of manuscript Fig
 required to reproduce that saved branch with zero maximum absolute discrepancy.
 
 For HUP060 run-02, the representative prediction-to-recording occupation-law
-Wasserstein-1 distances are `0.077`, `0.128`, and `0.109`; the cross-contact
+Wasserstein-1 distances for RPFa3, RPFa2 and RAFa4 are `0.077`, `0.067`, and `0.109`; the cross-contact
 mean and median across all 36 electrodes are `0.110` and `0.096`.
+The middle contact, RPFa2 (selected non-SOZ), was chosen post hoc after
+inspection of the fixed-window forecasts. The model, window, particle and two
+outer contacts are unchanged.
 
 ## Model entry point
 
@@ -48,7 +51,7 @@ PDF, PNG, and 600-dpi TIFF locally.  Shared numerical implementation lives in
 
 Ordinary redraw (no patient-level files required): run
 `python part2_rc_sde/figure_05_input_ablation.py`. The committed Source Data
-contain scores for each of 36 contacts and KDE curves for RPFa3, RA3 and RAFa4,
+contain scores for each of 36 contacts and KDE curves for RPFa3, RPFa2 and RAFa4,
 not participant time series. To verify the exact table digests and scores run
 `python part2_rc_sde/nested_ablation_source.py`.
 

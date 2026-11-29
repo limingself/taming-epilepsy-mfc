@@ -255,515 +255,515 @@ RPFa3,selected SOZ,0.984375,WGAN-GP Full,1.0571627037972504,normalized direct in
 RPFa3,selected SOZ,0.98828125,WGAN-GP Full,1.055967461607335,normalized direct input,0
 RPFa3,selected SOZ,0.9921875,WGAN-GP Full,-1.2471070058068843,normalized direct input,0
 RPFa3,selected SOZ,0.99609375,WGAN-GP Full,-1.2400806925509988,normalized direct input,0
-RA3,selected non-SOZ,0.0,WGAN-GP Full,-0.560145214715811,normalized direct input,0
-RA3,selected non-SOZ,0.00390625,WGAN-GP Full,0.26175662307107567,normalized direct input,0
-RA3,selected non-SOZ,0.0078125,WGAN-GP Full,-0.630508290234933,normalized direct input,0
-RA3,selected non-SOZ,0.01171875,WGAN-GP Full,0.6579430378660632,normalized direct input,0
-RA3,selected non-SOZ,0.015625,WGAN-GP Full,-0.5435324460375501,normalized direct input,0
-RA3,selected non-SOZ,0.01953125,WGAN-GP Full,-0.8083991020790267,normalized direct input,0
-RA3,selected non-SOZ,0.0234375,WGAN-GP Full,0.805519337588365,normalized direct input,0
-RA3,selected non-SOZ,0.02734375,WGAN-GP Full,-0.7705404628116036,normalized direct input,0
-RA3,selected non-SOZ,0.03125,WGAN-GP Full,0.8996661605848825,normalized direct input,0
-RA3,selected non-SOZ,0.03515625,WGAN-GP Full,-1.082540050934419,normalized direct input,0
-RA3,selected non-SOZ,0.0390625,WGAN-GP Full,0.9020705473609989,normalized direct input,0
-RA3,selected non-SOZ,0.04296875,WGAN-GP Full,-1.0853884021867022,normalized direct input,0
-RA3,selected non-SOZ,0.046875,WGAN-GP Full,0.8215335729182507,normalized direct input,0
-RA3,selected non-SOZ,0.05078125,WGAN-GP Full,-0.09745153947848656,normalized direct input,0
-RA3,selected non-SOZ,0.0546875,WGAN-GP Full,0.290036315622398,normalized direct input,0
-RA3,selected non-SOZ,0.05859375,WGAN-GP Full,-1.0859998814683103,normalized direct input,0
-RA3,selected non-SOZ,0.0625,WGAN-GP Full,0.6819899981668053,normalized direct input,0
-RA3,selected non-SOZ,0.06640625,WGAN-GP Full,-0.6374509025965799,normalized direct input,0
-RA3,selected non-SOZ,0.0703125,WGAN-GP Full,0.9213610649148631,normalized direct input,0
-RA3,selected non-SOZ,0.07421875,WGAN-GP Full,0.1996103293472562,normalized direct input,0
-RA3,selected non-SOZ,0.078125,WGAN-GP Full,0.6474856111636397,normalized direct input,0
-RA3,selected non-SOZ,0.08203125,WGAN-GP Full,-1.007398732599586,normalized direct input,0
-RA3,selected non-SOZ,0.0859375,WGAN-GP Full,0.06161242293568066,normalized direct input,0
-RA3,selected non-SOZ,0.08984375,WGAN-GP Full,-0.1461567875182978,normalized direct input,0
-RA3,selected non-SOZ,0.09375,WGAN-GP Full,0.4796886355333374,normalized direct input,0
-RA3,selected non-SOZ,0.09765625,WGAN-GP Full,-0.7679829884764466,normalized direct input,0
-RA3,selected non-SOZ,0.1015625,WGAN-GP Full,0.29984791160346724,normalized direct input,0
-RA3,selected non-SOZ,0.10546875,WGAN-GP Full,-0.409042672434233,normalized direct input,0
-RA3,selected non-SOZ,0.109375,WGAN-GP Full,1.0026094342030822,normalized direct input,0
-RA3,selected non-SOZ,0.11328125,WGAN-GP Full,-0.6737332234792133,normalized direct input,0
-RA3,selected non-SOZ,0.1171875,WGAN-GP Full,-0.6871550432191842,normalized direct input,0
-RA3,selected non-SOZ,0.12109375,WGAN-GP Full,-0.7221860787868661,normalized direct input,0
-RA3,selected non-SOZ,0.125,WGAN-GP Full,0.6854446165295527,normalized direct input,0
-RA3,selected non-SOZ,0.12890625,WGAN-GP Full,0.44478867158206,normalized direct input,0
-RA3,selected non-SOZ,0.1328125,WGAN-GP Full,0.8787120051224362,normalized direct input,0
-RA3,selected non-SOZ,0.13671875,WGAN-GP Full,-1.1087923554281336,normalized direct input,0
-RA3,selected non-SOZ,0.140625,WGAN-GP Full,-1.003971188947065,normalized direct input,0
-RA3,selected non-SOZ,0.14453125,WGAN-GP Full,1.0386696575738665,normalized direct input,0
-RA3,selected non-SOZ,0.1484375,WGAN-GP Full,1.0286542480257173,normalized direct input,0
-RA3,selected non-SOZ,0.15234375,WGAN-GP Full,-0.2771492365347904,normalized direct input,0
-RA3,selected non-SOZ,0.15625,WGAN-GP Full,0.9429615824395083,normalized direct input,0
-RA3,selected non-SOZ,0.16015625,WGAN-GP Full,0.29271842397833453,normalized direct input,0
-RA3,selected non-SOZ,0.1640625,WGAN-GP Full,-1.1508491703966366,normalized direct input,0
-RA3,selected non-SOZ,0.16796875,WGAN-GP Full,-0.5020801663486264,normalized direct input,0
-RA3,selected non-SOZ,0.171875,WGAN-GP Full,0.8740037284848041,normalized direct input,0
-RA3,selected non-SOZ,0.17578125,WGAN-GP Full,0.40724706168377117,normalized direct input,0
-RA3,selected non-SOZ,0.1796875,WGAN-GP Full,0.23548392029868043,normalized direct input,0
-RA3,selected non-SOZ,0.18359375,WGAN-GP Full,0.44667369746631114,normalized direct input,0
-RA3,selected non-SOZ,0.1875,WGAN-GP Full,0.2733756186049543,normalized direct input,0
-RA3,selected non-SOZ,0.19140625,WGAN-GP Full,-0.9462053215185202,normalized direct input,0
-RA3,selected non-SOZ,0.1953125,WGAN-GP Full,0.5308399159583012,normalized direct input,0
-RA3,selected non-SOZ,0.19921875,WGAN-GP Full,-1.0640002140052345,normalized direct input,0
-RA3,selected non-SOZ,0.203125,WGAN-GP Full,0.6606329014050156,normalized direct input,0
-RA3,selected non-SOZ,0.20703125,WGAN-GP Full,-0.07632328476463364,normalized direct input,0
-RA3,selected non-SOZ,0.2109375,WGAN-GP Full,0.43027773277419407,normalized direct input,0
-RA3,selected non-SOZ,0.21484375,WGAN-GP Full,-0.012129881040811277,normalized direct input,0
-RA3,selected non-SOZ,0.21875,WGAN-GP Full,-0.6915192727894103,normalized direct input,0
-RA3,selected non-SOZ,0.22265625,WGAN-GP Full,-0.630977927343724,normalized direct input,0
-RA3,selected non-SOZ,0.2265625,WGAN-GP Full,1.0495275354056735,normalized direct input,0
-RA3,selected non-SOZ,0.23046875,WGAN-GP Full,-0.7303118676239704,normalized direct input,0
-RA3,selected non-SOZ,0.234375,WGAN-GP Full,0.4809868401059914,normalized direct input,0
-RA3,selected non-SOZ,0.23828125,WGAN-GP Full,0.38430734403663586,normalized direct input,0
-RA3,selected non-SOZ,0.2421875,WGAN-GP Full,-0.14923109742717916,normalized direct input,0
-RA3,selected non-SOZ,0.24609375,WGAN-GP Full,-0.6986519942154892,normalized direct input,0
-RA3,selected non-SOZ,0.25,WGAN-GP Full,-0.47450707810110626,normalized direct input,0
-RA3,selected non-SOZ,0.25390625,WGAN-GP Full,0.3092983817439073,normalized direct input,0
-RA3,selected non-SOZ,0.2578125,WGAN-GP Full,0.2838854818604185,normalized direct input,0
-RA3,selected non-SOZ,0.26171875,WGAN-GP Full,0.5416175049009333,normalized direct input,0
-RA3,selected non-SOZ,0.265625,WGAN-GP Full,0.7738618453448468,normalized direct input,0
-RA3,selected non-SOZ,0.26953125,WGAN-GP Full,0.6840422364563034,normalized direct input,0
-RA3,selected non-SOZ,0.2734375,WGAN-GP Full,-1.1126913368939058,normalized direct input,0
-RA3,selected non-SOZ,0.27734375,WGAN-GP Full,0.3709653859424884,normalized direct input,0
-RA3,selected non-SOZ,0.28125,WGAN-GP Full,0.6502457865287326,normalized direct input,0
-RA3,selected non-SOZ,0.28515625,WGAN-GP Full,0.5904232819177367,normalized direct input,0
-RA3,selected non-SOZ,0.2890625,WGAN-GP Full,0.01887214045041658,normalized direct input,0
-RA3,selected non-SOZ,0.29296875,WGAN-GP Full,-1.158925689273555,normalized direct input,0
-RA3,selected non-SOZ,0.296875,WGAN-GP Full,-0.01858415034975172,normalized direct input,0
-RA3,selected non-SOZ,0.30078125,WGAN-GP Full,-0.09578750764150887,normalized direct input,0
-RA3,selected non-SOZ,0.3046875,WGAN-GP Full,0.6239820335706764,normalized direct input,0
-RA3,selected non-SOZ,0.30859375,WGAN-GP Full,0.23613688902385138,normalized direct input,0
-RA3,selected non-SOZ,0.3125,WGAN-GP Full,0.45154019517882543,normalized direct input,0
-RA3,selected non-SOZ,0.31640625,WGAN-GP Full,0.32627677322718285,normalized direct input,0
-RA3,selected non-SOZ,0.3203125,WGAN-GP Full,-1.001485569580696,normalized direct input,0
-RA3,selected non-SOZ,0.32421875,WGAN-GP Full,0.2244523004442922,normalized direct input,0
-RA3,selected non-SOZ,0.328125,WGAN-GP Full,0.5144729718521721,normalized direct input,0
-RA3,selected non-SOZ,0.33203125,WGAN-GP Full,-0.45922275852053424,normalized direct input,0
-RA3,selected non-SOZ,0.3359375,WGAN-GP Full,0.7055323904878333,normalized direct input,0
-RA3,selected non-SOZ,0.33984375,WGAN-GP Full,-0.5742611108107619,normalized direct input,0
-RA3,selected non-SOZ,0.34375,WGAN-GP Full,0.3354140434844069,normalized direct input,0
-RA3,selected non-SOZ,0.34765625,WGAN-GP Full,-0.0468996699770361,normalized direct input,0
-RA3,selected non-SOZ,0.3515625,WGAN-GP Full,-0.9899700499828167,normalized direct input,0
-RA3,selected non-SOZ,0.35546875,WGAN-GP Full,-0.7024796392642455,normalized direct input,0
-RA3,selected non-SOZ,0.359375,WGAN-GP Full,0.5292470366305608,normalized direct input,0
-RA3,selected non-SOZ,0.36328125,WGAN-GP Full,0.7144074029471016,normalized direct input,0
-RA3,selected non-SOZ,0.3671875,WGAN-GP Full,0.012286426674175132,normalized direct input,0
-RA3,selected non-SOZ,0.37109375,WGAN-GP Full,0.8236951124042529,normalized direct input,0
-RA3,selected non-SOZ,0.375,WGAN-GP Full,-1.1376612248134788,normalized direct input,0
-RA3,selected non-SOZ,0.37890625,WGAN-GP Full,-0.8239938597326917,normalized direct input,0
-RA3,selected non-SOZ,0.3828125,WGAN-GP Full,1.098774918481099,normalized direct input,0
-RA3,selected non-SOZ,0.38671875,WGAN-GP Full,1.0661507318444672,normalized direct input,0
-RA3,selected non-SOZ,0.390625,WGAN-GP Full,-0.6687404293844267,normalized direct input,0
-RA3,selected non-SOZ,0.39453125,WGAN-GP Full,-0.6220728401255946,normalized direct input,0
-RA3,selected non-SOZ,0.3984375,WGAN-GP Full,0.9916548308753617,normalized direct input,0
-RA3,selected non-SOZ,0.40234375,WGAN-GP Full,1.130999501863421,normalized direct input,0
-RA3,selected non-SOZ,0.40625,WGAN-GP Full,0.22990933902520985,normalized direct input,0
-RA3,selected non-SOZ,0.41015625,WGAN-GP Full,-0.8368124399052828,normalized direct input,0
-RA3,selected non-SOZ,0.4140625,WGAN-GP Full,-0.4306639509229265,normalized direct input,0
-RA3,selected non-SOZ,0.41796875,WGAN-GP Full,0.8137189197186743,normalized direct input,0
-RA3,selected non-SOZ,0.421875,WGAN-GP Full,0.6387971877730848,normalized direct input,0
-RA3,selected non-SOZ,0.42578125,WGAN-GP Full,-1.1753903848806075,normalized direct input,0
-RA3,selected non-SOZ,0.4296875,WGAN-GP Full,0.8760215783181275,normalized direct input,0
-RA3,selected non-SOZ,0.43359375,WGAN-GP Full,-0.4781002703823522,normalized direct input,0
-RA3,selected non-SOZ,0.4375,WGAN-GP Full,0.3124256224728421,normalized direct input,0
-RA3,selected non-SOZ,0.44140625,WGAN-GP Full,-0.24563124668029393,normalized direct input,0
-RA3,selected non-SOZ,0.4453125,WGAN-GP Full,0.8826399704196001,normalized direct input,0
-RA3,selected non-SOZ,0.44921875,WGAN-GP Full,-0.7159328382447167,normalized direct input,0
-RA3,selected non-SOZ,0.453125,WGAN-GP Full,-0.3002373989681004,normalized direct input,0
-RA3,selected non-SOZ,0.45703125,WGAN-GP Full,-0.3653431154505735,normalized direct input,0
-RA3,selected non-SOZ,0.4609375,WGAN-GP Full,0.62508428188919,normalized direct input,0
-RA3,selected non-SOZ,0.46484375,WGAN-GP Full,0.47485078893400984,normalized direct input,0
-RA3,selected non-SOZ,0.46875,WGAN-GP Full,-0.7917683564049212,normalized direct input,0
-RA3,selected non-SOZ,0.47265625,WGAN-GP Full,0.43897153530553584,normalized direct input,0
-RA3,selected non-SOZ,0.4765625,WGAN-GP Full,-0.7898749445967279,normalized direct input,0
-RA3,selected non-SOZ,0.48046875,WGAN-GP Full,0.7371695258820666,normalized direct input,0
-RA3,selected non-SOZ,0.484375,WGAN-GP Full,-0.192070441642766,normalized direct input,0
-RA3,selected non-SOZ,0.48828125,WGAN-GP Full,-0.27396699889228876,normalized direct input,0
-RA3,selected non-SOZ,0.4921875,WGAN-GP Full,0.7722208491819617,normalized direct input,0
-RA3,selected non-SOZ,0.49609375,WGAN-GP Full,-0.971121116363354,normalized direct input,0
-RA3,selected non-SOZ,0.5,WGAN-GP Full,1.1004756207521011,normalized direct input,0
-RA3,selected non-SOZ,0.50390625,WGAN-GP Full,0.6994984178959617,normalized direct input,0
-RA3,selected non-SOZ,0.5078125,WGAN-GP Full,-0.4370330049968497,normalized direct input,0
-RA3,selected non-SOZ,0.51171875,WGAN-GP Full,-1.0087109662052245,normalized direct input,0
-RA3,selected non-SOZ,0.515625,WGAN-GP Full,0.5387894622255365,normalized direct input,0
-RA3,selected non-SOZ,0.51953125,WGAN-GP Full,0.9383421230735863,normalized direct input,0
-RA3,selected non-SOZ,0.5234375,WGAN-GP Full,-0.2536005207930027,normalized direct input,0
-RA3,selected non-SOZ,0.52734375,WGAN-GP Full,-0.058572131207939186,normalized direct input,0
-RA3,selected non-SOZ,0.53125,WGAN-GP Full,-0.9366599887025276,normalized direct input,0
-RA3,selected non-SOZ,0.53515625,WGAN-GP Full,0.7668948596943339,normalized direct input,0
-RA3,selected non-SOZ,0.5390625,WGAN-GP Full,0.35743203418886077,normalized direct input,0
-RA3,selected non-SOZ,0.54296875,WGAN-GP Full,-1.0964519235760868,normalized direct input,0
-RA3,selected non-SOZ,0.546875,WGAN-GP Full,-0.10193097516450947,normalized direct input,0
-RA3,selected non-SOZ,0.55078125,WGAN-GP Full,0.2804360426753204,normalized direct input,0
-RA3,selected non-SOZ,0.5546875,WGAN-GP Full,0.7670152590376352,normalized direct input,0
-RA3,selected non-SOZ,0.55859375,WGAN-GP Full,-1.1063396447992258,normalized direct input,0
-RA3,selected non-SOZ,0.5625,WGAN-GP Full,-0.572522021222283,normalized direct input,0
-RA3,selected non-SOZ,0.56640625,WGAN-GP Full,1.0298460219658925,normalized direct input,0
-RA3,selected non-SOZ,0.5703125,WGAN-GP Full,-0.3304095938543402,normalized direct input,0
-RA3,selected non-SOZ,0.57421875,WGAN-GP Full,0.2171411716807965,normalized direct input,0
-RA3,selected non-SOZ,0.578125,WGAN-GP Full,0.25573259349764066,normalized direct input,0
-RA3,selected non-SOZ,0.58203125,WGAN-GP Full,-0.818969710448346,normalized direct input,0
-RA3,selected non-SOZ,0.5859375,WGAN-GP Full,1.032675589017916,normalized direct input,0
-RA3,selected non-SOZ,0.58984375,WGAN-GP Full,0.19576672676521487,normalized direct input,0
-RA3,selected non-SOZ,0.59375,WGAN-GP Full,-1.214718811190188,normalized direct input,0
-RA3,selected non-SOZ,0.59765625,WGAN-GP Full,0.26806762098853454,normalized direct input,0
-RA3,selected non-SOZ,0.6015625,WGAN-GP Full,0.6039837871533865,normalized direct input,0
-RA3,selected non-SOZ,0.60546875,WGAN-GP Full,-0.9692166595345367,normalized direct input,0
-RA3,selected non-SOZ,0.609375,WGAN-GP Full,0.9721754590306478,normalized direct input,0
-RA3,selected non-SOZ,0.61328125,WGAN-GP Full,-0.19105240059140405,normalized direct input,0
-RA3,selected non-SOZ,0.6171875,WGAN-GP Full,0.5424822437632425,normalized direct input,0
-RA3,selected non-SOZ,0.62109375,WGAN-GP Full,-0.9217737399952306,normalized direct input,0
-RA3,selected non-SOZ,0.625,WGAN-GP Full,0.2017564741395104,normalized direct input,0
-RA3,selected non-SOZ,0.62890625,WGAN-GP Full,-0.6984848627197159,normalized direct input,0
-RA3,selected non-SOZ,0.6328125,WGAN-GP Full,0.3106438729676912,normalized direct input,0
-RA3,selected non-SOZ,0.63671875,WGAN-GP Full,0.42722233081487077,normalized direct input,0
-RA3,selected non-SOZ,0.640625,WGAN-GP Full,-0.9948279660675189,normalized direct input,0
-RA3,selected non-SOZ,0.64453125,WGAN-GP Full,0.795941641286545,normalized direct input,0
-RA3,selected non-SOZ,0.6484375,WGAN-GP Full,0.8168323383499405,normalized direct input,0
-RA3,selected non-SOZ,0.65234375,WGAN-GP Full,-0.666265724331211,normalized direct input,0
-RA3,selected non-SOZ,0.65625,WGAN-GP Full,-0.03587740851291882,normalized direct input,0
-RA3,selected non-SOZ,0.66015625,WGAN-GP Full,0.461158561459793,normalized direct input,0
-RA3,selected non-SOZ,0.6640625,WGAN-GP Full,-0.7054560126745191,normalized direct input,0
-RA3,selected non-SOZ,0.66796875,WGAN-GP Full,-0.3164304264219215,normalized direct input,0
-RA3,selected non-SOZ,0.671875,WGAN-GP Full,0.267339793729313,normalized direct input,0
-RA3,selected non-SOZ,0.67578125,WGAN-GP Full,0.128712041354972,normalized direct input,0
-RA3,selected non-SOZ,0.6796875,WGAN-GP Full,-0.055391821966917144,normalized direct input,0
-RA3,selected non-SOZ,0.68359375,WGAN-GP Full,0.4766845279383424,normalized direct input,0
-RA3,selected non-SOZ,0.6875,WGAN-GP Full,-1.0021086554917846,normalized direct input,0
-RA3,selected non-SOZ,0.69140625,WGAN-GP Full,0.9333809256271904,normalized direct input,0
-RA3,selected non-SOZ,0.6953125,WGAN-GP Full,-0.7591503704394498,normalized direct input,0
-RA3,selected non-SOZ,0.69921875,WGAN-GP Full,0.4221748543636818,normalized direct input,0
-RA3,selected non-SOZ,0.703125,WGAN-GP Full,-0.01373572837475872,normalized direct input,0
-RA3,selected non-SOZ,0.70703125,WGAN-GP Full,-0.47496310976335304,normalized direct input,0
-RA3,selected non-SOZ,0.7109375,WGAN-GP Full,0.7733829373969319,normalized direct input,0
-RA3,selected non-SOZ,0.71484375,WGAN-GP Full,-0.31754395740462693,normalized direct input,0
-RA3,selected non-SOZ,0.71875,WGAN-GP Full,0.7921465625411083,normalized direct input,0
-RA3,selected non-SOZ,0.72265625,WGAN-GP Full,-0.8437437752482967,normalized direct input,0
-RA3,selected non-SOZ,0.7265625,WGAN-GP Full,-0.03892149533991684,normalized direct input,0
-RA3,selected non-SOZ,0.73046875,WGAN-GP Full,-0.2074529354726284,normalized direct input,0
-RA3,selected non-SOZ,0.734375,WGAN-GP Full,0.8367399297497775,normalized direct input,0
-RA3,selected non-SOZ,0.73828125,WGAN-GP Full,-0.673678618402343,normalized direct input,0
-RA3,selected non-SOZ,0.7421875,WGAN-GP Full,0.6287823948542792,normalized direct input,0
-RA3,selected non-SOZ,0.74609375,WGAN-GP Full,-0.7137911004228693,normalized direct input,0
-RA3,selected non-SOZ,0.75,WGAN-GP Full,0.7426749892876633,normalized direct input,0
-RA3,selected non-SOZ,0.75390625,WGAN-GP Full,-1.1040191718202672,normalized direct input,0
-RA3,selected non-SOZ,0.7578125,WGAN-GP Full,-0.6277266461793517,normalized direct input,0
-RA3,selected non-SOZ,0.76171875,WGAN-GP Full,1.1298609614176052,normalized direct input,0
-RA3,selected non-SOZ,0.765625,WGAN-GP Full,0.5753153103417259,normalized direct input,0
-RA3,selected non-SOZ,0.76953125,WGAN-GP Full,-0.3762695716248985,normalized direct input,0
-RA3,selected non-SOZ,0.7734375,WGAN-GP Full,-0.4762741711808388,normalized direct input,0
-RA3,selected non-SOZ,0.77734375,WGAN-GP Full,-0.8224777192578987,normalized direct input,0
-RA3,selected non-SOZ,0.78125,WGAN-GP Full,0.8641869795188797,normalized direct input,0
-RA3,selected non-SOZ,0.78515625,WGAN-GP Full,-0.09228620318616763,normalized direct input,0
-RA3,selected non-SOZ,0.7890625,WGAN-GP Full,-0.8872626999301158,normalized direct input,0
-RA3,selected non-SOZ,0.79296875,WGAN-GP Full,-0.21151975202962092,normalized direct input,0
-RA3,selected non-SOZ,0.796875,WGAN-GP Full,0.678452649749987,normalized direct input,0
-RA3,selected non-SOZ,0.80078125,WGAN-GP Full,0.3755897291980759,normalized direct input,0
-RA3,selected non-SOZ,0.8046875,WGAN-GP Full,0.8878534195310789,normalized direct input,0
-RA3,selected non-SOZ,0.80859375,WGAN-GP Full,-1.0832646823889238,normalized direct input,0
-RA3,selected non-SOZ,0.8125,WGAN-GP Full,-1.1433371868489648,normalized direct input,0
-RA3,selected non-SOZ,0.81640625,WGAN-GP Full,-0.003402662549103204,normalized direct input,0
-RA3,selected non-SOZ,0.8203125,WGAN-GP Full,1.0329858311960107,normalized direct input,0
-RA3,selected non-SOZ,0.82421875,WGAN-GP Full,0.61431620341439,normalized direct input,0
-RA3,selected non-SOZ,0.828125,WGAN-GP Full,-0.8552968510351749,normalized direct input,0
-RA3,selected non-SOZ,0.83203125,WGAN-GP Full,0.24788553496599539,normalized direct input,0
-RA3,selected non-SOZ,0.8359375,WGAN-GP Full,-0.601474419067456,normalized direct input,0
-RA3,selected non-SOZ,0.83984375,WGAN-GP Full,1.001812141872065,normalized direct input,0
-RA3,selected non-SOZ,0.84375,WGAN-GP Full,-1.1124242349268927,normalized direct input,0
-RA3,selected non-SOZ,0.84765625,WGAN-GP Full,-0.26884407159002277,normalized direct input,0
-RA3,selected non-SOZ,0.8515625,WGAN-GP Full,0.9151683821096546,normalized direct input,0
-RA3,selected non-SOZ,0.85546875,WGAN-GP Full,-0.19517068596536308,normalized direct input,0
-RA3,selected non-SOZ,0.859375,WGAN-GP Full,-0.42681382787316247,normalized direct input,0
-RA3,selected non-SOZ,0.86328125,WGAN-GP Full,-1.0127189603459574,normalized direct input,0
-RA3,selected non-SOZ,0.8671875,WGAN-GP Full,-0.009642538092088268,normalized direct input,0
-RA3,selected non-SOZ,0.87109375,WGAN-GP Full,0.797849786068653,normalized direct input,0
-RA3,selected non-SOZ,0.875,WGAN-GP Full,-0.6564925460382318,normalized direct input,0
-RA3,selected non-SOZ,0.87890625,WGAN-GP Full,-0.07311751966777173,normalized direct input,0
-RA3,selected non-SOZ,0.8828125,WGAN-GP Full,0.29151281265925527,normalized direct input,0
-RA3,selected non-SOZ,0.88671875,WGAN-GP Full,0.5579735517449819,normalized direct input,0
-RA3,selected non-SOZ,0.890625,WGAN-GP Full,0.4462577205412811,normalized direct input,0
-RA3,selected non-SOZ,0.89453125,WGAN-GP Full,-1.1809197120287689,normalized direct input,0
-RA3,selected non-SOZ,0.8984375,WGAN-GP Full,-0.7559000448305478,normalized direct input,0
-RA3,selected non-SOZ,0.90234375,WGAN-GP Full,0.9403552814386611,normalized direct input,0
-RA3,selected non-SOZ,0.90625,WGAN-GP Full,-1.1996445430938343,normalized direct input,0
-RA3,selected non-SOZ,0.91015625,WGAN-GP Full,-1.152488232779231,normalized direct input,0
-RA3,selected non-SOZ,0.9140625,WGAN-GP Full,-0.8715165801610436,normalized direct input,0
-RA3,selected non-SOZ,0.91796875,WGAN-GP Full,0.4424408051425255,normalized direct input,0
-RA3,selected non-SOZ,0.921875,WGAN-GP Full,1.064470917394041,normalized direct input,0
-RA3,selected non-SOZ,0.92578125,WGAN-GP Full,0.33203147361582386,normalized direct input,0
-RA3,selected non-SOZ,0.9296875,WGAN-GP Full,0.013952574466030723,normalized direct input,0
-RA3,selected non-SOZ,0.93359375,WGAN-GP Full,-0.709100030373222,normalized direct input,0
-RA3,selected non-SOZ,0.9375,WGAN-GP Full,0.6490451985763894,normalized direct input,0
-RA3,selected non-SOZ,0.94140625,WGAN-GP Full,-0.889383417544714,normalized direct input,0
-RA3,selected non-SOZ,0.9453125,WGAN-GP Full,0.2546835746673262,normalized direct input,0
-RA3,selected non-SOZ,0.94921875,WGAN-GP Full,-1.0124647818102224,normalized direct input,0
-RA3,selected non-SOZ,0.953125,WGAN-GP Full,0.935920497468702,normalized direct input,0
-RA3,selected non-SOZ,0.95703125,WGAN-GP Full,-0.4935345279478967,normalized direct input,0
-RA3,selected non-SOZ,0.9609375,WGAN-GP Full,-0.3367446281792862,normalized direct input,0
-RA3,selected non-SOZ,0.96484375,WGAN-GP Full,0.8503559198236311,normalized direct input,0
-RA3,selected non-SOZ,0.96875,WGAN-GP Full,-0.012169247654030968,normalized direct input,0
-RA3,selected non-SOZ,0.97265625,WGAN-GP Full,0.8455849392497926,normalized direct input,0
-RA3,selected non-SOZ,0.9765625,WGAN-GP Full,-0.5381747727010194,normalized direct input,0
-RA3,selected non-SOZ,0.98046875,WGAN-GP Full,-0.9086527730248327,normalized direct input,0
-RA3,selected non-SOZ,0.984375,WGAN-GP Full,-0.27165545667469804,normalized direct input,0
-RA3,selected non-SOZ,0.98828125,WGAN-GP Full,0.9669710426285855,normalized direct input,0
-RA3,selected non-SOZ,0.9921875,WGAN-GP Full,0.5248798958926651,normalized direct input,0
-RA3,selected non-SOZ,0.99609375,WGAN-GP Full,-0.36655776013946756,normalized direct input,0
-RAFa4,unselected,0.0,WGAN-GP Full,-0.04373183020192803,normalized graph-mediated input,0
-RAFa4,unselected,0.00390625,WGAN-GP Full,-0.02030543716081876,normalized graph-mediated input,0
-RAFa4,unselected,0.0078125,WGAN-GP Full,0.011027512753021048,normalized graph-mediated input,0
-RAFa4,unselected,0.01171875,WGAN-GP Full,0.005175536931307045,normalized graph-mediated input,0
-RAFa4,unselected,0.015625,WGAN-GP Full,-0.026116653350633068,normalized graph-mediated input,0
-RAFa4,unselected,0.01953125,WGAN-GP Full,0.027886365694041286,normalized graph-mediated input,0
-RAFa4,unselected,0.0234375,WGAN-GP Full,-0.013699296524959506,normalized graph-mediated input,0
-RAFa4,unselected,0.02734375,WGAN-GP Full,-0.01236937319880628,normalized graph-mediated input,0
-RAFa4,unselected,0.03125,WGAN-GP Full,-0.016898775542036924,normalized graph-mediated input,0
-RAFa4,unselected,0.03515625,WGAN-GP Full,0.008789524959818653,normalized graph-mediated input,0
-RAFa4,unselected,0.0390625,WGAN-GP Full,0.02339716728845258,normalized graph-mediated input,0
-RAFa4,unselected,0.04296875,WGAN-GP Full,0.011118344493570098,normalized graph-mediated input,0
-RAFa4,unselected,0.046875,WGAN-GP Full,-0.01401506215159963,normalized graph-mediated input,0
-RAFa4,unselected,0.05078125,WGAN-GP Full,0.018741413263315704,normalized graph-mediated input,0
-RAFa4,unselected,0.0546875,WGAN-GP Full,-0.007088906697302244,normalized graph-mediated input,0
-RAFa4,unselected,0.05859375,WGAN-GP Full,0.0037258182458633172,normalized graph-mediated input,0
-RAFa4,unselected,0.0625,WGAN-GP Full,-0.010060010648306984,normalized graph-mediated input,0
-RAFa4,unselected,0.06640625,WGAN-GP Full,0.035370383284178665,normalized graph-mediated input,0
-RAFa4,unselected,0.0703125,WGAN-GP Full,-0.0035400974516302973,normalized graph-mediated input,0
-RAFa4,unselected,0.07421875,WGAN-GP Full,-0.0029565422005423977,normalized graph-mediated input,0
-RAFa4,unselected,0.078125,WGAN-GP Full,-0.00574279410946498,normalized graph-mediated input,0
-RAFa4,unselected,0.08203125,WGAN-GP Full,0.0003906163801605758,normalized graph-mediated input,0
-RAFa4,unselected,0.0859375,WGAN-GP Full,0.017676196529886206,normalized graph-mediated input,0
-RAFa4,unselected,0.08984375,WGAN-GP Full,-0.010786537531289877,normalized graph-mediated input,0
-RAFa4,unselected,0.09375,WGAN-GP Full,-0.01841178165521454,normalized graph-mediated input,0
-RAFa4,unselected,0.09765625,WGAN-GP Full,-0.03714215350602706,normalized graph-mediated input,0
-RAFa4,unselected,0.1015625,WGAN-GP Full,-0.00192063315606828,normalized graph-mediated input,0
-RAFa4,unselected,0.10546875,WGAN-GP Full,0.004177385821322741,normalized graph-mediated input,0
-RAFa4,unselected,0.109375,WGAN-GP Full,-0.014692036809527855,normalized graph-mediated input,0
-RAFa4,unselected,0.11328125,WGAN-GP Full,0.04907631108699976,normalized graph-mediated input,0
-RAFa4,unselected,0.1171875,WGAN-GP Full,0.02906417446149805,normalized graph-mediated input,0
-RAFa4,unselected,0.12109375,WGAN-GP Full,0.005991823678685059,normalized graph-mediated input,0
-RAFa4,unselected,0.125,WGAN-GP Full,-0.0020394134806515337,normalized graph-mediated input,0
-RAFa4,unselected,0.12890625,WGAN-GP Full,-0.03181205562762472,normalized graph-mediated input,0
-RAFa4,unselected,0.1328125,WGAN-GP Full,-0.0021321189030608714,normalized graph-mediated input,0
-RAFa4,unselected,0.13671875,WGAN-GP Full,-0.007703020613322779,normalized graph-mediated input,0
-RAFa4,unselected,0.140625,WGAN-GP Full,0.016658708997965347,normalized graph-mediated input,0
-RAFa4,unselected,0.14453125,WGAN-GP Full,0.02206558155596646,normalized graph-mediated input,0
-RAFa4,unselected,0.1484375,WGAN-GP Full,0.017914500867602844,normalized graph-mediated input,0
-RAFa4,unselected,0.15234375,WGAN-GP Full,0.02258850292939917,normalized graph-mediated input,0
-RAFa4,unselected,0.15625,WGAN-GP Full,0.00735439329185773,normalized graph-mediated input,0
-RAFa4,unselected,0.16015625,WGAN-GP Full,0.010681263044331384,normalized graph-mediated input,0
+RPFa2,selected non-SOZ,0.0,WGAN-GP Full,-1.0976528168753197,normalized direct input,0
+RPFa2,selected non-SOZ,0.00390625,WGAN-GP Full,-0.5175863090736416,normalized direct input,0
+RPFa2,selected non-SOZ,0.0078125,WGAN-GP Full,0.12333754674355302,normalized direct input,0
+RPFa2,selected non-SOZ,0.01171875,WGAN-GP Full,0.08556712448522813,normalized direct input,0
+RPFa2,selected non-SOZ,0.015625,WGAN-GP Full,-0.5547624420910534,normalized direct input,0
+RPFa2,selected non-SOZ,0.01953125,WGAN-GP Full,0.6840490969864073,normalized direct input,0
+RPFa2,selected non-SOZ,0.0234375,WGAN-GP Full,-0.4769884124688377,normalized direct input,0
+RPFa2,selected non-SOZ,0.02734375,WGAN-GP Full,-0.492742434278155,normalized direct input,0
+RPFa2,selected non-SOZ,0.03125,WGAN-GP Full,-0.5449386809737895,normalized direct input,0
+RPFa2,selected non-SOZ,0.03515625,WGAN-GP Full,-0.009315688016576451,normalized direct input,0
+RPFa2,selected non-SOZ,0.0390625,WGAN-GP Full,0.5615097864778742,normalized direct input,0
+RPFa2,selected non-SOZ,0.04296875,WGAN-GP Full,0.25877718052116383,normalized direct input,0
+RPFa2,selected non-SOZ,0.046875,WGAN-GP Full,-0.22208219505211882,normalized direct input,0
+RPFa2,selected non-SOZ,0.05078125,WGAN-GP Full,0.48352772608111355,normalized direct input,0
+RPFa2,selected non-SOZ,0.0546875,WGAN-GP Full,-0.2917681034947186,normalized direct input,0
+RPFa2,selected non-SOZ,0.05859375,WGAN-GP Full,0.014859229172087346,normalized direct input,0
+RPFa2,selected non-SOZ,0.0625,WGAN-GP Full,-0.22454635934472117,normalized direct input,0
+RPFa2,selected non-SOZ,0.06640625,WGAN-GP Full,0.7920070156317621,normalized direct input,0
+RPFa2,selected non-SOZ,0.0703125,WGAN-GP Full,-0.019634627147447875,normalized direct input,0
+RPFa2,selected non-SOZ,0.07421875,WGAN-GP Full,-0.1775557265802366,normalized direct input,0
+RPFa2,selected non-SOZ,0.078125,WGAN-GP Full,0.0005421946991482282,normalized direct input,0
+RPFa2,selected non-SOZ,0.08203125,WGAN-GP Full,-0.04895913963977319,normalized direct input,0
+RPFa2,selected non-SOZ,0.0859375,WGAN-GP Full,0.29879255091243895,normalized direct input,0
+RPFa2,selected non-SOZ,0.08984375,WGAN-GP Full,-0.43488785001512287,normalized direct input,0
+RPFa2,selected non-SOZ,0.09375,WGAN-GP Full,-0.6582443163756672,normalized direct input,0
+RPFa2,selected non-SOZ,0.09765625,WGAN-GP Full,-0.9767469920170286,normalized direct input,0
+RPFa2,selected non-SOZ,0.1015625,WGAN-GP Full,-0.11581355777751186,normalized direct input,0
+RPFa2,selected non-SOZ,0.10546875,WGAN-GP Full,-0.01739080894342436,normalized direct input,0
+RPFa2,selected non-SOZ,0.109375,WGAN-GP Full,-0.36804744451417026,normalized direct input,0
+RPFa2,selected non-SOZ,0.11328125,WGAN-GP Full,1.1903468973426032,normalized direct input,0
+RPFa2,selected non-SOZ,0.1171875,WGAN-GP Full,0.8014242133849439,normalized direct input,0
+RPFa2,selected non-SOZ,0.12109375,WGAN-GP Full,0.32753574962731546,normalized direct input,0
+RPFa2,selected non-SOZ,0.125,WGAN-GP Full,-0.019090726873400105,normalized direct input,0
+RPFa2,selected non-SOZ,0.12890625,WGAN-GP Full,-0.704138507956162,normalized direct input,0
+RPFa2,selected non-SOZ,0.1328125,WGAN-GP Full,0.02633997748180819,normalized direct input,0
+RPFa2,selected non-SOZ,0.13671875,WGAN-GP Full,-0.274463014387341,normalized direct input,0
+RPFa2,selected non-SOZ,0.140625,WGAN-GP Full,0.24229719676499978,normalized direct input,0
+RPFa2,selected non-SOZ,0.14453125,WGAN-GP Full,0.48760443223476163,normalized direct input,0
+RPFa2,selected non-SOZ,0.1484375,WGAN-GP Full,0.6214610476186934,normalized direct input,0
+RPFa2,selected non-SOZ,0.15234375,WGAN-GP Full,0.6167613564865291,normalized direct input,0
+RPFa2,selected non-SOZ,0.15625,WGAN-GP Full,0.4252585651072296,normalized direct input,0
+RPFa2,selected non-SOZ,0.16015625,WGAN-GP Full,0.46536324413399616,normalized direct input,0
+RPFa2,selected non-SOZ,0.1640625,WGAN-GP Full,0.36292219259838215,normalized direct input,0
+RPFa2,selected non-SOZ,0.16796875,WGAN-GP Full,1.0255055474301888,normalized direct input,0
+RPFa2,selected non-SOZ,0.171875,WGAN-GP Full,0.7348230678028784,normalized direct input,0
+RPFa2,selected non-SOZ,0.17578125,WGAN-GP Full,0.8481949374634459,normalized direct input,0
+RPFa2,selected non-SOZ,0.1796875,WGAN-GP Full,-0.06783310123499237,normalized direct input,0
+RPFa2,selected non-SOZ,0.18359375,WGAN-GP Full,0.26694934016641364,normalized direct input,0
+RPFa2,selected non-SOZ,0.1875,WGAN-GP Full,0.9598275577047799,normalized direct input,0
+RPFa2,selected non-SOZ,0.19140625,WGAN-GP Full,1.031149221538048,normalized direct input,0
+RPFa2,selected non-SOZ,0.1953125,WGAN-GP Full,0.7873923228739803,normalized direct input,0
+RPFa2,selected non-SOZ,0.19921875,WGAN-GP Full,-0.09722542490257435,normalized direct input,0
+RPFa2,selected non-SOZ,0.203125,WGAN-GP Full,-0.06798892791717032,normalized direct input,0
+RPFa2,selected non-SOZ,0.20703125,WGAN-GP Full,0.3294374784717592,normalized direct input,0
+RPFa2,selected non-SOZ,0.2109375,WGAN-GP Full,0.3549390267733547,normalized direct input,0
+RPFa2,selected non-SOZ,0.21484375,WGAN-GP Full,1.0963637440761305,normalized direct input,0
+RPFa2,selected non-SOZ,0.21875,WGAN-GP Full,-0.16071774967770688,normalized direct input,0
+RPFa2,selected non-SOZ,0.22265625,WGAN-GP Full,-0.4272357030518243,normalized direct input,0
+RPFa2,selected non-SOZ,0.2265625,WGAN-GP Full,0.19855617423034322,normalized direct input,0
+RPFa2,selected non-SOZ,0.23046875,WGAN-GP Full,0.5566246304749454,normalized direct input,0
+RPFa2,selected non-SOZ,0.234375,WGAN-GP Full,-0.26489151285118817,normalized direct input,0
+RPFa2,selected non-SOZ,0.23828125,WGAN-GP Full,0.21090471214449236,normalized direct input,0
+RPFa2,selected non-SOZ,0.2421875,WGAN-GP Full,0.5413146426846529,normalized direct input,0
+RPFa2,selected non-SOZ,0.24609375,WGAN-GP Full,-0.24340416569184076,normalized direct input,0
+RPFa2,selected non-SOZ,0.25,WGAN-GP Full,0.8690700556163509,normalized direct input,0
+RPFa2,selected non-SOZ,0.25390625,WGAN-GP Full,0.02051832785484725,normalized direct input,0
+RPFa2,selected non-SOZ,0.2578125,WGAN-GP Full,-0.5706252469735908,normalized direct input,0
+RPFa2,selected non-SOZ,0.26171875,WGAN-GP Full,-0.32105546229000803,normalized direct input,0
+RPFa2,selected non-SOZ,0.265625,WGAN-GP Full,0.17091465195482247,normalized direct input,0
+RPFa2,selected non-SOZ,0.26953125,WGAN-GP Full,0.7639031229030433,normalized direct input,0
+RPFa2,selected non-SOZ,0.2734375,WGAN-GP Full,-0.38061657159163764,normalized direct input,0
+RPFa2,selected non-SOZ,0.27734375,WGAN-GP Full,-0.21473740350789983,normalized direct input,0
+RPFa2,selected non-SOZ,0.28125,WGAN-GP Full,0.26472592204852796,normalized direct input,0
+RPFa2,selected non-SOZ,0.28515625,WGAN-GP Full,-0.08500038478772223,normalized direct input,0
+RPFa2,selected non-SOZ,0.2890625,WGAN-GP Full,0.4232757902343558,normalized direct input,0
+RPFa2,selected non-SOZ,0.29296875,WGAN-GP Full,0.6667513999755535,normalized direct input,0
+RPFa2,selected non-SOZ,0.296875,WGAN-GP Full,-0.3755520109555044,normalized direct input,0
+RPFa2,selected non-SOZ,0.30078125,WGAN-GP Full,0.267295486767799,normalized direct input,0
+RPFa2,selected non-SOZ,0.3046875,WGAN-GP Full,-0.16426987226654377,normalized direct input,0
+RPFa2,selected non-SOZ,0.30859375,WGAN-GP Full,-0.08769224788122423,normalized direct input,0
+RPFa2,selected non-SOZ,0.3125,WGAN-GP Full,0.37953964005211704,normalized direct input,0
+RPFa2,selected non-SOZ,0.31640625,WGAN-GP Full,0.24883054158769902,normalized direct input,0
+RPFa2,selected non-SOZ,0.3203125,WGAN-GP Full,0.7750926851407764,normalized direct input,0
+RPFa2,selected non-SOZ,0.32421875,WGAN-GP Full,0.5649766458486678,normalized direct input,0
+RPFa2,selected non-SOZ,0.328125,WGAN-GP Full,0.5917859824406945,normalized direct input,0
+RPFa2,selected non-SOZ,0.33203125,WGAN-GP Full,0.31939801708739773,normalized direct input,0
+RPFa2,selected non-SOZ,0.3359375,WGAN-GP Full,0.8092155893996947,normalized direct input,0
+RPFa2,selected non-SOZ,0.33984375,WGAN-GP Full,0.17908294380088308,normalized direct input,0
+RPFa2,selected non-SOZ,0.34375,WGAN-GP Full,0.523458964921967,normalized direct input,0
+RPFa2,selected non-SOZ,0.34765625,WGAN-GP Full,-0.48130367085828457,normalized direct input,0
+RPFa2,selected non-SOZ,0.3515625,WGAN-GP Full,-0.027167792397152002,normalized direct input,0
+RPFa2,selected non-SOZ,0.35546875,WGAN-GP Full,-0.515927454966602,normalized direct input,0
+RPFa2,selected non-SOZ,0.359375,WGAN-GP Full,-0.5243767232205889,normalized direct input,0
+RPFa2,selected non-SOZ,0.36328125,WGAN-GP Full,0.2476758256180619,normalized direct input,0
+RPFa2,selected non-SOZ,0.3671875,WGAN-GP Full,-0.29128874225877277,normalized direct input,0
+RPFa2,selected non-SOZ,0.37109375,WGAN-GP Full,0.9500511055560265,normalized direct input,0
+RPFa2,selected non-SOZ,0.375,WGAN-GP Full,0.6673597475711068,normalized direct input,0
+RPFa2,selected non-SOZ,0.37890625,WGAN-GP Full,-0.31931450731316025,normalized direct input,0
+RPFa2,selected non-SOZ,0.3828125,WGAN-GP Full,0.22744095425051047,normalized direct input,0
+RPFa2,selected non-SOZ,0.38671875,WGAN-GP Full,0.9663024352429225,normalized direct input,0
+RPFa2,selected non-SOZ,0.390625,WGAN-GP Full,-0.4000167659583989,normalized direct input,0
+RPFa2,selected non-SOZ,0.39453125,WGAN-GP Full,0.5464623443157937,normalized direct input,0
+RPFa2,selected non-SOZ,0.3984375,WGAN-GP Full,-0.4310953531367762,normalized direct input,0
+RPFa2,selected non-SOZ,0.40234375,WGAN-GP Full,0.9542287705242376,normalized direct input,0
+RPFa2,selected non-SOZ,0.40625,WGAN-GP Full,0.3885362442772351,normalized direct input,0
+RPFa2,selected non-SOZ,0.41015625,WGAN-GP Full,0.3940264267065889,normalized direct input,0
+RPFa2,selected non-SOZ,0.4140625,WGAN-GP Full,0.2827123131046333,normalized direct input,0
+RPFa2,selected non-SOZ,0.41796875,WGAN-GP Full,0.4799906347261805,normalized direct input,0
+RPFa2,selected non-SOZ,0.421875,WGAN-GP Full,0.843164604116998,normalized direct input,0
+RPFa2,selected non-SOZ,0.42578125,WGAN-GP Full,-0.17338602257098149,normalized direct input,0
+RPFa2,selected non-SOZ,0.4296875,WGAN-GP Full,0.2056828643150238,normalized direct input,0
+RPFa2,selected non-SOZ,0.43359375,WGAN-GP Full,-0.4904770121656518,normalized direct input,0
+RPFa2,selected non-SOZ,0.4375,WGAN-GP Full,0.2858093076519792,normalized direct input,0
+RPFa2,selected non-SOZ,0.44140625,WGAN-GP Full,-0.5406736378145005,normalized direct input,0
+RPFa2,selected non-SOZ,0.4453125,WGAN-GP Full,0.09059574957386732,normalized direct input,0
+RPFa2,selected non-SOZ,0.44921875,WGAN-GP Full,-0.5895656287129276,normalized direct input,0
+RPFa2,selected non-SOZ,0.453125,WGAN-GP Full,-0.2876775271022502,normalized direct input,0
+RPFa2,selected non-SOZ,0.45703125,WGAN-GP Full,-0.28734332180027544,normalized direct input,0
+RPFa2,selected non-SOZ,0.4609375,WGAN-GP Full,-0.4662722134653382,normalized direct input,0
+RPFa2,selected non-SOZ,0.46484375,WGAN-GP Full,0.6792150305149772,normalized direct input,0
+RPFa2,selected non-SOZ,0.46875,WGAN-GP Full,0.5049544196288314,normalized direct input,0
+RPFa2,selected non-SOZ,0.47265625,WGAN-GP Full,0.6930464559214334,normalized direct input,0
+RPFa2,selected non-SOZ,0.4765625,WGAN-GP Full,0.19196029375649543,normalized direct input,0
+RPFa2,selected non-SOZ,0.48046875,WGAN-GP Full,0.5750481837222448,normalized direct input,0
+RPFa2,selected non-SOZ,0.484375,WGAN-GP Full,0.2756851994857118,normalized direct input,0
+RPFa2,selected non-SOZ,0.48828125,WGAN-GP Full,0.32218133340100574,normalized direct input,0
+RPFa2,selected non-SOZ,0.4921875,WGAN-GP Full,-0.12061700968915395,normalized direct input,0
+RPFa2,selected non-SOZ,0.49609375,WGAN-GP Full,-0.5386645755130605,normalized direct input,0
+RPFa2,selected non-SOZ,0.5,WGAN-GP Full,0.8626721917723759,normalized direct input,0
+RPFa2,selected non-SOZ,0.50390625,WGAN-GP Full,0.15612641755138165,normalized direct input,0
+RPFa2,selected non-SOZ,0.5078125,WGAN-GP Full,0.8229446187656403,normalized direct input,0
+RPFa2,selected non-SOZ,0.51171875,WGAN-GP Full,0.5108092572209939,normalized direct input,0
+RPFa2,selected non-SOZ,0.515625,WGAN-GP Full,0.8535745893934568,normalized direct input,0
+RPFa2,selected non-SOZ,0.51953125,WGAN-GP Full,-0.4365981035094533,normalized direct input,0
+RPFa2,selected non-SOZ,0.5234375,WGAN-GP Full,0.6022689343111713,normalized direct input,0
+RPFa2,selected non-SOZ,0.52734375,WGAN-GP Full,0.4087009366113412,normalized direct input,0
+RPFa2,selected non-SOZ,0.53125,WGAN-GP Full,-0.0018462004471357651,normalized direct input,0
+RPFa2,selected non-SOZ,0.53515625,WGAN-GP Full,0.09201172831791571,normalized direct input,0
+RPFa2,selected non-SOZ,0.5390625,WGAN-GP Full,0.1044646673503221,normalized direct input,0
+RPFa2,selected non-SOZ,0.54296875,WGAN-GP Full,0.784111662956177,normalized direct input,0
+RPFa2,selected non-SOZ,0.546875,WGAN-GP Full,0.10367042701220813,normalized direct input,0
+RPFa2,selected non-SOZ,0.55078125,WGAN-GP Full,-0.014584357950709975,normalized direct input,0
+RPFa2,selected non-SOZ,0.5546875,WGAN-GP Full,-0.4816940555786056,normalized direct input,0
+RPFa2,selected non-SOZ,0.55859375,WGAN-GP Full,0.7267193528249409,normalized direct input,0
+RPFa2,selected non-SOZ,0.5625,WGAN-GP Full,-0.13448360664566178,normalized direct input,0
+RPFa2,selected non-SOZ,0.56640625,WGAN-GP Full,0.009563768633053887,normalized direct input,0
+RPFa2,selected non-SOZ,0.5703125,WGAN-GP Full,-0.56289993703487,normalized direct input,0
+RPFa2,selected non-SOZ,0.57421875,WGAN-GP Full,0.20487867464503204,normalized direct input,0
+RPFa2,selected non-SOZ,0.578125,WGAN-GP Full,0.04062376336939402,normalized direct input,0
+RPFa2,selected non-SOZ,0.58203125,WGAN-GP Full,0.4178242528873347,normalized direct input,0
+RPFa2,selected non-SOZ,0.5859375,WGAN-GP Full,0.7138737927717365,normalized direct input,0
+RPFa2,selected non-SOZ,0.58984375,WGAN-GP Full,0.19341627659497163,normalized direct input,0
+RPFa2,selected non-SOZ,0.59375,WGAN-GP Full,0.5897330691720905,normalized direct input,0
+RPFa2,selected non-SOZ,0.59765625,WGAN-GP Full,-0.22995985701080207,normalized direct input,0
+RPFa2,selected non-SOZ,0.6015625,WGAN-GP Full,-0.4897074126068267,normalized direct input,0
+RPFa2,selected non-SOZ,0.60546875,WGAN-GP Full,0.4922782635469677,normalized direct input,0
+RPFa2,selected non-SOZ,0.609375,WGAN-GP Full,0.45959959196550115,normalized direct input,0
+RPFa2,selected non-SOZ,0.61328125,WGAN-GP Full,0.14914966902370413,normalized direct input,0
+RPFa2,selected non-SOZ,0.6171875,WGAN-GP Full,0.9587107391044559,normalized direct input,0
+RPFa2,selected non-SOZ,0.62109375,WGAN-GP Full,0.7967146561335083,normalized direct input,0
+RPFa2,selected non-SOZ,0.625,WGAN-GP Full,0.8723989433267192,normalized direct input,0
+RPFa2,selected non-SOZ,0.62890625,WGAN-GP Full,0.9820064525244366,normalized direct input,0
+RPFa2,selected non-SOZ,0.6328125,WGAN-GP Full,0.5875989307749249,normalized direct input,0
+RPFa2,selected non-SOZ,0.63671875,WGAN-GP Full,-0.3091858167058405,normalized direct input,0
+RPFa2,selected non-SOZ,0.640625,WGAN-GP Full,-0.6377838233664881,normalized direct input,0
+RPFa2,selected non-SOZ,0.64453125,WGAN-GP Full,0.5679890873824278,normalized direct input,0
+RPFa2,selected non-SOZ,0.6484375,WGAN-GP Full,0.3870146710470764,normalized direct input,0
+RPFa2,selected non-SOZ,0.65234375,WGAN-GP Full,0.6687363364257419,normalized direct input,0
+RPFa2,selected non-SOZ,0.65625,WGAN-GP Full,0.8791372232211891,normalized direct input,0
+RPFa2,selected non-SOZ,0.66015625,WGAN-GP Full,0.8008071865814211,normalized direct input,0
+RPFa2,selected non-SOZ,0.6640625,WGAN-GP Full,0.8061673930645463,normalized direct input,0
+RPFa2,selected non-SOZ,0.66796875,WGAN-GP Full,0.7594017108336246,normalized direct input,0
+RPFa2,selected non-SOZ,0.671875,WGAN-GP Full,-0.632742476947049,normalized direct input,0
+RPFa2,selected non-SOZ,0.67578125,WGAN-GP Full,-0.5304993617766371,normalized direct input,0
+RPFa2,selected non-SOZ,0.6796875,WGAN-GP Full,0.10173692545735386,normalized direct input,0
+RPFa2,selected non-SOZ,0.68359375,WGAN-GP Full,-0.04406111543839683,normalized direct input,0
+RPFa2,selected non-SOZ,0.6875,WGAN-GP Full,0.4630985980151659,normalized direct input,0
+RPFa2,selected non-SOZ,0.69140625,WGAN-GP Full,-0.4996420926532069,normalized direct input,0
+RPFa2,selected non-SOZ,0.6953125,WGAN-GP Full,0.372510995672244,normalized direct input,0
+RPFa2,selected non-SOZ,0.69921875,WGAN-GP Full,-0.43079528143802615,normalized direct input,0
+RPFa2,selected non-SOZ,0.703125,WGAN-GP Full,-0.30859698272587166,normalized direct input,0
+RPFa2,selected non-SOZ,0.70703125,WGAN-GP Full,0.30194746146351903,normalized direct input,0
+RPFa2,selected non-SOZ,0.7109375,WGAN-GP Full,0.1635492179323239,normalized direct input,0
+RPFa2,selected non-SOZ,0.71484375,WGAN-GP Full,-0.44511992491952923,normalized direct input,0
+RPFa2,selected non-SOZ,0.71875,WGAN-GP Full,-0.2816105039251071,normalized direct input,0
+RPFa2,selected non-SOZ,0.72265625,WGAN-GP Full,-0.38019072135603255,normalized direct input,0
+RPFa2,selected non-SOZ,0.7265625,WGAN-GP Full,0.7037512839929264,normalized direct input,0
+RPFa2,selected non-SOZ,0.73046875,WGAN-GP Full,0.29513437168836354,normalized direct input,0
+RPFa2,selected non-SOZ,0.734375,WGAN-GP Full,-0.40433829420777045,normalized direct input,0
+RPFa2,selected non-SOZ,0.73828125,WGAN-GP Full,-0.25332800722626636,normalized direct input,0
+RPFa2,selected non-SOZ,0.7421875,WGAN-GP Full,0.5044862092019309,normalized direct input,0
+RPFa2,selected non-SOZ,0.74609375,WGAN-GP Full,-0.5811412787654429,normalized direct input,0
+RPFa2,selected non-SOZ,0.75,WGAN-GP Full,-0.5064299324686572,normalized direct input,0
+RPFa2,selected non-SOZ,0.75390625,WGAN-GP Full,-0.3503762113969011,normalized direct input,0
+RPFa2,selected non-SOZ,0.7578125,WGAN-GP Full,-0.5673400623679106,normalized direct input,0
+RPFa2,selected non-SOZ,0.76171875,WGAN-GP Full,0.12113609678885662,normalized direct input,0
+RPFa2,selected non-SOZ,0.765625,WGAN-GP Full,-0.13125149127390845,normalized direct input,0
+RPFa2,selected non-SOZ,0.76953125,WGAN-GP Full,0.2995426960717172,normalized direct input,0
+RPFa2,selected non-SOZ,0.7734375,WGAN-GP Full,0.33295058520953646,normalized direct input,0
+RPFa2,selected non-SOZ,0.77734375,WGAN-GP Full,-0.1979134761099021,normalized direct input,0
+RPFa2,selected non-SOZ,0.78125,WGAN-GP Full,-0.31870027811152685,normalized direct input,0
+RPFa2,selected non-SOZ,0.78515625,WGAN-GP Full,0.028295325683047157,normalized direct input,0
+RPFa2,selected non-SOZ,0.7890625,WGAN-GP Full,-0.38443551176744606,normalized direct input,0
+RPFa2,selected non-SOZ,0.79296875,WGAN-GP Full,0.1184634373096966,normalized direct input,0
+RPFa2,selected non-SOZ,0.796875,WGAN-GP Full,-0.5318511245985242,normalized direct input,0
+RPFa2,selected non-SOZ,0.80078125,WGAN-GP Full,-0.12563017884693528,normalized direct input,0
+RPFa2,selected non-SOZ,0.8046875,WGAN-GP Full,0.4269456778340332,normalized direct input,0
+RPFa2,selected non-SOZ,0.80859375,WGAN-GP Full,0.1128873478515113,normalized direct input,0
+RPFa2,selected non-SOZ,0.8125,WGAN-GP Full,0.2782398100844814,normalized direct input,0
+RPFa2,selected non-SOZ,0.81640625,WGAN-GP Full,-0.18773722333289256,normalized direct input,0
+RPFa2,selected non-SOZ,0.8203125,WGAN-GP Full,-0.3201951863614215,normalized direct input,0
+RPFa2,selected non-SOZ,0.82421875,WGAN-GP Full,0.13662401802140464,normalized direct input,0
+RPFa2,selected non-SOZ,0.828125,WGAN-GP Full,-0.1883395042602188,normalized direct input,0
+RPFa2,selected non-SOZ,0.83203125,WGAN-GP Full,0.7823910006348572,normalized direct input,0
+RPFa2,selected non-SOZ,0.8359375,WGAN-GP Full,0.6788401715170378,normalized direct input,0
+RPFa2,selected non-SOZ,0.83984375,WGAN-GP Full,0.3613410961824638,normalized direct input,0
+RPFa2,selected non-SOZ,0.84375,WGAN-GP Full,0.15084127495766136,normalized direct input,0
+RPFa2,selected non-SOZ,0.84765625,WGAN-GP Full,0.7921757850131504,normalized direct input,0
+RPFa2,selected non-SOZ,0.8515625,WGAN-GP Full,-0.5265284723058186,normalized direct input,0
+RPFa2,selected non-SOZ,0.85546875,WGAN-GP Full,0.415181917704788,normalized direct input,0
+RPFa2,selected non-SOZ,0.859375,WGAN-GP Full,1.1583173297020388,normalized direct input,0
+RPFa2,selected non-SOZ,0.86328125,WGAN-GP Full,0.4483721537389364,normalized direct input,0
+RPFa2,selected non-SOZ,0.8671875,WGAN-GP Full,0.40587185879713483,normalized direct input,0
+RPFa2,selected non-SOZ,0.87109375,WGAN-GP Full,0.40524066274784676,normalized direct input,0
+RPFa2,selected non-SOZ,0.875,WGAN-GP Full,0.4061705780992383,normalized direct input,0
+RPFa2,selected non-SOZ,0.87890625,WGAN-GP Full,0.807475188839157,normalized direct input,0
+RPFa2,selected non-SOZ,0.8828125,WGAN-GP Full,0.269043415450941,normalized direct input,0
+RPFa2,selected non-SOZ,0.88671875,WGAN-GP Full,-0.38003874841015134,normalized direct input,0
+RPFa2,selected non-SOZ,0.890625,WGAN-GP Full,0.8673742564957594,normalized direct input,0
+RPFa2,selected non-SOZ,0.89453125,WGAN-GP Full,-0.657461978302774,normalized direct input,0
+RPFa2,selected non-SOZ,0.8984375,WGAN-GP Full,0.3585158382052368,normalized direct input,0
+RPFa2,selected non-SOZ,0.90234375,WGAN-GP Full,0.3550735050971201,normalized direct input,0
+RPFa2,selected non-SOZ,0.90625,WGAN-GP Full,0.48796063863447875,normalized direct input,0
+RPFa2,selected non-SOZ,0.91015625,WGAN-GP Full,-0.7314465647119742,normalized direct input,0
+RPFa2,selected non-SOZ,0.9140625,WGAN-GP Full,0.12964852873808297,normalized direct input,0
+RPFa2,selected non-SOZ,0.91796875,WGAN-GP Full,-0.4908368333745525,normalized direct input,0
+RPFa2,selected non-SOZ,0.921875,WGAN-GP Full,-0.7130428972688999,normalized direct input,0
+RPFa2,selected non-SOZ,0.92578125,WGAN-GP Full,-0.51931124191938,normalized direct input,0
+RPFa2,selected non-SOZ,0.9296875,WGAN-GP Full,-0.3063864425962468,normalized direct input,0
+RPFa2,selected non-SOZ,0.93359375,WGAN-GP Full,0.048834085575081294,normalized direct input,0
+RPFa2,selected non-SOZ,0.9375,WGAN-GP Full,0.18604294545026673,normalized direct input,0
+RPFa2,selected non-SOZ,0.94140625,WGAN-GP Full,-0.4392067869594428,normalized direct input,0
+RPFa2,selected non-SOZ,0.9453125,WGAN-GP Full,0.4431511579227959,normalized direct input,0
+RPFa2,selected non-SOZ,0.94921875,WGAN-GP Full,-0.6120551761114983,normalized direct input,0
+RPFa2,selected non-SOZ,0.953125,WGAN-GP Full,0.8454619028628825,normalized direct input,0
+RPFa2,selected non-SOZ,0.95703125,WGAN-GP Full,-0.6406840584898588,normalized direct input,0
+RPFa2,selected non-SOZ,0.9609375,WGAN-GP Full,0.20269761658932697,normalized direct input,0
+RPFa2,selected non-SOZ,0.96484375,WGAN-GP Full,0.05915617156859554,normalized direct input,0
+RPFa2,selected non-SOZ,0.96875,WGAN-GP Full,0.48972551861082225,normalized direct input,0
+RPFa2,selected non-SOZ,0.97265625,WGAN-GP Full,0.15045352389685193,normalized direct input,0
+RPFa2,selected non-SOZ,0.9765625,WGAN-GP Full,-0.5429073653418901,normalized direct input,0
+RPFa2,selected non-SOZ,0.98046875,WGAN-GP Full,0.7271218506983123,normalized direct input,0
+RPFa2,selected non-SOZ,0.984375,WGAN-GP Full,1.052380636819372,normalized direct input,0
+RPFa2,selected non-SOZ,0.98828125,WGAN-GP Full,0.920097390074841,normalized direct input,0
+RPFa2,selected non-SOZ,0.9921875,WGAN-GP Full,-0.349863452917462,normalized direct input,0
+RPFa2,selected non-SOZ,0.99609375,WGAN-GP Full,-0.73451733689058,normalized direct input,0
+RAFa4,unselected,0.0,WGAN-GP Full,-0.043731830201927904,normalized graph-mediated input,0
+RAFa4,unselected,0.00390625,WGAN-GP Full,-0.020305437160818705,normalized graph-mediated input,0
+RAFa4,unselected,0.0078125,WGAN-GP Full,0.011027512753020963,normalized graph-mediated input,0
+RAFa4,unselected,0.01171875,WGAN-GP Full,0.00517553693130704,normalized graph-mediated input,0
+RAFa4,unselected,0.015625,WGAN-GP Full,-0.026116653350632926,normalized graph-mediated input,0
+RAFa4,unselected,0.01953125,WGAN-GP Full,0.027886365694041234,normalized graph-mediated input,0
+RAFa4,unselected,0.0234375,WGAN-GP Full,-0.01369929652495951,normalized graph-mediated input,0
+RAFa4,unselected,0.02734375,WGAN-GP Full,-0.01236937319880631,normalized graph-mediated input,0
+RAFa4,unselected,0.03125,WGAN-GP Full,-0.01689877554203694,normalized graph-mediated input,0
+RAFa4,unselected,0.03515625,WGAN-GP Full,0.008789524959818535,normalized graph-mediated input,0
+RAFa4,unselected,0.0390625,WGAN-GP Full,0.023397167288452484,normalized graph-mediated input,0
+RAFa4,unselected,0.04296875,WGAN-GP Full,0.011118344493570105,normalized graph-mediated input,0
+RAFa4,unselected,0.046875,WGAN-GP Full,-0.014015062151599526,normalized graph-mediated input,0
+RAFa4,unselected,0.05078125,WGAN-GP Full,0.018741413263315597,normalized graph-mediated input,0
+RAFa4,unselected,0.0546875,WGAN-GP Full,-0.007088906697302337,normalized graph-mediated input,0
+RAFa4,unselected,0.05859375,WGAN-GP Full,0.003725818245863322,normalized graph-mediated input,0
+RAFa4,unselected,0.0625,WGAN-GP Full,-0.010060010648306925,normalized graph-mediated input,0
+RAFa4,unselected,0.06640625,WGAN-GP Full,0.035370383284178485,normalized graph-mediated input,0
+RAFa4,unselected,0.0703125,WGAN-GP Full,-0.0035400974516302734,normalized graph-mediated input,0
+RAFa4,unselected,0.07421875,WGAN-GP Full,-0.0029565422005424376,normalized graph-mediated input,0
+RAFa4,unselected,0.078125,WGAN-GP Full,-0.005742794109464922,normalized graph-mediated input,0
+RAFa4,unselected,0.08203125,WGAN-GP Full,0.0003906163801605175,normalized graph-mediated input,0
+RAFa4,unselected,0.0859375,WGAN-GP Full,0.01767619652988605,normalized graph-mediated input,0
+RAFa4,unselected,0.08984375,WGAN-GP Full,-0.0107865375312899,normalized graph-mediated input,0
+RAFa4,unselected,0.09375,WGAN-GP Full,-0.018411781655214586,normalized graph-mediated input,0
+RAFa4,unselected,0.09765625,WGAN-GP Full,-0.03714215350602694,normalized graph-mediated input,0
+RAFa4,unselected,0.1015625,WGAN-GP Full,-0.0019206331560683168,normalized graph-mediated input,0
+RAFa4,unselected,0.10546875,WGAN-GP Full,0.004177385821322702,normalized graph-mediated input,0
+RAFa4,unselected,0.109375,WGAN-GP Full,-0.014692036809527825,normalized graph-mediated input,0
+RAFa4,unselected,0.11328125,WGAN-GP Full,0.04907631108699963,normalized graph-mediated input,0
+RAFa4,unselected,0.1171875,WGAN-GP Full,0.029064174461498095,normalized graph-mediated input,0
+RAFa4,unselected,0.12109375,WGAN-GP Full,0.005991823678685201,normalized graph-mediated input,0
+RAFa4,unselected,0.125,WGAN-GP Full,-0.0020394134806514205,normalized graph-mediated input,0
+RAFa4,unselected,0.12890625,WGAN-GP Full,-0.03181205562762454,normalized graph-mediated input,0
+RAFa4,unselected,0.1328125,WGAN-GP Full,-0.0021321189030608697,normalized graph-mediated input,0
+RAFa4,unselected,0.13671875,WGAN-GP Full,-0.007703020613322773,normalized graph-mediated input,0
+RAFa4,unselected,0.140625,WGAN-GP Full,0.016658708997965205,normalized graph-mediated input,0
+RAFa4,unselected,0.14453125,WGAN-GP Full,0.02206558155596637,normalized graph-mediated input,0
+RAFa4,unselected,0.1484375,WGAN-GP Full,0.017914500867602906,normalized graph-mediated input,0
+RAFa4,unselected,0.15234375,WGAN-GP Full,0.022588502929399148,normalized graph-mediated input,0
+RAFa4,unselected,0.15625,WGAN-GP Full,0.007354393291857823,normalized graph-mediated input,0
+RAFa4,unselected,0.16015625,WGAN-GP Full,0.01068126304433143,normalized graph-mediated input,0
 RAFa4,unselected,0.1640625,WGAN-GP Full,0.012344984839420124,normalized graph-mediated input,0
-RAFa4,unselected,0.16796875,WGAN-GP Full,0.04274838210806273,normalized graph-mediated input,0
-RAFa4,unselected,0.171875,WGAN-GP Full,0.023321211585210617,normalized graph-mediated input,0
-RAFa4,unselected,0.17578125,WGAN-GP Full,0.03072570133145272,normalized graph-mediated input,0
-RAFa4,unselected,0.1796875,WGAN-GP Full,-0.006045961730063609,normalized graph-mediated input,0
-RAFa4,unselected,0.18359375,WGAN-GP Full,0.007991905992570415,normalized graph-mediated input,0
-RAFa4,unselected,0.1875,WGAN-GP Full,0.036033291575175624,normalized graph-mediated input,0
-RAFa4,unselected,0.19140625,WGAN-GP Full,0.03835724575722995,normalized graph-mediated input,0
-RAFa4,unselected,0.1953125,WGAN-GP Full,0.025778256722963935,normalized graph-mediated input,0
-RAFa4,unselected,0.19921875,WGAN-GP Full,0.0003547205449617345,normalized graph-mediated input,0
-RAFa4,unselected,0.203125,WGAN-GP Full,-0.0066658506996176165,normalized graph-mediated input,0
-RAFa4,unselected,0.20703125,WGAN-GP Full,0.010762752686570252,normalized graph-mediated input,0
-RAFa4,unselected,0.2109375,WGAN-GP Full,0.010919767561074361,normalized graph-mediated input,0
-RAFa4,unselected,0.21484375,WGAN-GP Full,0.041486296003219104,normalized graph-mediated input,0
-RAFa4,unselected,0.21875,WGAN-GP Full,-0.006549027059453103,normalized graph-mediated input,0
-RAFa4,unselected,0.22265625,WGAN-GP Full,-0.014661159063374661,normalized graph-mediated input,0
-RAFa4,unselected,0.2265625,WGAN-GP Full,0.007236656207313384,normalized graph-mediated input,0
-RAFa4,unselected,0.23046875,WGAN-GP Full,0.026049995062342103,normalized graph-mediated input,0
-RAFa4,unselected,0.234375,WGAN-GP Full,-0.015220265215329182,normalized graph-mediated input,0
-RAFa4,unselected,0.23828125,WGAN-GP Full,0.0046248265491123635,normalized graph-mediated input,0
-RAFa4,unselected,0.2421875,WGAN-GP Full,0.021777728619098703,normalized graph-mediated input,0
-RAFa4,unselected,0.24609375,WGAN-GP Full,-0.013292372515574281,normalized graph-mediated input,0
-RAFa4,unselected,0.25,WGAN-GP Full,0.036007067031369654,normalized graph-mediated input,0
-RAFa4,unselected,0.25390625,WGAN-GP Full,0.005865673119631851,normalized graph-mediated input,0
-RAFa4,unselected,0.2578125,WGAN-GP Full,-0.022041693727226922,normalized graph-mediated input,0
-RAFa4,unselected,0.26171875,WGAN-GP Full,-0.007980197549233544,normalized graph-mediated input,0
-RAFa4,unselected,0.265625,WGAN-GP Full,0.008161371155286647,normalized graph-mediated input,0
-RAFa4,unselected,0.26953125,WGAN-GP Full,0.024890457208705214,normalized graph-mediated input,0
+RAFa4,unselected,0.16796875,WGAN-GP Full,0.04274838210806255,normalized graph-mediated input,0
+RAFa4,unselected,0.171875,WGAN-GP Full,0.023321211585210565,normalized graph-mediated input,0
+RAFa4,unselected,0.17578125,WGAN-GP Full,0.03072570133145264,normalized graph-mediated input,0
+RAFa4,unselected,0.1796875,WGAN-GP Full,-0.006045961730063553,normalized graph-mediated input,0
+RAFa4,unselected,0.18359375,WGAN-GP Full,0.007991905992570427,normalized graph-mediated input,0
+RAFa4,unselected,0.1875,WGAN-GP Full,0.03603329157517559,normalized graph-mediated input,0
+RAFa4,unselected,0.19140625,WGAN-GP Full,0.03835724575722996,normalized graph-mediated input,0
+RAFa4,unselected,0.1953125,WGAN-GP Full,0.025778256722963987,normalized graph-mediated input,0
+RAFa4,unselected,0.19921875,WGAN-GP Full,0.0003547205449617088,normalized graph-mediated input,0
+RAFa4,unselected,0.203125,WGAN-GP Full,-0.0066658506996175836,normalized graph-mediated input,0
+RAFa4,unselected,0.20703125,WGAN-GP Full,0.010762752686570204,normalized graph-mediated input,0
+RAFa4,unselected,0.2109375,WGAN-GP Full,0.010919767561074352,normalized graph-mediated input,0
+RAFa4,unselected,0.21484375,WGAN-GP Full,0.04148629600321905,normalized graph-mediated input,0
+RAFa4,unselected,0.21875,WGAN-GP Full,-0.006549027059452998,normalized graph-mediated input,0
+RAFa4,unselected,0.22265625,WGAN-GP Full,-0.014661159063374576,normalized graph-mediated input,0
+RAFa4,unselected,0.2265625,WGAN-GP Full,0.007236656207313427,normalized graph-mediated input,0
+RAFa4,unselected,0.23046875,WGAN-GP Full,0.026049995062342034,normalized graph-mediated input,0
+RAFa4,unselected,0.234375,WGAN-GP Full,-0.015220265215329045,normalized graph-mediated input,0
+RAFa4,unselected,0.23828125,WGAN-GP Full,0.0046248265491123965,normalized graph-mediated input,0
+RAFa4,unselected,0.2421875,WGAN-GP Full,0.021777728619098633,normalized graph-mediated input,0
+RAFa4,unselected,0.24609375,WGAN-GP Full,-0.013292372515574243,normalized graph-mediated input,0
+RAFa4,unselected,0.25,WGAN-GP Full,0.036007067031369515,normalized graph-mediated input,0
+RAFa4,unselected,0.25390625,WGAN-GP Full,0.00586567311963182,normalized graph-mediated input,0
+RAFa4,unselected,0.2578125,WGAN-GP Full,-0.022041693727226853,normalized graph-mediated input,0
+RAFa4,unselected,0.26171875,WGAN-GP Full,-0.007980197549233594,normalized graph-mediated input,0
+RAFa4,unselected,0.265625,WGAN-GP Full,0.008161371155286545,normalized graph-mediated input,0
+RAFa4,unselected,0.26953125,WGAN-GP Full,0.024890457208705155,normalized graph-mediated input,0
 RAFa4,unselected,0.2734375,WGAN-GP Full,-0.015623027494679734,normalized graph-mediated input,0
-RAFa4,unselected,0.27734375,WGAN-GP Full,-0.004277866524558557,normalized graph-mediated input,0
-RAFa4,unselected,0.28125,WGAN-GP Full,0.008860281332522587,normalized graph-mediated input,0
-RAFa4,unselected,0.28515625,WGAN-GP Full,-0.003839284133820436,normalized graph-mediated input,0
-RAFa4,unselected,0.2890625,WGAN-GP Full,0.015854999073316518,normalized graph-mediated input,0
-RAFa4,unselected,0.29296875,WGAN-GP Full,0.029531924459911766,normalized graph-mediated input,0
-RAFa4,unselected,0.296875,WGAN-GP Full,-0.018432331736559567,normalized graph-mediated input,0
-RAFa4,unselected,0.30078125,WGAN-GP Full,0.008905824734311745,normalized graph-mediated input,0
-RAFa4,unselected,0.3046875,WGAN-GP Full,-0.005151781016358993,normalized graph-mediated input,0
-RAFa4,unselected,0.30859375,WGAN-GP Full,0.0014408541996575755,normalized graph-mediated input,0
-RAFa4,unselected,0.3125,WGAN-GP Full,0.016422302441030222,normalized graph-mediated input,0
-RAFa4,unselected,0.31640625,WGAN-GP Full,0.0035409098395816356,normalized graph-mediated input,0
-RAFa4,unselected,0.3203125,WGAN-GP Full,0.029551066293050886,normalized graph-mediated input,0
-RAFa4,unselected,0.32421875,WGAN-GP Full,0.014616739839614673,normalized graph-mediated input,0
-RAFa4,unselected,0.328125,WGAN-GP Full,0.02088403334240454,normalized graph-mediated input,0
-RAFa4,unselected,0.33203125,WGAN-GP Full,0.010328175113477982,normalized graph-mediated input,0
-RAFa4,unselected,0.3359375,WGAN-GP Full,0.029873617713606884,normalized graph-mediated input,0
-RAFa4,unselected,0.33984375,WGAN-GP Full,0.005207783284967119,normalized graph-mediated input,0
-RAFa4,unselected,0.34375,WGAN-GP Full,0.01993940874084952,normalized graph-mediated input,0
-RAFa4,unselected,0.34765625,WGAN-GP Full,-0.023650270547832607,normalized graph-mediated input,0
-RAFa4,unselected,0.3515625,WGAN-GP Full,0.00433388021869866,normalized graph-mediated input,0
-RAFa4,unselected,0.35546875,WGAN-GP Full,-0.019562279014321657,normalized graph-mediated input,0
-RAFa4,unselected,0.359375,WGAN-GP Full,-0.023922071578149712,normalized graph-mediated input,0
-RAFa4,unselected,0.36328125,WGAN-GP Full,0.008045127484673795,normalized graph-mediated input,0
-RAFa4,unselected,0.3671875,WGAN-GP Full,-0.014473066595021285,normalized graph-mediated input,0
-RAFa4,unselected,0.37109375,WGAN-GP Full,0.03536350979746532,normalized graph-mediated input,0
-RAFa4,unselected,0.375,WGAN-GP Full,0.02629194516471792,normalized graph-mediated input,0
-RAFa4,unselected,0.37890625,WGAN-GP Full,-0.013625099965893037,normalized graph-mediated input,0
-RAFa4,unselected,0.3828125,WGAN-GP Full,0.0028492599449119406,normalized graph-mediated input,0
-RAFa4,unselected,0.38671875,WGAN-GP Full,0.03675588363739995,normalized graph-mediated input,0
-RAFa4,unselected,0.390625,WGAN-GP Full,-0.015498583105783155,normalized graph-mediated input,0
-RAFa4,unselected,0.39453125,WGAN-GP Full,0.021897247285123534,normalized graph-mediated input,0
-RAFa4,unselected,0.3984375,WGAN-GP Full,-0.01885181357242387,normalized graph-mediated input,0
-RAFa4,unselected,0.40234375,WGAN-GP Full,0.032656412620581395,normalized graph-mediated input,0
-RAFa4,unselected,0.40625,WGAN-GP Full,0.009693254510104412,normalized graph-mediated input,0
-RAFa4,unselected,0.41015625,WGAN-GP Full,0.012906441554987515,normalized graph-mediated input,0
-RAFa4,unselected,0.4140625,WGAN-GP Full,0.010541093795052555,normalized graph-mediated input,0
-RAFa4,unselected,0.41796875,WGAN-GP Full,0.01801967350154986,normalized graph-mediated input,0
-RAFa4,unselected,0.421875,WGAN-GP Full,0.0307168111634201,normalized graph-mediated input,0
-RAFa4,unselected,0.42578125,WGAN-GP Full,-0.0026940280343068813,normalized graph-mediated input,0
-RAFa4,unselected,0.4296875,WGAN-GP Full,0.008136073797668812,normalized graph-mediated input,0
-RAFa4,unselected,0.43359375,WGAN-GP Full,-0.013346449828673172,normalized graph-mediated input,0
-RAFa4,unselected,0.4375,WGAN-GP Full,0.011061909040477286,normalized graph-mediated input,0
-RAFa4,unselected,0.44140625,WGAN-GP Full,-0.027105829570511563,normalized graph-mediated input,0
-RAFa4,unselected,0.4453125,WGAN-GP Full,0.006730904214263269,normalized graph-mediated input,0
-RAFa4,unselected,0.44921875,WGAN-GP Full,-0.017315066470067336,normalized graph-mediated input,0
-RAFa4,unselected,0.453125,WGAN-GP Full,-0.01055590626137694,normalized graph-mediated input,0
-RAFa4,unselected,0.45703125,WGAN-GP Full,-0.012142951014890935,normalized graph-mediated input,0
-RAFa4,unselected,0.4609375,WGAN-GP Full,-0.01426813982018718,normalized graph-mediated input,0
-RAFa4,unselected,0.46484375,WGAN-GP Full,0.022124393038028472,normalized graph-mediated input,0
-RAFa4,unselected,0.46875,WGAN-GP Full,0.019710919774953185,normalized graph-mediated input,0
-RAFa4,unselected,0.47265625,WGAN-GP Full,0.023507818238370774,normalized graph-mediated input,0
-RAFa4,unselected,0.4765625,WGAN-GP Full,-0.00017722301230171654,normalized graph-mediated input,0
-RAFa4,unselected,0.48046875,WGAN-GP Full,0.0125726390260467,normalized graph-mediated input,0
-RAFa4,unselected,0.484375,WGAN-GP Full,0.010482841724389623,normalized graph-mediated input,0
-RAFa4,unselected,0.48828125,WGAN-GP Full,0.015206057488106793,normalized graph-mediated input,0
-RAFa4,unselected,0.4921875,WGAN-GP Full,-0.005397231804855031,normalized graph-mediated input,0
-RAFa4,unselected,0.49609375,WGAN-GP Full,-0.01766725662924046,normalized graph-mediated input,0
-RAFa4,unselected,0.5,WGAN-GP Full,0.026038500458866767,normalized graph-mediated input,0
-RAFa4,unselected,0.50390625,WGAN-GP Full,-0.0012558848429947192,normalized graph-mediated input,0
-RAFa4,unselected,0.5078125,WGAN-GP Full,0.02829241829874602,normalized graph-mediated input,0
-RAFa4,unselected,0.51171875,WGAN-GP Full,0.021090285195169794,normalized graph-mediated input,0
-RAFa4,unselected,0.515625,WGAN-GP Full,0.035768287938090365,normalized graph-mediated input,0
-RAFa4,unselected,0.51953125,WGAN-GP Full,-0.022894851305687153,normalized graph-mediated input,0
-RAFa4,unselected,0.5234375,WGAN-GP Full,0.018951540053131554,normalized graph-mediated input,0
-RAFa4,unselected,0.52734375,WGAN-GP Full,0.008410321424490158,normalized graph-mediated input,0
-RAFa4,unselected,0.53125,WGAN-GP Full,-0.0007000970647120072,normalized graph-mediated input,0
-RAFa4,unselected,0.53515625,WGAN-GP Full,0.008897444487396966,normalized graph-mediated input,0
-RAFa4,unselected,0.5390625,WGAN-GP Full,-0.002733623442193077,normalized graph-mediated input,0
-RAFa4,unselected,0.54296875,WGAN-GP Full,0.03263063099368522,normalized graph-mediated input,0
-RAFa4,unselected,0.546875,WGAN-GP Full,0.0018067467628070588,normalized graph-mediated input,0
-RAFa4,unselected,0.55078125,WGAN-GP Full,-0.007187236474389605,normalized graph-mediated input,0
-RAFa4,unselected,0.5546875,WGAN-GP Full,-0.025594151390736047,normalized graph-mediated input,0
-RAFa4,unselected,0.55859375,WGAN-GP Full,0.030266684136424395,normalized graph-mediated input,0
-RAFa4,unselected,0.5625,WGAN-GP Full,-0.0020119917603037985,normalized graph-mediated input,0
-RAFa4,unselected,0.56640625,WGAN-GP Full,-0.0014185786405365216,normalized graph-mediated input,0
-RAFa4,unselected,0.5703125,WGAN-GP Full,-0.024190506817378943,normalized graph-mediated input,0
-RAFa4,unselected,0.57421875,WGAN-GP Full,0.00464256511908657,normalized graph-mediated input,0
-RAFa4,unselected,0.578125,WGAN-GP Full,-0.0034894047615306703,normalized graph-mediated input,0
-RAFa4,unselected,0.58203125,WGAN-GP Full,0.016514718666663503,normalized graph-mediated input,0
-RAFa4,unselected,0.5859375,WGAN-GP Full,0.025536242963506848,normalized graph-mediated input,0
-RAFa4,unselected,0.58984375,WGAN-GP Full,0.007546191873810009,normalized graph-mediated input,0
-RAFa4,unselected,0.59375,WGAN-GP Full,0.024702036533197323,normalized graph-mediated input,0
-RAFa4,unselected,0.59765625,WGAN-GP Full,-0.012245695477985721,normalized graph-mediated input,0
-RAFa4,unselected,0.6015625,WGAN-GP Full,-0.02102009468372778,normalized graph-mediated input,0
-RAFa4,unselected,0.60546875,WGAN-GP Full,0.022177165271550572,normalized graph-mediated input,0
-RAFa4,unselected,0.609375,WGAN-GP Full,0.01617590238041618,normalized graph-mediated input,0
-RAFa4,unselected,0.61328125,WGAN-GP Full,0.003856765954454709,normalized graph-mediated input,0
-RAFa4,unselected,0.6171875,WGAN-GP Full,0.0353590578312586,normalized graph-mediated input,0
-RAFa4,unselected,0.62109375,WGAN-GP Full,0.022911765934805567,normalized graph-mediated input,0
-RAFa4,unselected,0.625,WGAN-GP Full,0.026298382700014028,normalized graph-mediated input,0
-RAFa4,unselected,0.62890625,WGAN-GP Full,0.03682562646115128,normalized graph-mediated input,0
-RAFa4,unselected,0.6328125,WGAN-GP Full,0.01954814121019386,normalized graph-mediated input,0
-RAFa4,unselected,0.63671875,WGAN-GP Full,-0.01267514282176962,normalized graph-mediated input,0
-RAFa4,unselected,0.640625,WGAN-GP Full,-0.021955272259809453,normalized graph-mediated input,0
-RAFa4,unselected,0.64453125,WGAN-GP Full,0.020090281646520457,normalized graph-mediated input,0
-RAFa4,unselected,0.6484375,WGAN-GP Full,0.009750724905935088,normalized graph-mediated input,0
-RAFa4,unselected,0.65234375,WGAN-GP Full,0.01932424786250584,normalized graph-mediated input,0
-RAFa4,unselected,0.65625,WGAN-GP Full,0.02809592558173954,normalized graph-mediated input,0
-RAFa4,unselected,0.66015625,WGAN-GP Full,0.025132698283623228,normalized graph-mediated input,0
-RAFa4,unselected,0.6640625,WGAN-GP Full,0.03190726609760236,normalized graph-mediated input,0
-RAFa4,unselected,0.66796875,WGAN-GP Full,0.026022770826922177,normalized graph-mediated input,0
-RAFa4,unselected,0.671875,WGAN-GP Full,-0.031518288963102006,normalized graph-mediated input,0
-RAFa4,unselected,0.67578125,WGAN-GP Full,-0.019349218797023067,normalized graph-mediated input,0
-RAFa4,unselected,0.6796875,WGAN-GP Full,0.004846542609996029,normalized graph-mediated input,0
-RAFa4,unselected,0.68359375,WGAN-GP Full,-0.005376433603321174,normalized graph-mediated input,0
-RAFa4,unselected,0.6875,WGAN-GP Full,0.016872441786013374,normalized graph-mediated input,0
-RAFa4,unselected,0.69140625,WGAN-GP Full,-0.021438599036578694,normalized graph-mediated input,0
-RAFa4,unselected,0.6953125,WGAN-GP Full,0.022140341383963966,normalized graph-mediated input,0
-RAFa4,unselected,0.69921875,WGAN-GP Full,-0.017885584342460865,normalized graph-mediated input,0
-RAFa4,unselected,0.703125,WGAN-GP Full,-0.011130507353048292,normalized graph-mediated input,0
-RAFa4,unselected,0.70703125,WGAN-GP Full,0.013117351398754848,normalized graph-mediated input,0
-RAFa4,unselected,0.7109375,WGAN-GP Full,0.0035711281850567826,normalized graph-mediated input,0
-RAFa4,unselected,0.71484375,WGAN-GP Full,-0.016628049392106985,normalized graph-mediated input,0
-RAFa4,unselected,0.71875,WGAN-GP Full,-0.007158517036366874,normalized graph-mediated input,0
-RAFa4,unselected,0.72265625,WGAN-GP Full,-0.008302333896179268,normalized graph-mediated input,0
-RAFa4,unselected,0.7265625,WGAN-GP Full,0.028642247849888367,normalized graph-mediated input,0
-RAFa4,unselected,0.73046875,WGAN-GP Full,0.010657693171486288,normalized graph-mediated input,0
-RAFa4,unselected,0.734375,WGAN-GP Full,-0.019560935910309104,normalized graph-mediated input,0
-RAFa4,unselected,0.73828125,WGAN-GP Full,-0.00661734975833652,normalized graph-mediated input,0
-RAFa4,unselected,0.7421875,WGAN-GP Full,0.020867330717831423,normalized graph-mediated input,0
-RAFa4,unselected,0.74609375,WGAN-GP Full,-0.025263137158106446,normalized graph-mediated input,0
-RAFa4,unselected,0.75,WGAN-GP Full,-0.022858803251633548,normalized graph-mediated input,0
-RAFa4,unselected,0.75390625,WGAN-GP Full,-0.007508345961759667,normalized graph-mediated input,0
-RAFa4,unselected,0.7578125,WGAN-GP Full,-0.019921739598777154,normalized graph-mediated input,0
-RAFa4,unselected,0.76171875,WGAN-GP Full,0.0013021864158635889,normalized graph-mediated input,0
-RAFa4,unselected,0.765625,WGAN-GP Full,-0.005838381650330376,normalized graph-mediated input,0
-RAFa4,unselected,0.76953125,WGAN-GP Full,0.01107505262334278,normalized graph-mediated input,0
-RAFa4,unselected,0.7734375,WGAN-GP Full,0.017903418114102645,normalized graph-mediated input,0
-RAFa4,unselected,0.77734375,WGAN-GP Full,-0.0054190607805006666,normalized graph-mediated input,0
-RAFa4,unselected,0.78125,WGAN-GP Full,-0.005798805871344896,normalized graph-mediated input,0
-RAFa4,unselected,0.78515625,WGAN-GP Full,0.001519840171896538,normalized graph-mediated input,0
-RAFa4,unselected,0.7890625,WGAN-GP Full,-0.016208164978955532,normalized graph-mediated input,0
-RAFa4,unselected,0.79296875,WGAN-GP Full,0.00893276853572997,normalized graph-mediated input,0
-RAFa4,unselected,0.796875,WGAN-GP Full,-0.02402415122570515,normalized graph-mediated input,0
-RAFa4,unselected,0.80078125,WGAN-GP Full,-0.0008402150533728853,normalized graph-mediated input,0
-RAFa4,unselected,0.8046875,WGAN-GP Full,0.015934068342962744,normalized graph-mediated input,0
-RAFa4,unselected,0.80859375,WGAN-GP Full,0.011578934099464646,normalized graph-mediated input,0
-RAFa4,unselected,0.8125,WGAN-GP Full,0.01687723872968263,normalized graph-mediated input,0
-RAFa4,unselected,0.81640625,WGAN-GP Full,-0.013689851420937873,normalized graph-mediated input,0
-RAFa4,unselected,0.8203125,WGAN-GP Full,-0.01632434172062255,normalized graph-mediated input,0
-RAFa4,unselected,0.82421875,WGAN-GP Full,0.008797926952289795,normalized graph-mediated input,0
-RAFa4,unselected,0.828125,WGAN-GP Full,-0.007568115806962398,normalized graph-mediated input,0
-RAFa4,unselected,0.83203125,WGAN-GP Full,0.03176408942080206,normalized graph-mediated input,0
-RAFa4,unselected,0.8359375,WGAN-GP Full,0.023068796725991873,normalized graph-mediated input,0
-RAFa4,unselected,0.83984375,WGAN-GP Full,0.013018782868410291,normalized graph-mediated input,0
-RAFa4,unselected,0.84375,WGAN-GP Full,0.003693515671639464,normalized graph-mediated input,0
-RAFa4,unselected,0.84765625,WGAN-GP Full,0.03293485737310307,normalized graph-mediated input,0
-RAFa4,unselected,0.8515625,WGAN-GP Full,-0.022773693174405394,normalized graph-mediated input,0
-RAFa4,unselected,0.85546875,WGAN-GP Full,0.015315903826840843,normalized graph-mediated input,0
-RAFa4,unselected,0.859375,WGAN-GP Full,0.04233634117119739,normalized graph-mediated input,0
-RAFa4,unselected,0.86328125,WGAN-GP Full,0.017387210387671458,normalized graph-mediated input,0
-RAFa4,unselected,0.8671875,WGAN-GP Full,0.010798390799503224,normalized graph-mediated input,0
-RAFa4,unselected,0.87109375,WGAN-GP Full,0.016478913588812382,normalized graph-mediated input,0
-RAFa4,unselected,0.875,WGAN-GP Full,0.012056811789043071,normalized graph-mediated input,0
-RAFa4,unselected,0.87890625,WGAN-GP Full,0.02743719933044878,normalized graph-mediated input,0
-RAFa4,unselected,0.8828125,WGAN-GP Full,0.006513051477600524,normalized graph-mediated input,0
-RAFa4,unselected,0.88671875,WGAN-GP Full,-0.020418301245509564,normalized graph-mediated input,0
-RAFa4,unselected,0.890625,WGAN-GP Full,0.03258685913617792,normalized graph-mediated input,0
-RAFa4,unselected,0.89453125,WGAN-GP Full,-0.02416781550985174,normalized graph-mediated input,0
-RAFa4,unselected,0.8984375,WGAN-GP Full,0.010230970930265842,normalized graph-mediated input,0
-RAFa4,unselected,0.90234375,WGAN-GP Full,0.011479258237464386,normalized graph-mediated input,0
-RAFa4,unselected,0.90625,WGAN-GP Full,0.02318119192613684,normalized graph-mediated input,0
-RAFa4,unselected,0.91015625,WGAN-GP Full,-0.02656543960650442,normalized graph-mediated input,0
-RAFa4,unselected,0.9140625,WGAN-GP Full,0.0100288390064767,normalized graph-mediated input,0
-RAFa4,unselected,0.91796875,WGAN-GP Full,-0.015771729143244807,normalized graph-mediated input,0
-RAFa4,unselected,0.921875,WGAN-GP Full,-0.025695266015331165,normalized graph-mediated input,0
-RAFa4,unselected,0.92578125,WGAN-GP Full,-0.0157522010882565,normalized graph-mediated input,0
-RAFa4,unselected,0.9296875,WGAN-GP Full,-0.00396539851493418,normalized graph-mediated input,0
-RAFa4,unselected,0.93359375,WGAN-GP Full,0.006000218419251411,normalized graph-mediated input,0
-RAFa4,unselected,0.9375,WGAN-GP Full,0.0015622476475225277,normalized graph-mediated input,0
-RAFa4,unselected,0.94140625,WGAN-GP Full,-0.013494549097679356,normalized graph-mediated input,0
-RAFa4,unselected,0.9453125,WGAN-GP Full,0.019458608400927294,normalized graph-mediated input,0
-RAFa4,unselected,0.94921875,WGAN-GP Full,-0.019803425777778775,normalized graph-mediated input,0
-RAFa4,unselected,0.953125,WGAN-GP Full,0.03455226200696819,normalized graph-mediated input,0
-RAFa4,unselected,0.95703125,WGAN-GP Full,-0.025664276025101723,normalized graph-mediated input,0
-RAFa4,unselected,0.9609375,WGAN-GP Full,0.01202890531655114,normalized graph-mediated input,0
-RAFa4,unselected,0.96484375,WGAN-GP Full,0.005080562897188855,normalized graph-mediated input,0
-RAFa4,unselected,0.96875,WGAN-GP Full,0.025358689075639675,normalized graph-mediated input,0
-RAFa4,unselected,0.97265625,WGAN-GP Full,0.0008568776581087236,normalized graph-mediated input,0
-RAFa4,unselected,0.9765625,WGAN-GP Full,-0.018725051341000568,normalized graph-mediated input,0
-RAFa4,unselected,0.98046875,WGAN-GP Full,0.026407779650247966,normalized graph-mediated input,0
-RAFa4,unselected,0.984375,WGAN-GP Full,0.04195775496516587,normalized graph-mediated input,0
-RAFa4,unselected,0.98828125,WGAN-GP Full,0.028005823361492658,normalized graph-mediated input,0
-RAFa4,unselected,0.9921875,WGAN-GP Full,-0.009726889862418856,normalized graph-mediated input,0
-RAFa4,unselected,0.99609375,WGAN-GP Full,-0.02284863748145503,normalized graph-mediated input,0
+RAFa4,unselected,0.27734375,WGAN-GP Full,-0.004277866524558667,normalized graph-mediated input,0
+RAFa4,unselected,0.28125,WGAN-GP Full,0.008860281332522528,normalized graph-mediated input,0
+RAFa4,unselected,0.28515625,WGAN-GP Full,-0.0038392841338204323,normalized graph-mediated input,0
+RAFa4,unselected,0.2890625,WGAN-GP Full,0.0158549990733165,normalized graph-mediated input,0
+RAFa4,unselected,0.29296875,WGAN-GP Full,0.02953192445991171,normalized graph-mediated input,0
+RAFa4,unselected,0.296875,WGAN-GP Full,-0.01843233173655942,normalized graph-mediated input,0
+RAFa4,unselected,0.30078125,WGAN-GP Full,0.008905824734311703,normalized graph-mediated input,0
+RAFa4,unselected,0.3046875,WGAN-GP Full,-0.005151781016359044,normalized graph-mediated input,0
+RAFa4,unselected,0.30859375,WGAN-GP Full,0.001440854199657447,normalized graph-mediated input,0
+RAFa4,unselected,0.3125,WGAN-GP Full,0.0164223024410301,normalized graph-mediated input,0
+RAFa4,unselected,0.31640625,WGAN-GP Full,0.0035409098395816994,normalized graph-mediated input,0
+RAFa4,unselected,0.3203125,WGAN-GP Full,0.029551066293050817,normalized graph-mediated input,0
+RAFa4,unselected,0.32421875,WGAN-GP Full,0.014616739839614742,normalized graph-mediated input,0
+RAFa4,unselected,0.328125,WGAN-GP Full,0.020884033342404493,normalized graph-mediated input,0
+RAFa4,unselected,0.33203125,WGAN-GP Full,0.010328175113477967,normalized graph-mediated input,0
+RAFa4,unselected,0.3359375,WGAN-GP Full,0.029873617713606793,normalized graph-mediated input,0
+RAFa4,unselected,0.33984375,WGAN-GP Full,0.005207783284967178,normalized graph-mediated input,0
+RAFa4,unselected,0.34375,WGAN-GP Full,0.01993940874084947,normalized graph-mediated input,0
+RAFa4,unselected,0.34765625,WGAN-GP Full,-0.023650270547832454,normalized graph-mediated input,0
+RAFa4,unselected,0.3515625,WGAN-GP Full,0.004333880218698606,normalized graph-mediated input,0
+RAFa4,unselected,0.35546875,WGAN-GP Full,-0.01956227901432156,normalized graph-mediated input,0
+RAFa4,unselected,0.359375,WGAN-GP Full,-0.023922071578149615,normalized graph-mediated input,0
+RAFa4,unselected,0.36328125,WGAN-GP Full,0.008045127484673793,normalized graph-mediated input,0
+RAFa4,unselected,0.3671875,WGAN-GP Full,-0.014473066595021192,normalized graph-mediated input,0
+RAFa4,unselected,0.37109375,WGAN-GP Full,0.03536350979746525,normalized graph-mediated input,0
+RAFa4,unselected,0.375,WGAN-GP Full,0.026291945164717903,normalized graph-mediated input,0
+RAFa4,unselected,0.37890625,WGAN-GP Full,-0.013625099965892916,normalized graph-mediated input,0
+RAFa4,unselected,0.3828125,WGAN-GP Full,0.0028492599449119953,normalized graph-mediated input,0
+RAFa4,unselected,0.38671875,WGAN-GP Full,0.03675588363739982,normalized graph-mediated input,0
+RAFa4,unselected,0.390625,WGAN-GP Full,-0.015498583105783158,normalized graph-mediated input,0
+RAFa4,unselected,0.39453125,WGAN-GP Full,0.021897247285123492,normalized graph-mediated input,0
+RAFa4,unselected,0.3984375,WGAN-GP Full,-0.018851813572423846,normalized graph-mediated input,0
+RAFa4,unselected,0.40234375,WGAN-GP Full,0.03265641262058132,normalized graph-mediated input,0
+RAFa4,unselected,0.40625,WGAN-GP Full,0.009693254510104481,normalized graph-mediated input,0
+RAFa4,unselected,0.41015625,WGAN-GP Full,0.012906441554987462,normalized graph-mediated input,0
+RAFa4,unselected,0.4140625,WGAN-GP Full,0.01054109379505247,normalized graph-mediated input,0
+RAFa4,unselected,0.41796875,WGAN-GP Full,0.018019673501549757,normalized graph-mediated input,0
+RAFa4,unselected,0.421875,WGAN-GP Full,0.030716811163420003,normalized graph-mediated input,0
+RAFa4,unselected,0.42578125,WGAN-GP Full,-0.0026940280343068657,normalized graph-mediated input,0
+RAFa4,unselected,0.4296875,WGAN-GP Full,0.008136073797668831,normalized graph-mediated input,0
+RAFa4,unselected,0.43359375,WGAN-GP Full,-0.01334644982867321,normalized graph-mediated input,0
+RAFa4,unselected,0.4375,WGAN-GP Full,0.011061909040477226,normalized graph-mediated input,0
+RAFa4,unselected,0.44140625,WGAN-GP Full,-0.027105829570511393,normalized graph-mediated input,0
+RAFa4,unselected,0.4453125,WGAN-GP Full,0.006730904214263156,normalized graph-mediated input,0
+RAFa4,unselected,0.44921875,WGAN-GP Full,-0.017315066470067385,normalized graph-mediated input,0
+RAFa4,unselected,0.453125,WGAN-GP Full,-0.010555906261376886,normalized graph-mediated input,0
+RAFa4,unselected,0.45703125,WGAN-GP Full,-0.012142951014890853,normalized graph-mediated input,0
+RAFa4,unselected,0.4609375,WGAN-GP Full,-0.014268139820187141,normalized graph-mediated input,0
+RAFa4,unselected,0.46484375,WGAN-GP Full,0.022124393038028482,normalized graph-mediated input,0
+RAFa4,unselected,0.46875,WGAN-GP Full,0.019710919774953126,normalized graph-mediated input,0
+RAFa4,unselected,0.47265625,WGAN-GP Full,0.023507818238370785,normalized graph-mediated input,0
+RAFa4,unselected,0.4765625,WGAN-GP Full,-0.00017722301230154925,normalized graph-mediated input,0
+RAFa4,unselected,0.48046875,WGAN-GP Full,0.012572639026046835,normalized graph-mediated input,0
+RAFa4,unselected,0.484375,WGAN-GP Full,0.010482841724389569,normalized graph-mediated input,0
+RAFa4,unselected,0.48828125,WGAN-GP Full,0.015206057488106722,normalized graph-mediated input,0
+RAFa4,unselected,0.4921875,WGAN-GP Full,-0.005397231804854996,normalized graph-mediated input,0
+RAFa4,unselected,0.49609375,WGAN-GP Full,-0.01766725662924043,normalized graph-mediated input,0
+RAFa4,unselected,0.5,WGAN-GP Full,0.026038500458866753,normalized graph-mediated input,0
+RAFa4,unselected,0.50390625,WGAN-GP Full,-0.0012558848429946655,normalized graph-mediated input,0
+RAFa4,unselected,0.5078125,WGAN-GP Full,0.028292418298746028,normalized graph-mediated input,0
+RAFa4,unselected,0.51171875,WGAN-GP Full,0.021090285195169766,normalized graph-mediated input,0
+RAFa4,unselected,0.515625,WGAN-GP Full,0.03576828793809028,normalized graph-mediated input,0
+RAFa4,unselected,0.51953125,WGAN-GP Full,-0.022894851305687035,normalized graph-mediated input,0
+RAFa4,unselected,0.5234375,WGAN-GP Full,0.01895154005313152,normalized graph-mediated input,0
+RAFa4,unselected,0.52734375,WGAN-GP Full,0.008410321424490176,normalized graph-mediated input,0
+RAFa4,unselected,0.53125,WGAN-GP Full,-0.0007000970647120648,normalized graph-mediated input,0
+RAFa4,unselected,0.53515625,WGAN-GP Full,0.008897444487396825,normalized graph-mediated input,0
+RAFa4,unselected,0.5390625,WGAN-GP Full,-0.0027336234421930184,normalized graph-mediated input,0
+RAFa4,unselected,0.54296875,WGAN-GP Full,0.03263063099368517,normalized graph-mediated input,0
+RAFa4,unselected,0.546875,WGAN-GP Full,0.0018067467628071585,normalized graph-mediated input,0
+RAFa4,unselected,0.55078125,WGAN-GP Full,-0.007187236474389457,normalized graph-mediated input,0
+RAFa4,unselected,0.5546875,WGAN-GP Full,-0.025594151390735915,normalized graph-mediated input,0
+RAFa4,unselected,0.55859375,WGAN-GP Full,0.03026668413642432,normalized graph-mediated input,0
+RAFa4,unselected,0.5625,WGAN-GP Full,-0.0020119917603037903,normalized graph-mediated input,0
+RAFa4,unselected,0.56640625,WGAN-GP Full,-0.0014185786405364715,normalized graph-mediated input,0
+RAFa4,unselected,0.5703125,WGAN-GP Full,-0.024190506817378797,normalized graph-mediated input,0
+RAFa4,unselected,0.57421875,WGAN-GP Full,0.004642565119086578,normalized graph-mediated input,0
+RAFa4,unselected,0.578125,WGAN-GP Full,-0.0034894047615306118,normalized graph-mediated input,0
+RAFa4,unselected,0.58203125,WGAN-GP Full,0.01651471866666344,normalized graph-mediated input,0
+RAFa4,unselected,0.5859375,WGAN-GP Full,0.02553624296350678,normalized graph-mediated input,0
+RAFa4,unselected,0.58984375,WGAN-GP Full,0.007546191873809957,normalized graph-mediated input,0
+RAFa4,unselected,0.59375,WGAN-GP Full,0.024702036533197313,normalized graph-mediated input,0
+RAFa4,unselected,0.59765625,WGAN-GP Full,-0.012245695477985574,normalized graph-mediated input,0
+RAFa4,unselected,0.6015625,WGAN-GP Full,-0.0210200946837277,normalized graph-mediated input,0
+RAFa4,unselected,0.60546875,WGAN-GP Full,0.022177165271550482,normalized graph-mediated input,0
+RAFa4,unselected,0.609375,WGAN-GP Full,0.016175902380416125,normalized graph-mediated input,0
+RAFa4,unselected,0.61328125,WGAN-GP Full,0.003856765954454666,normalized graph-mediated input,0
+RAFa4,unselected,0.6171875,WGAN-GP Full,0.03535905783125853,normalized graph-mediated input,0
+RAFa4,unselected,0.62109375,WGAN-GP Full,0.022911765934805668,normalized graph-mediated input,0
+RAFa4,unselected,0.625,WGAN-GP Full,0.026298382700014087,normalized graph-mediated input,0
+RAFa4,unselected,0.62890625,WGAN-GP Full,0.03682562646115122,normalized graph-mediated input,0
+RAFa4,unselected,0.6328125,WGAN-GP Full,0.019548141210193878,normalized graph-mediated input,0
+RAFa4,unselected,0.63671875,WGAN-GP Full,-0.012675142821769578,normalized graph-mediated input,0
+RAFa4,unselected,0.640625,WGAN-GP Full,-0.02195527225980944,normalized graph-mediated input,0
+RAFa4,unselected,0.64453125,WGAN-GP Full,0.020090281646520415,normalized graph-mediated input,0
+RAFa4,unselected,0.6484375,WGAN-GP Full,0.009750724905935117,normalized graph-mediated input,0
+RAFa4,unselected,0.65234375,WGAN-GP Full,0.019324247862505865,normalized graph-mediated input,0
+RAFa4,unselected,0.65625,WGAN-GP Full,0.02809592558173956,normalized graph-mediated input,0
+RAFa4,unselected,0.66015625,WGAN-GP Full,0.02513269828362322,normalized graph-mediated input,0
+RAFa4,unselected,0.6640625,WGAN-GP Full,0.031907266097602284,normalized graph-mediated input,0
+RAFa4,unselected,0.66796875,WGAN-GP Full,0.02602277082692216,normalized graph-mediated input,0
+RAFa4,unselected,0.671875,WGAN-GP Full,-0.031518288963101826,normalized graph-mediated input,0
+RAFa4,unselected,0.67578125,WGAN-GP Full,-0.019349218797022994,normalized graph-mediated input,0
+RAFa4,unselected,0.6796875,WGAN-GP Full,0.004846542609996076,normalized graph-mediated input,0
+RAFa4,unselected,0.68359375,WGAN-GP Full,-0.005376433603321049,normalized graph-mediated input,0
+RAFa4,unselected,0.6875,WGAN-GP Full,0.01687244178601343,normalized graph-mediated input,0
+RAFa4,unselected,0.69140625,WGAN-GP Full,-0.02143859903657863,normalized graph-mediated input,0
+RAFa4,unselected,0.6953125,WGAN-GP Full,0.022140341383963785,normalized graph-mediated input,0
+RAFa4,unselected,0.69921875,WGAN-GP Full,-0.01788558434246082,normalized graph-mediated input,0
+RAFa4,unselected,0.703125,WGAN-GP Full,-0.011130507353048274,normalized graph-mediated input,0
+RAFa4,unselected,0.70703125,WGAN-GP Full,0.013117351398754867,normalized graph-mediated input,0
+RAFa4,unselected,0.7109375,WGAN-GP Full,0.0035711281850568017,normalized graph-mediated input,0
+RAFa4,unselected,0.71484375,WGAN-GP Full,-0.016628049392106905,normalized graph-mediated input,0
+RAFa4,unselected,0.71875,WGAN-GP Full,-0.007158517036366908,normalized graph-mediated input,0
+RAFa4,unselected,0.72265625,WGAN-GP Full,-0.008302333896179296,normalized graph-mediated input,0
+RAFa4,unselected,0.7265625,WGAN-GP Full,0.028642247849888294,normalized graph-mediated input,0
+RAFa4,unselected,0.73046875,WGAN-GP Full,0.010657693171486302,normalized graph-mediated input,0
+RAFa4,unselected,0.734375,WGAN-GP Full,-0.019560935910309014,normalized graph-mediated input,0
+RAFa4,unselected,0.73828125,WGAN-GP Full,-0.006617349758336506,normalized graph-mediated input,0
+RAFa4,unselected,0.7421875,WGAN-GP Full,0.020867330717831343,normalized graph-mediated input,0
+RAFa4,unselected,0.74609375,WGAN-GP Full,-0.02526313715810635,normalized graph-mediated input,0
+RAFa4,unselected,0.75,WGAN-GP Full,-0.02285880325163347,normalized graph-mediated input,0
+RAFa4,unselected,0.75390625,WGAN-GP Full,-0.0075083459617596715,normalized graph-mediated input,0
+RAFa4,unselected,0.7578125,WGAN-GP Full,-0.019921739598777063,normalized graph-mediated input,0
+RAFa4,unselected,0.76171875,WGAN-GP Full,0.0013021864158636253,normalized graph-mediated input,0
+RAFa4,unselected,0.765625,WGAN-GP Full,-0.005838381650330402,normalized graph-mediated input,0
+RAFa4,unselected,0.76953125,WGAN-GP Full,0.01107505262334275,normalized graph-mediated input,0
+RAFa4,unselected,0.7734375,WGAN-GP Full,0.01790341811410256,normalized graph-mediated input,0
+RAFa4,unselected,0.77734375,WGAN-GP Full,-0.0054190607805006,normalized graph-mediated input,0
+RAFa4,unselected,0.78125,WGAN-GP Full,-0.005798805871344965,normalized graph-mediated input,0
+RAFa4,unselected,0.78515625,WGAN-GP Full,0.0015198401718965822,normalized graph-mediated input,0
+RAFa4,unselected,0.7890625,WGAN-GP Full,-0.01620816497895544,normalized graph-mediated input,0
+RAFa4,unselected,0.79296875,WGAN-GP Full,0.008932768535729935,normalized graph-mediated input,0
+RAFa4,unselected,0.796875,WGAN-GP Full,-0.024024151225705056,normalized graph-mediated input,0
+RAFa4,unselected,0.80078125,WGAN-GP Full,-0.0008402150533729871,normalized graph-mediated input,0
+RAFa4,unselected,0.8046875,WGAN-GP Full,0.015934068342962654,normalized graph-mediated input,0
+RAFa4,unselected,0.80859375,WGAN-GP Full,0.01157893409946451,normalized graph-mediated input,0
+RAFa4,unselected,0.8125,WGAN-GP Full,0.016877238729682546,normalized graph-mediated input,0
+RAFa4,unselected,0.81640625,WGAN-GP Full,-0.013689851420937727,normalized graph-mediated input,0
+RAFa4,unselected,0.8203125,WGAN-GP Full,-0.016324341720622484,normalized graph-mediated input,0
+RAFa4,unselected,0.82421875,WGAN-GP Full,0.00879792695228966,normalized graph-mediated input,0
+RAFa4,unselected,0.828125,WGAN-GP Full,-0.007568115806962422,normalized graph-mediated input,0
+RAFa4,unselected,0.83203125,WGAN-GP Full,0.03176408942080191,normalized graph-mediated input,0
+RAFa4,unselected,0.8359375,WGAN-GP Full,0.023068796725991898,normalized graph-mediated input,0
+RAFa4,unselected,0.83984375,WGAN-GP Full,0.01301878286841026,normalized graph-mediated input,0
+RAFa4,unselected,0.84375,WGAN-GP Full,0.0036935156716394945,normalized graph-mediated input,0
+RAFa4,unselected,0.84765625,WGAN-GP Full,0.032934857373103005,normalized graph-mediated input,0
+RAFa4,unselected,0.8515625,WGAN-GP Full,-0.022773693174405304,normalized graph-mediated input,0
+RAFa4,unselected,0.85546875,WGAN-GP Full,0.015315903826840848,normalized graph-mediated input,0
+RAFa4,unselected,0.859375,WGAN-GP Full,0.04233634117119732,normalized graph-mediated input,0
+RAFa4,unselected,0.86328125,WGAN-GP Full,0.017387210387671496,normalized graph-mediated input,0
+RAFa4,unselected,0.8671875,WGAN-GP Full,0.01079839079950333,normalized graph-mediated input,0
+RAFa4,unselected,0.87109375,WGAN-GP Full,0.01647891358881231,normalized graph-mediated input,0
+RAFa4,unselected,0.875,WGAN-GP Full,0.012056811789043075,normalized graph-mediated input,0
+RAFa4,unselected,0.87890625,WGAN-GP Full,0.027437199330448695,normalized graph-mediated input,0
+RAFa4,unselected,0.8828125,WGAN-GP Full,0.006513051477600556,normalized graph-mediated input,0
+RAFa4,unselected,0.88671875,WGAN-GP Full,-0.02041830124550947,normalized graph-mediated input,0
+RAFa4,unselected,0.890625,WGAN-GP Full,0.032586859136177836,normalized graph-mediated input,0
+RAFa4,unselected,0.89453125,WGAN-GP Full,-0.02416781550985169,normalized graph-mediated input,0
+RAFa4,unselected,0.8984375,WGAN-GP Full,0.010230970930265848,normalized graph-mediated input,0
+RAFa4,unselected,0.90234375,WGAN-GP Full,0.011479258237464334,normalized graph-mediated input,0
+RAFa4,unselected,0.90625,WGAN-GP Full,0.02318119192613677,normalized graph-mediated input,0
+RAFa4,unselected,0.91015625,WGAN-GP Full,-0.0265654396065043,normalized graph-mediated input,0
+RAFa4,unselected,0.9140625,WGAN-GP Full,0.01002883900647667,normalized graph-mediated input,0
+RAFa4,unselected,0.91796875,WGAN-GP Full,-0.015771729143244748,normalized graph-mediated input,0
+RAFa4,unselected,0.921875,WGAN-GP Full,-0.02569526601533113,normalized graph-mediated input,0
+RAFa4,unselected,0.92578125,WGAN-GP Full,-0.015752201088256475,normalized graph-mediated input,0
+RAFa4,unselected,0.9296875,WGAN-GP Full,-0.003965398514934232,normalized graph-mediated input,0
+RAFa4,unselected,0.93359375,WGAN-GP Full,0.00600021841925135,normalized graph-mediated input,0
+RAFa4,unselected,0.9375,WGAN-GP Full,0.0015622476475226075,normalized graph-mediated input,0
+RAFa4,unselected,0.94140625,WGAN-GP Full,-0.013494549097679349,normalized graph-mediated input,0
+RAFa4,unselected,0.9453125,WGAN-GP Full,0.01945860840092719,normalized graph-mediated input,0
+RAFa4,unselected,0.94921875,WGAN-GP Full,-0.019803425777778737,normalized graph-mediated input,0
+RAFa4,unselected,0.953125,WGAN-GP Full,0.034552262006968086,normalized graph-mediated input,0
+RAFa4,unselected,0.95703125,WGAN-GP Full,-0.025664276025101636,normalized graph-mediated input,0
+RAFa4,unselected,0.9609375,WGAN-GP Full,0.012028905316551049,normalized graph-mediated input,0
+RAFa4,unselected,0.96484375,WGAN-GP Full,0.005080562897188769,normalized graph-mediated input,0
+RAFa4,unselected,0.96875,WGAN-GP Full,0.0253586890756395,normalized graph-mediated input,0
+RAFa4,unselected,0.97265625,WGAN-GP Full,0.0008568776581087804,normalized graph-mediated input,0
+RAFa4,unselected,0.9765625,WGAN-GP Full,-0.01872505134100053,normalized graph-mediated input,0
+RAFa4,unselected,0.98046875,WGAN-GP Full,0.026407779650247896,normalized graph-mediated input,0
+RAFa4,unselected,0.984375,WGAN-GP Full,0.04195775496516572,normalized graph-mediated input,0
+RAFa4,unselected,0.98828125,WGAN-GP Full,0.028005823361492654,normalized graph-mediated input,0
+RAFa4,unselected,0.9921875,WGAN-GP Full,-0.009726889862418832,normalized graph-mediated input,0
+RAFa4,unselected,0.99609375,WGAN-GP Full,-0.02284863748145498,normalized graph-mediated input,0

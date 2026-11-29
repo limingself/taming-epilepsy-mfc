@@ -46,7 +46,9 @@ def validate_unified_part2_protocol() -> dict[str, object]:
         str(row["channel"]): float(row["occupation_w1"])
         for row in summary["representative_metrics"]
     }
-    expected = {"RPFa3": 0.0773450596, "RA3": 0.1278860723, "RAFa4": 0.1088900979}
+    expected = {"RPFa3": 0.0773450596, "RPFa2": 0.0671414163, "RAFa4": 0.1088900979}
+    if list(representative) != list(expected):
+        raise RuntimeError("unexpected contact order in the representative prediction panels")
     for channel, value in expected.items():
         if abs(representative[channel] - value) > 5e-7:
             raise RuntimeError(f"unified Part-II W1 changed for {channel}")

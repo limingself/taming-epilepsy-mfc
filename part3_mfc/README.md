@@ -14,7 +14,7 @@ baseline and actual-loss figures. Component-removal arms are separate matched
 
 | Existing command | Current data/figure |
 |---|---|
-| `figure_06_actor_wgan_control.py` | Original3×3 representative Full700 |
+| `figure_06_actor_wgan_control.py` | Physica D Fig. 4: Full700, RPFa3 / RPFa2 / RAFa4. The last input is graph-mediated, not direct stimulation. |
 | `figure_07_mfc_ablation.py` | Same-Full component removals |
 | `figure_08_all36_controlled_distributions.py` | Original6×6 four-law Full700 |
 | `figure_09_trivial_baselines.py` | Physica D Fig. 7a–f: generic inputs, damping, tracking MPC, Full, noise sensitivity and initial mismatch |

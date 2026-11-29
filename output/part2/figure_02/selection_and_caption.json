@@ -1,0 +1,65 @@
+{
+  "source_sha256": "0864af428f09fbee52c8c1f131c753b5e73af69afa0c4845e3d7aaf5145b7800",
+  "all36_mean_occupation_w1": 0.10996506782603695,
+  "distance": "Free 32-particle occupation W1 to the recorded ictal window.",
+  "n_channels": 36,
+  "fit": false,
+  "rows_1_and_3_particle": 0,
+  "context": 3,
+  "displayed": [
+    {
+      "channel": "RPFa3",
+      "node_class": "selected SOZ",
+      "context_index": 3,
+      "particle_index": 0,
+      "forecast_boundary_sample": 3547,
+      "mae": 0.5449980002879536,
+      "rmse": 0.6653143050223954,
+      "nrmse": 1.245065071273493,
+      "correlation": 0.20357672952916595,
+      "maximum_absolute_error": 1.9989697527584087,
+      "occupation_w1": 0.0773450595650499,
+      "distribution_particles": 32,
+      "occupation_w1_rank": 12
+    },
+    {
+      "channel": "RPFa2",
+      "node_class": "selected non-SOZ",
+      "context_index": 3,
+      "particle_index": 0,
+      "forecast_boundary_sample": 3547,
+      "mae": 0.5571330239886262,
+      "rmse": 0.6755815723674883,
+      "nrmse": 1.1883937770601747,
+      "correlation": 0.23646810041354493,
+      "maximum_absolute_error": 2.0567206803049416,
+      "occupation_w1": 0.0671414162809631,
+      "distribution_particles": 32,
+      "occupation_w1_rank": 9
+    },
+    {
+      "channel": "RAFa4",
+      "node_class": "unselected",
+      "context_index": 3,
+      "particle_index": 0,
+      "forecast_boundary_sample": 3547,
+      "mae": 0.6760130077635882,
+      "rmse": 0.8284323856303648,
+      "nrmse": 1.2686988355008837,
+      "correlation": 0.14205722224744055,
+      "maximum_absolute_error": 2.1347371214821225,
+      "occupation_w1": 0.1088900979280011,
+      "distribution_particles": 32,
+      "occupation_w1_rank": 22
+    }
+  ],
+  "selection": "RPFa2 is an illustrative directly actuated non-SOZ contact selected after inspecting the fixed-window forecasts; the RPFa3 and RAFa4 examples were retained.",
+  "clinical_annotation": {
+    "RPFa2": {
+      "directly_actuated": true,
+      "soz": false,
+      "resection": true
+    }
+  },
+  "caption": "HUP060 run-02, context 3. Recorded trajectory versus the original free particle 0 (top), recorded versus 32-particle occupation densities (middle), and particle-0 absolute error with its mean (bottom). The post-hoc middle example is RPFa2 (selected non-SOZ). This change is illustrative only; the two outer contacts and the underlying experiment are unchanged."
+}

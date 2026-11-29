@@ -29,8 +29,11 @@
     "full": 27
   },
   "full_saved_rollout_parity_max_abs": 0.0,
+  "display_channels": ["RPFa3", "RPFa2", "RAFa4"],
+  "display_selection": "Post hoc display selection: two directly actuated contacts (RPFa3: SOZ; RPFa2: non-SOZ, resected) and one unactuated contact (RAFa4). All 36 contacts contribute to the aggregate comparisons.",
   "source_sha256": {
     "fixed_context_ablation_metrics.csv": "e1d5916c8797d0d2575085f121ca60293c7f5675ac81a49b21594ac94b9f8496",
-    "fixed_context_ablation_density_curves.csv": "26aa7291ff9e00553ac05b5e0d234ad5080839db29000bf257a840dc2ddf47a9"
+    "fixed_context_ablation_density_curves.csv": "35d69e82e5cd857a0a95c79a67d6651d51d7a9b9fba31e071d304de46d8a99e2",
+    "selected_w1.csv": "6a9243c328f5d8123d17b76975a52ba52a1f227616e97333b4dead839885b372"
   }
 }

@@ -20,6 +20,9 @@
     },
     {
       "number": 2,
+      "manuscript_figure": "2",
+      "display_contacts": ["RPFa3", "RPFa2", "RAFa4"],
+      "formats": ["svg", "pdf", "png"],
       "part": 2,
       "title": "Representative unified zero-control RC-SDE prediction, distribution, and error",
       "generator": "part2_rc_sde/figure_02_rc_sde_prediction.py",
@@ -50,6 +53,9 @@
     },
     {
       "number": 5,
+      "manuscript_figure": "3",
+      "display_contacts": ["RPFa3", "RPFa2", "RAFa4"],
+      "formats": ["svg", "pdf", "png"],
       "part": 2,
       "title": "HUP060 nested state, delay, graph and reservoir comparison (current manuscript Fig. 3)",
       "generator": "part2_rc_sde/figure_05_input_ablation.py",
@@ -60,6 +66,8 @@
     },
     {
       "number": 6,
+      "manuscript_figure": "4",
+      "display_contacts": ["RPFa3", "RPFa2", "RAFa4"],
       "part": 3,
       "title": "Representative Actor-WGAN mean-field control result",
       "generator": "part3_mfc/figure_06_actor_wgan_control.py",
@@ -138,6 +146,9 @@
   "current_part3_controller_sha256": "980952488c536b76cfc51fa5d979243e0a69be4cba1cbf36aacdc094e7b29ab0",
   "manuscript_patient_order": ["HUP060", "HUP065", "HUP080"],
   "red_manuscript_figures": {
+    "2": {"patient": "HUP060", "pipeline_slot": 2, "description": "Uncontrolled prediction versus recorded ictal amplitudes"},
+    "3": {"patient": "HUP060", "pipeline_slot": 5, "description": "Nested forecasting ablation against the same recorded window"},
+    "4": {"patient": "HUP060", "pipeline_slot": 6, "description": "Full700 control versus preictal reference"},
     "S4": {
       "patient": "HUP065", "contacts": 64, "actuators": 32,
       "fit_run": "run-01", "evaluation_run": "run-02", "window_seconds": 1,

@@ -1,7 +1,8 @@
-"""Redraw manuscript Fig. 3 (historical export ID 05) from two digestible CSV tables."""
+"""Redraw manuscript Fig. 3 (historical export ID 05) from released Source Data."""
 from pathlib import Path
 import os
 import csv
+import json
 import argparse
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -9,7 +10,6 @@ SOURCE = ROOT / "output/part2/source_data/figure_05"
 OUTPUT = ROOT / "output/part2/figure_05"
 for k in ("OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "OMP_NUM_THREADS"):
     os.environ[k] = "1"
-import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -45,15 +45,23 @@ def main():
     def rows(name):
         with (args.source/name).open(encoding="utf-8-sig",newline="") as fp:
             return list(csv.DictReader(fp))
-    table=rows("fixed_context_ablation_metrics.csv")
-    chs=[r["channel"] for r in table]
+    metadata=json.loads((args.source/"unified_ablation_summary.json").read_text(encoding="utf-8"))
+    order=metadata["display_channels"]
+    all36=rows("fixed_context_ablation_metrics.csv")
+    table=rows("selected_w1.csv")
+    if len(all36)!=36 or len(set(order))!=3 or [r["channel"] for r in table]!=order:
+        raise ValueError("Incorrect all-contact or display channel list")
+    by_channel={r["channel"]:r for r in all36}
+    for r in table:
+        if r!=by_channel[r["channel"]]:
+            raise ValueError("Displayed W1 values disagree with the all-contact results")
     scores={k:[float(r[k]) for r in table] for k in METHODS}
-    assert len(chs)==len(set(chs))==36
     densities=rows("fixed_context_ablation_density_curves.csv")
     curves={}
-    for ch in ("RPFa3","RA3","RAFa4"):
+    if [r["channel"] for r in densities]!=[ch for ch in order for _ in range(450)]:
+        raise ValueError("Expected 450 density samples per displayed contact, in panel order")
+    for ch in order:
         group=[r for r in densities if r["channel"]==ch]
-        assert len(group)==450
         curves[ch]=([float(r["amplitude"]) for r in group],{k:[float(r[k]) for r in group] for k in STYLES})
     def density(ax,ch):
         x,arrays=curves[ch]
@@ -64,14 +72,13 @@ def main():
         ax.set_xlim(x[0],x[-1]); ax.set_ylim(bottom=0)
         ax.xaxis.set_major_locator(MaxNLocator(nbins=4,steps=[1,2,2.5,5,10]))
         ax.yaxis.set_major_locator(MaxNLocator(nbins=4))
-    order=("RPFa3","RA3","RAFa4")
     fig,axes=plt.subplots(2,3,figsize=(170/25.4,150/25.4))
     fig.subplots_adjust(left=.098,right=.986,top=.808,bottom=.105,wspace=.37,hspace=.66)
     fig.text(.075,.978,"HUP060: predictive feature comparison",fontweight="bold",fontsize=11,va="top")
     legend(fig,.929)
-    smax=max(scores[k][chs.index(ch)] for k in METHODS for ch in order)*1.23
+    smax=max(max(scores[k]) for k in METHODS)*1.23
     for i,ch in enumerate(order):
-        j=chs.index(ch); a,b=axes[:,i]
+        a,b=axes[:,i]
         for r,ax in enumerate((a,b)):
             ax.set_title(ch,loc="left",fontweight="bold",fontsize=9,pad=4)
             ax.text(-.17,1.025,chr(97+r*3+i),transform=ax.transAxes,
@@ -79,7 +86,7 @@ def main():
         density(a,ch)
         a.set_xlabel("Standardized amplitude")
         if i==0: a.set_ylabel("Density")
-        vals=[scores[k][j] for k in METHODS]
+        vals=[scores[k][i] for k in METHODS]
         b.set_axisbelow(True); b.grid(axis="y",color="#E4E8EB",lw=.55)
         b.bar(range(4),vals,width=.64,color=[STYLES[k][1] for k in METHODS])
         for ci,v in enumerate(vals):
@@ -88,7 +95,9 @@ def main():
         b.set_xlim(-.58,3.58); b.set_ylim(0,smax)
         b.yaxis.set_major_locator(MaxNLocator(4))
         if i==0: b.set_ylabel("Occupation $W_1$")
-    for ext in ("svg","pdf","png"):
+    fig.text(.098,.025,"Post hoc display selection; bars compare predictions with the recorded ictal window.",
+             fontsize=7,ha="left",color="#404040")
+    for ext in ("pdf","png","svg"):
         fig.savefig(args.out/f"hup060_context3_1s_free_state_delay_graph_ablation.{ext}",dpi=240,facecolor="white")
     fig.savefig(args.out/"hup060_context3_1s_free_state_delay_graph_ablation.tiff",dpi=600,facecolor="white",pil_kwargs={"compression":"tiff_lzw"})
     plt.close(fig)

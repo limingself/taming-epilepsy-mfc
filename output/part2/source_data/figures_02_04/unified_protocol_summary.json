@@ -15,6 +15,7 @@
   "innovation_noise_sha256": "fd0bc927119f547548be5b0b0a65a60044d74569472aff1bce4f56b69a9d9cfd",
   "full_saved_rollout_parity_max_abs": 0.0,
   "observed_parity_max_abs": 0.0,
+  "representative_selection": "RPFa2 is an illustrative directly actuated non-SOZ contact selected after inspecting the fixed-window forecasts; the RPFa3 and RAFa4 examples were retained.",
   "representative_metrics": [
     {
       "channel": "RPFa3",
@@ -25,24 +26,26 @@
       "mae": 0.5449980002879536,
       "rmse": 0.6653143050223954,
       "nrmse": 1.245065071273493,
-      "correlation": 0.2035767295291659,
+      "correlation": 0.20357672952916595,
       "maximum_absolute_error": 1.9989697527584087,
       "occupation_w1": 0.0773450595650499,
-      "distribution_particles": 32
+      "distribution_particles": 32,
+      "occupation_w1_rank": 12
     },
     {
-      "channel": "RA3",
+      "channel": "RPFa2",
       "node_class": "selected non-SOZ",
       "context_index": 3,
       "particle_index": 0,
       "forecast_boundary_sample": 3547,
-      "mae": 0.5584323335808669,
-      "rmse": 0.7251011238103691,
-      "nrmse": 1.498993892927044,
-      "correlation": 0.1007560743579082,
-      "maximum_absolute_error": 1.9581863478267585,
-      "occupation_w1": 0.1278860722628614,
-      "distribution_particles": 32
+      "mae": 0.5571330239886262,
+      "rmse": 0.6755815723674883,
+      "nrmse": 1.1883937770601747,
+      "correlation": 0.23646810041354493,
+      "maximum_absolute_error": 2.0567206803049416,
+      "occupation_w1": 0.0671414162809631,
+      "distribution_particles": 32,
+      "occupation_w1_rank": 9
     },
     {
       "channel": "RAFa4",
@@ -53,10 +56,11 @@
       "mae": 0.6760130077635882,
       "rmse": 0.8284323856303648,
       "nrmse": 1.2686988355008837,
-      "correlation": 0.1420572222474405,
+      "correlation": 0.14205722224744055,
       "maximum_absolute_error": 2.1347371214821225,
       "occupation_w1": 0.1088900979280011,
-      "distribution_particles": 32
+      "distribution_particles": 32,
+      "occupation_w1_rank": 22
     }
   ],
   "all36_w1_summary": {
