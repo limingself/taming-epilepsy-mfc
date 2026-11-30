@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Validate the complete paper-figure bundle and record provenance hashes."""
+"""Verify the final publication by default; --part 1/2/3 checks computational slots."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ import platform
 import sys
 
 ROOT = Path(__file__).resolve().parent
-FORMATS = ("svg", "pdf", "png", "tiff")
+FORMATS = ("svg", "pdf", "png")
 
 
 def validate_unified_part2_protocol() -> dict[str, object]:
@@ -144,6 +144,12 @@ def source_records(path: Path) -> list[dict[str, object]]:
 
 
 def verify(parts: set[int] | None = None) -> dict[str, object]:
+    if parts is None:
+        from publication.reproduce import load_manifest, verify as verify_final
+        manifest = load_manifest()
+        verify_final(manifest, ROOT)
+        return {"status": "pass", "validated_figure_count": len(manifest["figures"]),
+                "validated_tables": len(manifest["tables"]), "scope": "final manuscript, no training"}
     if parts == {3}:
         from part3_mfc.current_controller import verify_current, verify_figure
         result = verify_current()
@@ -197,14 +203,6 @@ def verify(parts: set[int] | None = None) -> dict[str, object]:
     if parts is None or 3 in parts:
         from part3_mfc.current_controller import verify_current
         payload["current_full_wgangp_protocol"] = verify_current()
-    if parts is None:
-        manifest_name = "reproduction_manifest.json"
-    else:
-        label = "_".join(str(value) for value in sorted(parts))
-        manifest_name = f"reproduction_manifest_part_{label}.json"
-    destination = ROOT / "output" / manifest_name
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return payload
 
 

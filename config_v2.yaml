@@ -1,5 +1,8 @@
+# Base event loader for the HUP060 fit only. Its selected Graph–RC grid is
+# part2_hup060_state_dependent_optimized.yaml. HUP065/080 use the separate
+# single_window_replay entry point; none of these cases uses run-03/04 here.
 project:
-  name: eight_patient_preictal_reference_v2
+  name: physicad_final_hup060_preprocessing
   version: 2
   random_seeds: [11, 23, 37]
   output_dir: artifacts/v2
@@ -7,7 +10,7 @@ project:
 
 data:
   zip_root: "data/ds004100"
-  subjects: [HUP060, HUP064, HUP065, HUP080, HUP086, HUP114, HUP146, HUP160]
+  subjects: [HUP060]
   target_sampling_rate_hz: 256
   bandpass_hz: [1.0, 50.0]
   reference: car
@@ -23,20 +26,10 @@ data:
   minimum_reference_block_s: 15.0
   analysis_test_runs:
     HUP060: run-02
-    HUP064: run-01
-    HUP065: run-03
-    HUP080: run-04
-    HUP086: run-02
-    HUP114: run-04
-    HUP146: run-03
-    HUP160: run-03
   representative:
     subject: HUP060
     run: run-02
-  offset_qc_overrides_s:
-    HUP060_run-03: 253.998
-    HUP114_run-01: 176.998
-    HUP114_run-03: 171.998
+  offset_qc_overrides_s: {}
 
 prediction:
   primary_model_label: rc_topology_delay_direct
@@ -71,66 +64,3 @@ prediction:
     - esn_delay
     - rc_topology_delay
 
-actuator_selection:
-  initial_fraction: 0.10
-  maximum_fraction: 0.40
-  fraction_step: 0.05
-  controllability_horizon_steps: 128
-  rank_relative_tolerance: 0.00000001
-  gramian_regularization: 0.000000001
-  maximum_condition_number: 100000000.0
-  random_masks: 500
-  required_random_logdet_quantile: 0.75
-  objective_weights:
-    logdet: 0.70
-    minimum_eigenvalue: 0.30
-
-control:
-  state_space: full_channel_preferred
-  primary_variant: harmonic_feedback
-  primary_harmonic_order: 4
-  primary_target_selector: controllability_greedy
-  temporal_stride: 4
-  horizon_steps: 128
-  sensitivity_horizon_steps: [64, 128, 256]
-  harmonic_orders: [1, 2, 3, 4]
-  endpoint_envelope: hann
-  amplitude_limit_standardized: 0.35
-  energy_budget: null
-  tracking_weight: 1.0
-  covariance_weight: 0.5
-  energy_weight: 0.02
-  first_difference_weight: 0.02
-  second_difference_weight: 0.01
-  feedback_regularization: 0.001
-  per_channel_equivalence_margin_multiplier: 1.25
-  evaluation_rollouts: 256
-  evaluation_initial_states: 8
-  variants:
-    - no_control
-    - bounded_sine
-    - harmonic_feedforward
-    - feedback_only
-    - harmonic_feedback
-    - random_targets
-    - centrality_targets
-    - all_channels
-
-statistics:
-  biological_unit: patient
-  primary_generalization_scope: held_out_seizure_generalization
-  within_record_subjects_descriptive_only: [HUP064]
-  bootstrap_replicates: 10000
-  primary_alpha: 0.05
-  multiple_testing: holm
-  primary_prediction_metric: relative_nrmse_reduction_vs_persistence
-  primary_control_metric: relative_channel_swd_reduction_vs_no_control
-
-figures:
-  backend: python
-  representative_subject: HUP060
-  single_column_mm: 89
-  double_column_mm: 183
-  dpi_preview: 300
-  dpi_submission: 600
-  formats: [svg, pdf, png, tiff]

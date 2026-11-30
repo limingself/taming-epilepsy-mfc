@@ -6,8 +6,8 @@ signals. The scientific kernel `model_core.py` retains SHA
 `57da573dbe300ad6bd585fbd69e46102d9f315dba8862e63c7d3e8320b6943e1`;
 only path bindings and command dispatch differ from the executed runner.
 
-HUP060 Full starts neutral, trains1,000 actor updates, and selects update700
-using development-only validation. It has13 dedicated outputs among36 channels.
+HUP060 Full starts neutral, trains for 1,000 actor updates, and selects update 700
+using development-only validation. It has 13 dedicated outputs among 36 channels.
 The same selected Full is used in control, component-removal, RMS-matched
 baseline and actual-loss figures. Component-removal arms are separate matched
 1,000-update runs; their input RMS is not forced equal.
@@ -15,17 +15,17 @@ baseline and actual-loss figures. Component-removal arms are separate matched
 | Existing command | Current data/figure |
 |---|---|
 | `figure_06_actor_wgan_control.py` | Physica D Fig. 4: Full700, RPFa3 / RPFa2 / RAFa4. The last input is graph-mediated, not direct stimulation. |
-| `figure_07_mfc_ablation.py` | Same-Full component removals |
-| `figure_08_all36_controlled_distributions.py` | Original6×6 four-law Full700 |
+| `figure_07_mfc_ablation.py` | Fig. 6: same-Full component removals |
+| `figure_08_all36_controlled_distributions.py` | Fig. 5: 6×6 four-law Full700 plate |
 | `figure_09_trivial_baselines.py` | Physica D Fig. 7a–f: generic inputs, damping, tracking MPC, Full, noise sensitivity and initial mismatch |
-| `figure_10_training_losses.py` | Actual1000-update raw loss and trailing125-update median |
+| `figure_10_training_losses.py` | Fig. S3: actual 1,000-update raw loss and trailing 125-update median |
 
 Defaults verify the exact adopted exports, not secretly redraw from a legacy
 actor. `--redraw --output-dir NEW_EMPTY_DIRECTORY` uses permitted public CSVs
-for6/7/8/9; it cannot overwrite adopted outputs implicitly. Loss's default
-verifies the current raw/median source and figure. Its executed eight-panel
-redraw uses `plot_loss_approved.py --run-dir PRIVATE_CURRENT_RUN --output-dir NEW`
-with separately supplied real training history, not fabricated traces.
+for pipeline slots 6/7/8/9; it cannot overwrite adopted outputs implicitly.
+For the final eight-panel loss figure, run
+`python reproduce_all.py redraw --fig S3 --out ../S3-new` from the repository
+root; the released per-update scalar history suffices and no checkpoint is needed.
 
 Fig. 7 compares 36 contacts under the same frozen HUP060 model and 13-site mask.
 Mean occupation distance rounds to 0.079 for both Full and tracking MPC.
@@ -41,8 +41,12 @@ Private current run inputs/results live at
 `artifacts/part3_hup060_actor_wgan_v1/current_full_wgangp/`; comparisons are in
 the sibling `current_comparisons/`. The untouched PartII/free-only saved source
 remains separate. `train_full_wgangp.py` and `run_component_ablation.py` bind
-the current original-project paths and require explicit new tags. The public
-repository does not supply a complete new serialized-input training bundle.
+the current original-project paths and require explicit new tags. To start a
+fresh fit from the five pinned inputs included in a full clone, run
+`python tools/prepare_hup060.py --mode paired` in the repository root and
+follow [the handoff](../docs/METHODS_ZH.md) for an isolated working directory.
+Exact replay of the originally selected actor additionally needs its authorized
+checkpoint and training summary; neither is published in this release.
 
 ```powershell
 python part3_mfc/part3_model.py train --new-tag NEW_UNIQUE_RUN --epochs 1000

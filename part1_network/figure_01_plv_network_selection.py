@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Render paper Fig. 1 exclusively from the frozen Part I Source Data."""
+"""Render the network analysis (final manuscript Fig. 8) from public Source Data."""
 
 from __future__ import annotations
 
@@ -15,6 +15,7 @@ import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.colors import TwoSlopeNorm
 from matplotlib.lines import Line2D
+from matplotlib.text import Text
 import networkx as nx
 import numpy as np
 import pandas as pd
@@ -38,6 +39,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--config", type=Path, default=PROJECT / "part1_network" / "config.yaml"
     )
+    parser.add_argument("--out", type=Path, help="new directory for the redraw")
     return parser.parse_args()
 
 
@@ -429,17 +431,95 @@ def make_figure(
     return fig
 
 
+def style_text(fig):
+    for text in fig.findobj(Text):
+        if text.get_text():
+            text.set_fontsize(max(9.0, text.get_fontsize()))
+    for axis in fig.axes:
+        axis.tick_params(axis="both", labelsize=9.0)
+        axis.xaxis.label.set_fontsize(9.0)
+        axis.yaxis.label.set_fontsize(9.0)
+        axis.title.set_fontsize(9.0)
+        for text in axis.texts:
+            if text.get_text() in tuple("abcdefghi"):
+                text.set_position((-.17, 1.08))
+                text.set_fontsize(10)
+
+
+def manuscript_layout(fig, nodes, summary):
+    """Preserve saved scientific artists; restore the final panel placement and labels."""
+    fig.canvas.draw()
+    for artist in [*fig.texts, *fig.legends]:
+        artist.remove()
+    fig.set_size_inches(170/25.4,211/25.4)
+    net,scores,adj,cb_adj,lap,cb_lap=fig.axes
+    net.set_position([.035,.340,.50,.580])
+    net.set_xlim(-1.8,1.8);net.set_ylim(-1.7,1.7)
+    net.set_title("",loc="left")
+    net.set_title("")
+    channel_text={t.get_text():t for t in net.texts if t.get_text() in set(nodes.channel)}
+    for t in list(net.texts):
+        if t.get_text() not in channel_text:t.remove()
+    left=nodes[(nodes.node==0)|(nodes.node>=19)].sort_values("y",ascending=False)
+    right=nodes[(nodes.node>=1)&(nodes.node<=18)].sort_values("y",ascending=False)
+    for side,table in [(-1,left),(1,right)]:
+        for y,entry in zip(np.linspace(1.42,-1.42,len(table)),table.itertuples()):
+            t=channel_text[entry.channel]
+            t.set_position((side*1.35,y));t.set_ha("right" if side<0 else "left")
+            t.set_fontsize(9)
+            # These thin connector guides label the saved node; they are not
+            # network edges and do not enter the scientific artist digest.
+            net.annotate("",xy=(entry.x,entry.y),xytext=(side*1.32,y),
+                         arrowprops={"arrowstyle":"-","lw":.35,"color":"#AAB0B6","alpha":.65},zorder=0)
+    scores.set_position([.690,.365,.290,.580])
+    scores.set_ylim(-.8,len(nodes)-.2)
+    scores.set_xticks([0,.5,1])
+    scores.set_title("b  Centrality score / selection",loc="left",fontsize=9,fontweight="bold",pad=5)
+    for t in list(scores.texts):t.remove()
+    scores.set_xlabel("")
+    for ax,label,pos in [(adj,"c",[.10,.120,.30,.190]),(lap,"d",[.65,.120,.30,.190])]:
+        ax.set_position(pos)
+        for t in list(ax.texts):t.remove()
+        ax.set_title((label+"  Weighted adjacency $A$") if label=="c" else (label+"  Laplacian $L=D-A$"),
+                     loc="left",fontsize=9,fontweight="bold",pad=5)
+        ax.xaxis.label.set_fontsize(9);ax.yaxis.label.set_fontsize(9)
+        ax.set_xlabel("")  # channel names/order are retained on both axes
+        ax.tick_params(labelsize=9)
+    cb_adj.set_position([.12,.043,.26,.014])
+    cb_lap.set_position([.67,.043,.26,.014])
+    handles=[Line2D([],[],marker="o",ls="",mfc=COLORS["clinical_target"],mec=COLORS["ink"],label="Selected: clinical overlap"),
+             Line2D([],[],marker="o",ls="",mfc=COLORS["nonclinical_target"],mec="white",label="Selected: no overlap"),
+             Line2D([],[],marker="o",ls="",mfc=COLORS["other"],mec=COLORS["other_edge"],label="Not selected"),
+             Line2D([],[],color=COLORS["edge"],lw=1.3,alpha=.65,label="Retained PLV edge")]
+    fig.legend(handles=handles,loc="center",bbox_to_anchor=(.270,.410),ncol=2,fontsize=9,
+               columnspacing=.7,handlelength=1,handletextpad=.3)
+    fig.text(.025,.963,"a  Connected PLV network",fontsize=9,fontweight="bold",va="top")
+    fig.text(.025,.927,f"{summary['n_nodes']} nodes · {summary['n_edges']} edges · density {summary['realized_density']:.3f}",fontsize=9,va="top")
+    fig.text(.025,.891,r"$S_i=0.30C_{deg}+0.60C_{bet}+0.10C_{eig}$",fontsize=9,va="top")
+    fig.text(.025,.856,rf"$S_i>Q_{{{summary['threshold_quantile']:.2f}}}(S)={summary['threshold_raw_score']:.3f}$",fontsize=9,va="top")
+    fig.text(.025,.823,f"{summary['selected_count']}/36 selected: {summary['selected_clinical_match_count']} red + {summary['selected_nonclinical_count']} blue",fontsize=9,va="top")
+    style_text(fig)
+    for t in fig.findobj(Text):
+        if t.get_text():t.set_fontsize(max(9.5,t.get_fontsize()))
+    for ax in fig.axes:ax.tick_params(labelsize=9.5)
+    for ax in fig.axes:
+        for t in ax.texts:
+            if t.get_text() in "abcd":t.set_position((-.12,1.02))
+        ax.xaxis.get_offset_text().set_fontsize(9)
+        ax.yaxis.get_offset_text().set_fontsize(9)
+
+
 def save_figure(fig: plt.Figure, stem: Path) -> None:
     stem.parent.mkdir(parents=True, exist_ok=True)
-    fig.savefig(stem.with_suffix(".svg"), bbox_inches="tight")
-    fig.savefig(stem.with_suffix(".pdf"), bbox_inches="tight")
+    fig.savefig(stem.with_suffix(".svg"))
+    fig.savefig(stem.with_suffix(".pdf"), metadata={"Creator":"Python/matplotlib; frozen source tables",
+                                                   "CreationDate": None, "ModDate": None})
     fig.savefig(
         stem.with_suffix(".tiff"),
         dpi=600,
-        bbox_inches="tight",
         pil_kwargs={"compression": "tiff_lzw"},
     )
-    fig.savefig(stem.with_suffix(".png"), dpi=240, bbox_inches="tight")
+    fig.savefig(stem.with_suffix(".png"), dpi=240)
     plt.close(fig)
 
 
@@ -460,13 +540,17 @@ def main() -> int:
     style()
     nodes, edges, adjacency, laplacian, summary = load_source_data(config)
     figure = make_figure(nodes, edges, adjacency, laplacian, summary)
-    figure_dir = (PROJECT / str(config["figure_dir"])).resolve()
+    manuscript_layout(figure, nodes, summary)
+    figure_dir = args.out or (PROJECT / str(config["figure_dir"])).resolve()
+    if args.out is not None:
+        args.out.mkdir(parents=True, exist_ok=False)
     save_figure(figure, figure_dir / "hup060_part1_plv_network_selection")
     write_legend(figure_dir, summary)
     print(
         json.dumps(
             {
-                "figure": "figure_01",
+                "manuscript_figure": "8",
+                "pipeline_slot": 1,
                 "reads_frozen_source_data": True,
                 "n_nodes": int(summary["n_nodes"]),
                 "n_edges": int(summary["n_edges"]),

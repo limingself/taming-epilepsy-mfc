@@ -1,8 +1,9 @@
 #!/usr/bin/env python
-"""Generate manuscript Fig. 3: all-36-electrode distribution plate."""
+"""Generate manuscript Fig. S1: all-36-contact predictive distributions."""
 
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
 import sys
 import textwrap
@@ -20,16 +21,12 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from figure_repro_utils import configure_publication_style, save_bundle
+from figure_repro_utils import configure_publication_style
+from part2_rc_sde.supplementary_layout import heading, save_supplement
 
 
 SOURCE = ROOT / "output" / "part2" / "source_data" / "figures_02_04"
 OUTPUT = ROOT / "output" / "part2"
-NODE_SPECS = (
-    ("RPFa3", "selected SOZ"),
-    ("RA3", "selected non-SOZ"),
-    ("RAFa4", "unselected"),
-)
 COLORS = {
     "observed": "#202020",
     "prediction": "#747474",
@@ -55,7 +52,7 @@ def panel_label(axis: plt.Axes, label: str) -> None:
     )
 
 
-def make_figure_03() -> None:
+def make_figure_03(out: Path = OUTPUT / "figure_03") -> None:
     curves = pd.read_csv(SOURCE / "all36_distribution_curves.csv")
     metrics = pd.read_csv(SOURCE / "all36_distribution_metrics.csv").sort_values("channel_index")
     for column in ("selected", "soz", "resection"):
@@ -64,7 +61,7 @@ def make_figure_03() -> None:
     figure, axes = plt.subplots(
         6,
         6,
-        figsize=(183 / 25.4, 181 / 25.4),
+        figsize=(170 / 25.4, 180 / 25.4),
         sharex=True,
         constrained_layout=False,
     )
@@ -79,59 +76,42 @@ def make_figure_03() -> None:
         axis.plot(x, observed, color=COLORS["observed"], lw=0.85)
         marker = "*" if bool(row.selected) else ""
         axis.set_title(
-            f"{row.channel}{marker}  W1={row.occupation_w1:.2f}",
+            f"{row.channel}{marker}  $W_1$={row.occupation_w1:.2f}",
             color=COLORS[str(row.display_class)],
-            fontsize=5.5,
+            fontsize=9,
             fontweight="bold" if bool(row.selected) else "normal",
             pad=2.0,
         )
         axis.set_xlim(x[0], x[-1])
         axis.set_yticks([])
-        if index // 6 == 5:
-            axis.set_xlabel("z", fontsize=5.3)
-        else:
-            axis.tick_params(labelbottom=False)
-        axis.tick_params(axis="x", labelsize=5.0, length=2.0)
+        r, c = divmod(index, 6)
+        axis.set_position([.030+c*.160, (180-29.7-r*24.66-17.1)/180, .145, 17.1/180])
+        axis.tick_params(axis="x", labelbottom=(r == 5), labelsize=9, length=2)
+        axis.set_xticks([v for v in [-1, 0, 1] if x[0] <= v <= x[-1]])
 
     handles = [
-        mpl.lines.Line2D([], [], color=COLORS["observed"], lw=1.2, label="Observed actual"),
-        mpl.lines.Line2D([], [], color=COLORS["prediction"], lw=1.2, label="Free RC-SDE, 32-particle law"),
+        mpl.lines.Line2D([], [], color=COLORS["observed"], lw=1.2, label="Recorded ictal"),
+        mpl.lines.Line2D([], [], color=COLORS["prediction"], lw=1.2, label="Free Graph–RC"),
         mpl.lines.Line2D([], [], color=COLORS["selected SOZ/resection"], lw=0, marker="o", label="selected SOZ/resection"),
         mpl.lines.Line2D([], [], color=COLORS["selected non-SOZ"], lw=0, marker="o", label="selected non-SOZ"),
         mpl.lines.Line2D([], [], color=COLORS["unselected"], lw=0, marker="o", label="unselected"),
     ]
-    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.52, 0.92), ncol=3, columnspacing=1.2, handlelength=1.8)
-    figure.suptitle(
-        "HUP060 run-02: unified zero-control law across all 36 electrodes",
-        x=0.065,
-        y=0.985,
-        ha="left",
-        fontsize=10.0,
-        fontweight="bold",
-    )
-    figure.text(
-        0.065,
-        0.947,
-        "Each panel uses the fixed context-3 observation and the exact 32-particle u=0 law reused in Part III; * marks a selected actuator.",
-        fontsize=5.9,
-        color="#555555",
-    )
-    figure.text(
-        0.065,
-        0.025,
-        "Black: observed occupation density; gray: predicted occupation density. Panel W1 is lower when the two distributions are closer. Curves share one z-axis scale.",
-        fontsize=5.4,
-        color="#555555",
-    )
-    save_bundle(
+    heading(figure, "HUP060: all-contact predictive occupation laws")
+    figure.supxlabel("Standardized amplitude", fontsize=9, y=2.16/180)
+    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.52,.955), ncol=3,
+                  fontsize=9, columnspacing=.7, handlelength=1.2)
+    save_supplement(
         figure,
-        OUTPUT / "figure_03" / "hup060_context3_all36_distribution_plate_6x6",
+        out / "hup060_context3_all36_distribution_plate_6x6",
     )
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=OUTPUT / "figure_03")
+    args = parser.parse_args()
     configure_publication_style()
-    make_figure_03()
+    make_figure_03(args.out)
     return 0
 
 

@@ -1,103 +1,51 @@
-# Taming Epilepsy: Mean Field Control of Whole-Brain Dynamics
+# Mean-Field Control of Amplitude Distributions in Stochastic Brain Networks
 
-The existing project paths now contain the current Full WGAN-GP code and
-adopted results. HUP060 Part I and its frozen Graph–RC prediction model are unchanged.
-The revised HUP060 forecasting comparison (manuscript Fig. 3) uses four
-nested predictors: current state, added delays, added graph features, and
-finally the full reservoir. The first three predictors have no reservoir.
-See the [Part II reproduction instructions](part2_rc_sde/README.md);
-the historical figure filenames are retained. Do not run a separate release
-folder for the current workflow.
+**从这里开始：[中文代码与方法交接报告](docs/METHODS_ZH.md)**。本仓库以 2026-11-30 的 Physica D 终稿为准；[图表清单](publication/manifest.json)逐项对应主图 1–9、附图 S1–S5 和公开数值表。论文不随代码重新发布。
 
-## Current Physica D figures, in manuscript order
+## 第一次运行
 
-The [HUP065 and HUP080 run-02 replay](patient_extensions/single_window_replay/README.md) uses run-01 to fit each patient's Graph–RC dynamics and select the noise and input scales. Both cases follow the HUP060 preprocessing, mean-field control and evaluation procedure. A fixed one-second run-02 window is shown for all 64 or 96 contacts, with 32 or 76 directly actuated, respectively. The history before the forecast boundary is available to the controller; the recorded future is used only for evaluation. Controlled trajectories are simulations, not recorded responses to stimulation.
+在完整 Git 克隆的根目录运行。第一条只需要 Python，不需要下载 EEG、权重或安装绘图库。
 
-Read the cases in this order: **HUP060 → HUP065 (Fig. S4) → HUP080 (Fig. S5)**. For HUP065 and HUP080 the manuscript shows only the all-contact controlled amplitude distributions, not additional ablations. Each percentage below compares the controlled and uncontrolled simulations against the same preictal reference in the registered one-second window.
-
-| Result | Reproduction entry | Scope |
-|---|---|---|
-| HUP060 Fig. 2 | [Prediction figure](output/part2/figure_02/hup060_fixed_context3_particle0_prediction_distribution_error_3x3.pdf) · [code](part2_rc_sde/figure_02_rc_sde_prediction.py) | Recorded trace versus particle 0, 32-particle occupation densities, and particle-0 absolute error. |
-| HUP060 Fig. 3 | [Ablation figure](output/part2/figure_05/hup060_context3_1s_free_state_delay_graph_ablation.pdf) · [code](part2_rc_sde/figure_05_input_ablation.py) | Four nested predictors; same models and same window as before, with the new middle display contact. |
-| HUP060 Fig. 4 | [Control figure](output/part3/figure_06/hup060_actor_wgan_mfc_preview.pdf) · [code](part3_mfc/figure_06_actor_wgan_control.py) | Free and controlled model outputs versus the preictal reference, with direct or graph-mediated input. |
-| HUP060 Fig. 7 | [Six-panel controller comparison](part3_mfc/figure_09_trivial_baselines.py) · [inputs and commands](part3_mfc/TRACKING_MPC.md) | All original comparisons plus tracking MPC; the previous split export is historical. |
-| HUP065 Fig. S4 | [PDF](patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.pdf) · [PNG](patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.png) · [per-contact metrics](patient_extensions/single_window_replay/publication/HUP065/contact_metrics.csv) | 64 contacts, 32 direct inputs. Mean time-resolved W1 fell 42.4% (64/64 contacts improved); mean occupation W1 fell 61.6% (54/64). |
-| HUP080 Fig. S5 | [PDF](patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.pdf) · [PNG](patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.png) · [per-contact metrics](patient_extensions/single_window_replay/publication/HUP080/contact_metrics.csv) | 96 contacts, 76 direct inputs. Mean time-resolved W1 fell 68.6% and mean occupation W1 fell 88.4%; both improved at 96/96 contacts. |
-
-[Download Figs. 2–4 together (RPFa2 version)](output/physicad/Figures_2-4_RPFa2.pdf).
-All three use **RPFa3, RPFa2, RAFa4**, left to right. The middle contact
-(RPFa2, selected non-SOZ) was chosen after inspecting the fixed-window forecasts.
-Its particle-0 prediction has a correlation of 0.236 and an nRMSE of 1.188;
-the occupation W1 between the predictive ensemble and the recorded ictal amplitudes
-is 0.0671. Against the preictal reference, the uncontrolled and controlled
-occupation W1 values are 0.3868 and 0.0227, respectively. These are illustrative
-contacts, not the three best-performing electrodes.
-Across all 36 contacts, the four forecast arms retain their mean occupation W1
-of 0.178, 0.144, 0.158 and 0.110; the Full controller changes mean occupation
-W1 to the preictal reference from 0.314 to 0.079. No refit or window change is
-involved in this display revision.
-
-Stable pipeline slots 02/05/06 correspond to manuscript Figs. 2/3/4; slots 03/04
-are separate all-contact prediction figures. Slot 07 corresponds to manuscript
-Fig. 6, and slot 09 to Fig. 7. Fig. 7 compares methods on the same frozen HUP060 model and draw bank; realized input energy is an outcome, not a matched quantity.
-
-Full combines the frozen patient-specific Graph–RC dynamics, structured
-mean–deviation feedback, the existing empirical-law losses and WGAN-GP from
-the first fresh actor update. It is not a pure GAN replacement of the plant.
-
-HUP060 uses 13/36 inputs and the Full checkpoint at update 700. The earlier [HUP065 development display](patient_extensions/HUP065/development_s4/README.md), [HUP080 development display and Table S17](patient_extensions/HUP080/FIGURE_S5.md), and run-03/run-04 evaluations remain available as provenance. They do not supply results for the current S4/S5. Model inputs are in standardized model units.
-
-## Current commands
-
-```powershell
-python part2_rc_sde/verify_physicad_fig234.py
-python verify_outputs.py --part 3
-python patient_extensions/single_window_replay/verify_publication.py
-python reproduce_all.py --part 3
-python part3_mfc/part3_model.py source-data
-python part3_mfc/part3_model.py train --help
-python patient_extensions/single_window_replay/prepare_inputs.py --help
-python patient_extensions/single_window_replay/run.py --help
+```console
+python -B reproduce_all.py verify
+python -B reproduce_all.py export --out ../physicad-figures
 ```
 
-Public Part-III defaults verify the current frozen publication exports and
-unrounded Source Data without reading patient arrays, loading weights or
-re-evaluating seizures. They do not pretend to rerun training. HUP060 curves,
-component/baseline tables and loss Source Data are in the original
-`output/part3/source_data/` locations. Optional CSV-only redraw uses a new
-output directory, for example:
+第一条校验终稿图件并从通道记录重算三病例的降幅和改善数；第二条将投稿时的 PDF 和核对后的 CSV 导出到**不存在的新目录**。这不是重新训练。若已安装 Poppler，可加 `verify --layout` 核对图 3 底注、三个展示通道、图 7 和两幅附图。
 
-```powershell
-python part3_mfc/figure_08_all36_controlled_distributions.py --redraw --output-dir ./new_public_redraw
-python part3_mfc/figure_09_trivial_baselines.py --redraw --output-dir ./fig7_complete_redraw
+## 从数据重画、改模型
+
+计算工作使用 Python 3.12；Windows CPU 环境的实测版本见 [依赖锁](docs/requirements-win-py312.txt)。在隔离环境安装后，可直接从公开源数据生成新图，不改动锁定结果：
+
+```console
+python -m pip install -r docs/requirements-win-py312.txt
+python -B reproduce_all.py redraw --compare-render --out ../physicad-redraw
 ```
 
-`part3_mfc/part3_model.py` is the current command entry;
-`train_full_wgangp.py` is the executed neutral-training implementation;
-`model_core.py` is its unchanged scientific kernel, not an alternative training
-default. HUP060 control, ablation, RMS-matched baselines and loss records all
-identify the same Full update700 checkpoint. See `PAPER_FINAL_VERSION.json`
-and `paper_figures.json` for the HUP060 release. The
-[single-window replay guide](patient_extensions/single_window_replay/README.md)
-is the entry point for the current HUP065 and HUP080 results.
+不传 `--fig` 时从公开数值重画主图 2–9 和附图 S1–S3；`export` 则保留投稿 PDF 的原始字节。图 1 是概念示意图，不是模型输出。对于 S4/S5，完整克隆包含最终图和逐通道指标；要重画每条分布曲线，需要对应的授权单窗仿真评价包。以 S4 为例：
 
-Frozen-checkpoint replay of the earlier experiments needs separately supplied
-inputs and weights. These assets occupy the existing `artifacts/part3_hup060_actor_wgan_v1/` and
-`patient_results/` project trees. Public commands fail clearly if these are
-absent, never falling back to the historical teacher/controller. Actual
-training requires an explicit new tag; evaluation additionally requires an
-explicit evaluation decision. For the new S4/S5, the shared command above
-instead fits and trains from separately obtained recordings; see the replay guide.
+```console
+python -B publication/redraw_supplement.py --figure S4 --input PATH/TO/HUP065_eval.npz --out ../S4-redraw --compare-render
+```
 
-Parts I/II retain their original reproduction commands:
-`python reproduce_all.py --part 1` or `--part 2`. The updated prediction
-ablation compares uncontrolled forecasts to recorded ictal activity; the
-full predictor and the separately reported controller are unchanged.
+若要从 HUP060 的冻结模型回放控制器或开始新的配对训练，请先运行 `python -B tools/prepare_hup060.py --mode paired` 检查输入，并按[交接报告](docs/METHODS_ZH.md)选择对应模式及新的私有输出目录。
 
-Historical tags and `releases/full_wgangp_20261006` remain recoverable provenance,
-not the current default project. No original EEG archives or new external
-arrays/serialized models/full private histories/access receipts are redistributed.
-HUP060 loss-figure scalar Source Data includes the plotted raw terms and their
-derived rolling median, distinct from the external private training bundles.
-Obtain recordings independently from OpenNeuro ds004100 v1.1.3, DOI
-`10.18112/openneuro.ds004100.v1.1.3`. See `DATA_NOTICE.md` and the MIT `LICENSE`.
+| 想做什么 | 从哪里开始 |
+|---|---|
+| 修改通道选择（多频段 PLV、连通骨架、中心性和输入预算） | [网络代码](part1_network/part1_model.py)，[阈值和权重](part1_network/config.yaml)，[中心性比较](publication/fig9/) |
+| 修改 HUP060 动力学或复查 4 个嵌套预测器 | [拟合与输入说明](part2_rc_sde/README.md)，[消融重拟合](part2_rc_sde/refit_nested_ablation.py) |
+| 修改均值场控制器、偏差反馈、辅助 critic 或 MPC | [控制入口](part3_mfc/part3_model.py)，[科学内核](part3_mfc/model_core.py)，[训练程序](part3_mfc/train_full_wgangp.py)，[MPC](part3_mfc/TRACKING_MPC.md) |
+| 从独立获取的记录准备 HUP065/HUP080、重训并评估 | [病例复现实验](patient_extensions/single_window_replay/README.md)，[数据获取与范围](DATA_NOTICE.md) |
+| 查每幅图的来源、复算或重新设计实验 | [图表使用说明](publication/README.md)，[中文方法及交接](docs/METHODS_ZH.md) |
+
+## 验收数值
+
+都是患者自身模型中，同一起点、配对噪声下 **Full 相对无控制** 到同一发作前参考的距离降幅；不是对实测刺激效果的估计。HUP065/S4 与 HUP080/S5 仅展示全通道分布，不另设病例消融。
+
+| 病例 | 直接输入 / 通道 | 同时刻 W1 降幅（改善通道数） | 占据 W1 降幅（改善通道数） |
+|---|---:|---:|---:|
+| HUP060 | 13 / 36 | 65.1%（36/36） | 74.9%（36/36） |
+| HUP065 | 32 / 64 | 42.4%（64/64） | 61.6%（54/64） |
+| HUP080 | 76 / 96 | 68.6%（96/96） | 88.4%（96/96） |
+
+For an English entry point: run `python reproduce_all.py verify` to check the submitted figures and numerical endpoints; `export` copies the approved artwork; `redraw` runs the public plotting code. These modes are distinct from patient-level replay or retraining. Obtain the original recordings independently. Do not commit raw recordings, private training caches, or locally generated trajectory arrays.

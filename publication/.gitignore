@@ -1,0 +1,6 @@
+# Supersede the older repository-wide "figures/" rule for this allowlist only.
+!figures/
+figures/*
+!figures/Figure_[1-9].pdf
+!figures/Figure_S[1-5].pdf
+payload_staging/

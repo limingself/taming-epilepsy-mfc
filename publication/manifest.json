@@ -1,0 +1,254 @@
+{
+  "schema": 1,
+  "source": "Final Overleaf source archive (2026-11-30), not redistributed.",
+  "source_zip_sha256": "e8199f060a91b118c2da5498474b2d95e0f8255170efe4cc9cc8a63937d0d423",
+  "manuscript_member": "main_physicaD_elsarticle.tex",
+  "manuscript_sha256": "8e00576b566c56234066f5f0aecd8fe555b6a27cc7ce9384ffc4850ff9b39262",
+  "figure9_score_sources_lf_sha256": {
+    "fig9/primary.csv": "51154d8f3abf11c33d340a4ff0bdc14bd12fc7e4dbd93d889f4fe104bb9417f0",
+    "fig9/paired_banks.csv": "0b6b89d0837247189c25144c5768bf2aabe67e20f41f540f51c50e09f5750b2e"
+  },
+  "representative_contacts": [
+    "RPFa3",
+    "RPFa2",
+    "RAFa4"
+  ],
+  "selection": "Display only; RPFa2 was selected retrospectively. Panels do not define the all-channel scores.",
+  "protocol": "Fit run-01, preselected 1 s run-02 window beginning 133.855 s; 256 Hz, 32 paired simulations. Same 15 held-out run-01 preictal reference segments used for controller selection and distance summaries.",
+  "acceptance": {
+    "HUP060": {
+      "contacts": 36,
+      "actuators": 13,
+      "time_free_controlled_then_occupation_free_controlled": [
+        0.347,
+        0.121,
+        0.314,
+        0.079
+      ],
+      "reduction_percent": [
+        65.1,
+        74.9
+      ],
+      "contacts_improved": [
+        36,
+        36
+      ]
+    },
+    "HUP065": {
+      "contacts": 64,
+      "actuators": 32,
+      "time_free_controlled_then_occupation_free_controlled": [
+        0.338,
+        0.194,
+        0.207,
+        0.079
+      ],
+      "reduction_percent": [
+        42.4,
+        61.6
+      ],
+      "contacts_improved": [
+        64,
+        54
+      ]
+    },
+    "HUP080": {
+      "contacts": 96,
+      "actuators": 76,
+      "time_free_controlled_then_occupation_free_controlled": [
+        0.386,
+        0.121,
+        0.35,
+        0.041
+      ],
+      "reduction_percent": [
+        68.6,
+        88.4
+      ],
+      "contacts_improved": [
+        96,
+        96
+      ]
+    }
+  },
+  "metric_sources": {
+    "HUP065": {
+      "repository_file": "patient_extensions/single_window_replay/publication/HUP065/contact_metrics.csv",
+      "lf_sha256": "befa9158d7ce6a65d0213fa12555a5ae56c2b885b05b642c29e3a7f0881841e7"
+    },
+    "HUP080": {
+      "repository_file": "patient_extensions/single_window_replay/publication/HUP080/contact_metrics.csv",
+      "lf_sha256": "7638c025367d3fc2798c78e5d4277338c3773322891f4c9f880d3f6cb9aa2897"
+    }
+  },
+  "figures": [
+    {
+      "id": "1",
+      "title": "Three stages of network distribution control",
+      "file": "figures/Figure_1.pdf",
+      "archive_member": "Figure/Figure_1.pdf",
+      "source_sha256": "fc97fdb106deb4593b9203f3ae35b55c2da9426f4e8436bc9f427633ebf6ebbb",
+      "released_sha256": "fc97fdb106deb4593b9203f3ae35b55c2da9426f4e8436bc9f427633ebf6ebbb",
+      "related_source": "Final artwork in the source ZIP; schematic, no computational plotter claimed."
+    },
+    {
+      "id": "2",
+      "title": "Uncontrolled trajectory, density and error at RPFa3/RPFa2/RAFa4",
+      "file": "figures/Figure_2.pdf",
+      "archive_member": "Figure/Figure_2.pdf",
+      "source_sha256": "76e6c7ba2c8fd77b6e8dadf24c3d61acabc59a6dfa44a378d909ec216f6b6faa",
+      "released_sha256": "76e6c7ba2c8fd77b6e8dadf24c3d61acabc59a6dfa44a378d909ec216f6b6faa",
+      "related_source": "part2_rc_sde/figure_02_rc_sde_prediction.py"
+    },
+    {
+      "id": "3",
+      "title": "Nested predictive feature ablation at the three display contacts",
+      "file": "figures/Figure_3.pdf",
+      "archive_member": "Figure/Figure_3.pdf",
+      "source_sha256": "4f0af0d178dce5d7e15b7af3d67dfbcdb845eb167a642eca1576838bdc339070",
+      "released_sha256": "4f0af0d178dce5d7e15b7af3d67dfbcdb845eb167a642eca1576838bdc339070",
+      "related_source": "part2_rc_sde/figure_05_input_ablation.py"
+    },
+    {
+      "id": "4",
+      "title": "Three-contact mean-field control response",
+      "file": "figures/Figure_4.pdf",
+      "archive_member": "Figure/Figure_4.pdf",
+      "source_sha256": "7f5496b29793b739c4dbf7f12a3a345d9fdacc9199876eb11be306c7f4143b93",
+      "released_sha256": "7f5496b29793b739c4dbf7f12a3a345d9fdacc9199876eb11be306c7f4143b93",
+      "related_source": "part3_mfc/figure_06_actor_wgan_control.py"
+    },
+    {
+      "id": "5",
+      "title": "Controlled distributions at all 36 HUP060 contacts",
+      "file": "figures/Figure_5.pdf",
+      "archive_member": "Figure/Figure_5.pdf",
+      "source_sha256": "eda7dd71b502d176f98c2a13547f820557c0de0a620399f07288d8c7829e6e8c",
+      "released_sha256": "eda7dd71b502d176f98c2a13547f820557c0de0a620399f07288d8c7829e6e8c",
+      "related_source": "part3_mfc/figure_08_all36_controlled_distributions.py"
+    },
+    {
+      "id": "6",
+      "title": "Matched controller component ablations",
+      "file": "figures/Figure_6.pdf",
+      "archive_member": "Figure/Figure_6.pdf",
+      "source_sha256": "7f0b3feb4e86c7bd19f1d0df81e73b9b97b91769d87b6165d4b05e157157045d",
+      "released_sha256": "7f0b3feb4e86c7bd19f1d0df81e73b9b97b91769d87b6165d4b05e157157045d",
+      "related_source": "part3_mfc/run_component_ablation.py; part3_mfc/figure_07_mfc_ablation.py"
+    },
+    {
+      "id": "7",
+      "title": "Alternative control policies, MPC, noise and scale matching",
+      "file": "figures/Figure_7.pdf",
+      "archive_member": "Figure/Figure_7.pdf",
+      "source_sha256": "4d316be8612f6c29391a9cc7966b4105a0e353db22d3ae65c1c470598e22c49e",
+      "released_sha256": "4d316be8612f6c29391a9cc7966b4105a0e353db22d3ae65c1c470598e22c49e",
+      "related_source": "part3_mfc/plot_physicad_controller_baselines.py; part3_mfc/tracking_mpc.py"
+    },
+    {
+      "id": "8",
+      "title": "PLV network and the 13 direct input contacts",
+      "file": "figures/Figure_8.pdf",
+      "archive_member": "Figure/Figure_8.pdf",
+      "source_sha256": "10db482c5bc7b687595bbfbc5a03db78054319ad34bbb20495009a5d10b89709",
+      "released_sha256": "10db482c5bc7b687595bbfbc5a03db78054319ad34bbb20495009a5d10b89709",
+      "related_source": "part1_network/figure_01_plv_network_selection.py (network and actuator selection); reference artwork from the source ZIP."
+    },
+    {
+      "id": "9",
+      "title": "Comparison of four actuator rankings",
+      "file": "figures/Figure_9.pdf",
+      "archive_member": "Figure/Figure_9.pdf",
+      "source_sha256": "581168e8895e14394d08b230d8197009d284766692f7feec13903f146c061e24",
+      "released_sha256": "581168e8895e14394d08b230d8197009d284766692f7feec13903f146c061e24",
+      "related_source": "publication/fig9/replot.py from the four original aggregate rows and 12 method-bank rows; publication/fig9/rescore.py verifies those scores from restricted frozen trajectories. The submitted PDF uses the Overleaf source artwork, with three TeX viewports."
+    },
+    {
+      "id": "S1",
+      "title": "Uncontrolled densities at 36 contacts",
+      "file": "figures/Figure_S1.pdf",
+      "archive_member": "Figure/Figure_S1.pdf",
+      "source_sha256": "0ba96ed64e6563a8b25711c86e3f771864a6b6072166058343ac186dec196e47",
+      "released_sha256": "0ba96ed64e6563a8b25711c86e3f771864a6b6072166058343ac186dec196e47",
+      "related_source": "part2_rc_sde/figure_03_all36_distributions.py"
+    },
+    {
+      "id": "S2",
+      "title": "All-contact predictive distribution errors",
+      "file": "figures/Figure_S2.pdf",
+      "archive_member": "Figure/Figure_S2.pdf",
+      "source_sha256": "53772c0eeb45db4d4f7491abe1768ed3422b1779f62f710c774d9faf994b4f32",
+      "released_sha256": "53772c0eeb45db4d4f7491abe1768ed3422b1779f62f710c774d9faf994b4f32",
+      "related_source": "part2_rc_sde/figure_04_distribution_errors.py"
+    },
+    {
+      "id": "S3",
+      "title": "Full-controller 1000-update training curve",
+      "file": "figures/Figure_S3.pdf",
+      "archive_member": "Figure/Figure_S3.pdf",
+      "source_sha256": "dc5791e74902db5f7d3ea6ba9afb40d48a319f5a6824bfc610ef0677dac6f1c2",
+      "released_sha256": "dc5791e74902db5f7d3ea6ba9afb40d48a319f5a6824bfc610ef0677dac6f1c2",
+      "related_source": "publication/redraw_supplement.py --figure S3: eight-panel final layout from the public scalar history and submitted loss table, plus the original validation-only initial score (0, 1.0)."
+    },
+    {
+      "id": "S4",
+      "title": "HUP065 run-02 controlled and free densities, 64 contacts",
+      "file": "figures/Figure_S4.pdf",
+      "archive_member": "Figure/Figure_S4.pdf",
+      "source_sha256": "5a1baadf3b6657323cc64f056450b39673dc92c1b1c51a58c1f61df31b922c11",
+      "released_sha256": "5a1baadf3b6657323cc64f056450b39673dc92c1b1c51a58c1f61df31b922c11",
+      "related_source": "publication/redraw_supplement.py --figure S4 calls patient_extensions/single_window_replay/render.py on the authorized evaluation NPZ; scores verified against patient_extensions/single_window_replay/publication/HUP065/contact_metrics.csv"
+    },
+    {
+      "id": "S5",
+      "title": "HUP080 run-02 controlled and free densities, 96 contacts",
+      "file": "figures/Figure_S5.pdf",
+      "archive_member": "Figure/Figure_S5.pdf",
+      "source_sha256": "901daa5d67660a82021604fbfbb7881a1e5a75dbaf70373bcf0b166738b90151",
+      "released_sha256": "901daa5d67660a82021604fbfbb7881a1e5a75dbaf70373bcf0b166738b90151",
+      "related_source": "publication/redraw_supplement.py --figure S5 calls patient_extensions/single_window_replay/render.py on the authorized evaluation NPZ; scores verified against patient_extensions/single_window_replay/publication/HUP080/contact_metrics.csv"
+    }
+  ],
+  "tables": [
+    {
+      "file": "tables/controller_checkpoints_and_metrics.csv",
+      "archive_member": "controller_checkpoints_and_metrics.csv",
+      "source_sha256": "9c4708cf989f605f500f2442b9098acfa8a4fd9dc64483137f5c8e28b0909c23",
+      "released_sha256": "2300263ec38743795e13828d897b79876807002a982340a42afaa01dd35841b0",
+      "released_rows": 4,
+      "release_rule": "Only four current HUP060 component arms, explicitly allowlisted columns; all legacy patient rows and machine-specific paths excluded."
+    },
+    {
+      "file": "tables/hup060_baseline_results_by_seed.csv",
+      "archive_member": "hup060_baseline_results_by_seed.csv",
+      "source_sha256": "2da85cbbe8c42086c6c733d65c521c1daf9ac4375552486a628168039e82932a",
+      "released_sha256": "2da85cbbe8c42086c6c733d65c521c1daf9ac4375552486a628168039e82932a",
+      "released_rows": 64,
+      "release_rule": "Current HUP060 aggregate data only; inspected for path and historical-row leakage. All original rows/columns applicable; exact source bytes."
+    },
+    {
+      "file": "tables/hup060_baseline_summary.csv",
+      "archive_member": "hup060_baseline_summary.csv",
+      "source_sha256": "c06c6fd6f23a3c3917e3b19e04ec62e1cce522568da9dfc47f10379d81d43a8c",
+      "released_sha256": "c06c6fd6f23a3c3917e3b19e04ec62e1cce522568da9dfc47f10379d81d43a8c",
+      "released_rows": 14,
+      "release_rule": "Current HUP060 aggregate data only; inspected for path and historical-row leakage. All original rows/columns applicable; exact source bytes."
+    },
+    {
+      "file": "tables/hup060_contact_moments_and_distances.csv",
+      "archive_member": "hup060_contact_moments_and_distances.csv",
+      "source_sha256": "6cc57f0d0b8aff92c9e97194707ff7ea4f7803c0a02ac18194c4a08070aa09cf",
+      "released_sha256": "6cc57f0d0b8aff92c9e97194707ff7ea4f7803c0a02ac18194c4a08070aa09cf",
+      "released_rows": 36,
+      "release_rule": "Current HUP060 aggregate data only; inspected for path and historical-row leakage. All original rows/columns applicable; exact source bytes."
+    },
+    {
+      "file": "tables/hup060_training_losses.csv",
+      "archive_member": "hup060_training_losses.csv",
+      "source_sha256": "0c5d74d78e62974b67dd35e5ce42d413c110478f7effeef6b3bd6c10326b17fc",
+      "released_sha256": "0c5d74d78e62974b67dd35e5ce42d413c110478f7effeef6b3bd6c10326b17fc",
+      "released_rows": 1000,
+      "release_rule": "Current HUP060 aggregate data only; inspected for path and historical-row leakage. All original rows/columns applicable; exact source bytes."
+    }
+  ]
+}

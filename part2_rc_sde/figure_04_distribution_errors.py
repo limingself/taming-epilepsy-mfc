@@ -1,8 +1,9 @@
 #!/usr/bin/env python
-"""Generate manuscript Fig. 4: all-electrode distribution-error audit."""
+"""Generate manuscript Fig. S2: all-contact predictive distribution errors."""
 
 from __future__ import annotations
 
+import argparse
 from pathlib import Path
 import sys
 import textwrap
@@ -20,16 +21,12 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from figure_repro_utils import configure_publication_style, save_bundle
+from figure_repro_utils import configure_publication_style
+from part2_rc_sde.supplementary_layout import heading, save_supplement
 
 
 SOURCE = ROOT / "output" / "part2" / "source_data" / "figures_02_04"
 OUTPUT = ROOT / "output" / "part2"
-NODE_SPECS = (
-    ("RPFa3", "selected SOZ"),
-    ("RA3", "selected non-SOZ"),
-    ("RAFa4", "unselected"),
-)
 COLORS = {
     "observed": "#202020",
     "prediction": "#747474",
@@ -55,7 +52,7 @@ def panel_label(axis: plt.Axes, label: str) -> None:
     )
 
 
-def make_figure_04() -> None:
+def make_figure_04(out: Path = OUTPUT / "figure_04") -> None:
     metrics = pd.read_csv(SOURCE / "all36_distribution_metrics.csv")
     ordered = metrics.sort_values("occupation_w1", ascending=True).reset_index(drop=True)
     colors = [COLORS[value] for value in ordered["display_class"]]
@@ -63,7 +60,7 @@ def make_figure_04() -> None:
     figure, axes = plt.subplots(
         1,
         3,
-        figsize=(183 / 25.4, 145 / 25.4),
+        figsize=(170 / 25.4, 200 / 25.4),
         gridspec_kw={"width_ratios": [1.45, 0.90, 0.90]},
         sharey=True,
         constrained_layout=False,
@@ -80,14 +77,15 @@ def make_figure_04() -> None:
         axis.scatter(values, y, c=colors, s=18, edgecolor="white", linewidth=0.35, zorder=2)
         median = float(np.median(values))
         axis.axvline(median, color="#3F3F3F", lw=0.8, ls="--")
-        axis.text(0.98, 0.025, f"median={median:.3f}", transform=axis.transAxes, ha="right", va="bottom", fontsize=5.3, color="#444444")
-        axis.set_xlabel(f"{xlabel} (lower is better)")
+        axis.text(0.97, 0.018, f"median={median:.3f}", transform=axis.transAxes, ha="right", va="bottom", fontsize=9, color="#444444")
+        axis.set_xlabel(["Occupation $W_1$", "Absolute mean error", "Absolute SD error"][axis_index])
+        axis.set_position([.145+axis_index*.285, .100, .235, .745])
         axis.set_title(title, loc="left", fontweight="bold")
         axis.grid(axis="x", color="#E8E8E8", linewidth=0.5)
         panel_label(axis, label)
         if axis_index == 0:
             axis.set_yticks(y, ordered["channel"].tolist())
-            axis.set_ylabel("Electrode")
+            axis.set_ylabel("Contact")
         else:
             axis.tick_params(labelleft=False)
     axes[0].set_ylim(-0.8, len(ordered) - 0.2)
@@ -95,38 +93,21 @@ def make_figure_04() -> None:
         mpl.lines.Line2D([], [], color=COLORS[name], marker="o", lw=0, label=name)
         for name in ("selected SOZ/resection", "selected non-SOZ", "unselected")
     ]
-    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.58, 0.885), ncol=3, columnspacing=1.3)
-    figure.suptitle(
-        "HUP060 run-02: unified zero-control distribution error",
-        x=0.12,
-        y=0.975,
-        ha="left",
-        fontsize=10.0,
-        fontweight="bold",
-    )
-    figure.text(
-        0.12,
-        0.92,
-        "The same 36 electrodes are aligned across panels. Small mean error but larger SD error indicates that most W1 mismatch comes from distribution width.",
-        fontsize=5.9,
-        color="#555555",
-    )
-    figure.text(
-        0.12,
-        0.035,
-        "Rows are ordered by W1 in panel a. Dashed lines show all-electrode medians. Electrode summaries are descriptive within one patient; no independent-sample inference is made.",
-        fontsize=5.4,
-        color="#555555",
-    )
-    save_bundle(
+    figure.legend(handles=handles, loc="upper center", bbox_to_anchor=(.55,.930), ncol=2,
+                  fontsize=9, handlelength=1)
+    heading(figure, "HUP060: contact-wise prediction errors")
+    save_supplement(
         figure,
-        OUTPUT / "figure_04" / "hup060_context3_all36_distribution_w1_summary",
+        out / "hup060_context3_all36_distribution_w1_summary",
     )
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=OUTPUT / "figure_04")
+    args = parser.parse_args()
     configure_publication_style()
-    make_figure_04()
+    make_figure_04(args.out)
     return 0
 
 

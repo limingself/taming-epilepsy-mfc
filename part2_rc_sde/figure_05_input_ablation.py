@@ -95,10 +95,12 @@ def main():
         b.set_xlim(-.58,3.58); b.set_ylim(0,smax)
         b.yaxis.set_major_locator(MaxNLocator(4))
         if i==0: b.set_ylabel("Occupation $W_1$")
-    fig.text(.098,.025,"Post hoc display selection; bars compare predictions with the recorded ictal window.",
-             fontsize=7,ha="left",color="#404040")
+    # The final artwork has no footer; retrospective display selection is
+    # documented in the manuscript and in the publication manifest.
+    plt.rcParams["svg.hashsalt"] = "physicad-final-fig3"
     for ext in ("pdf","png","svg"):
-        fig.savefig(args.out/f"hup060_context3_1s_free_state_delay_graph_ablation.{ext}",dpi=240,facecolor="white")
+        metadata = {"pdf":{"CreationDate":None,"ModDate":None},"svg":{"Date":None}}.get(ext)
+        fig.savefig(args.out/f"hup060_context3_1s_free_state_delay_graph_ablation.{ext}",dpi=240,facecolor="white",metadata=metadata)
     fig.savefig(args.out/"hup060_context3_1s_free_state_delay_graph_ablation.tiff",dpi=600,facecolor="white",pil_kwargs={"compression":"tiff_lzw"})
     plt.close(fig)
 

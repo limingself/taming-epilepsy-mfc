@@ -1,0 +1,4 @@
+# These are content-addressed final bytes, including each CSV's original BOM/EOL.
+tables/*.csv -text
+figures/*.pdf -text
+fig9/*.csv text eol=lf

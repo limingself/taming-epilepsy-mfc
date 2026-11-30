@@ -11,3 +11,4 @@ PyYAML==6.0.3
 tqdm==4.68.2
 joblib==1.5.3
 Pillow==12.2.0
+PyMuPDF==1.27.2.3

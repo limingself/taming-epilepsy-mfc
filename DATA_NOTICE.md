@@ -1,58 +1,9 @@
-# Data and clinical-use notice
+# Research data and clinical-use notice
 
-## Current Full WGAN-GP source package (2026-10-06)
+The code and de-identified result tables support the final Physica D figures. See the [publication registry](publication/manifest.json) for the exact artifacts and [single-window replay guide](patient_extensions/single_window_replay/README.md) for the HUP065 and HUP080 input roles and training procedures.
 
-The existing `part3_mfc/`, `output/part3/` and `patient_extensions/` paths now
-contain the current Full WGAN-GP code, figures and lightweight results in place.
-The historical release folder is provenance, not the default project. This
-preserves the existing patient-extension
-publication boundary: HUP065/HUP080 signal arrays, serialized models and
-controller weights, large density tables, external full training histories, raw ZIP/EDF
-archives, and one-time authorization/access receipts are not redistributed.
-Exact scientific code, parameter metadata, aggregate/channel metrics,
-publication figures and a public-file hash verifier are supplied instead.
-Permitted HUP060 loss-figure scalar Source Data includes the actual plotted
-raw loss terms and derived rolling medians, not a complete private training bundle.
+The original EEG archives are **not** redistributed. Obtain OpenNeuro dataset `ds004100`, version 1.1.3 (DOI: `10.18112/openneuro.ds004100.v1.1.3`), independently and follow the dataset terms, ethics documentation and requested attribution. HUP060, HUP065 and HUP080 are de-identified subject codes. Channel labels and seizure-onset/resection annotations are retained only at the electrode level needed for the study. Do not add raw EDF/ZIP files, new patient arrays or access credentials to the repository.
 
-The complete offline revision bundles retain those inputs, weights, logs
-and candidate outcomes for reproducibility. Replaying a frozen controller
-or retraining it requires that separately obtained bundle and the documented
-dependencies. Passing the signal-free public verifier is not evidence that
-an external evaluation or retraining was executed, nor a claim that all
-private input files were uploaded. The unadopted HUP065 cold-start experiment
-is kept separate from the adopted manuscript results.
+The previously committed HUP060 files under `artifacts/` and `output/` include derived numerical data and some serialized models. They do not constitute a complete current Full700 training bundle. Only load trusted Joblib or PyTorch artifacts after checking the documented hashes. HUP065/HUP080 signal arrays, fitted models and complete training histories are not distributed. Their replay entry points instead prepare each case from separately obtained recordings.
 
-`CURRENT_PROJECT_MANIFEST.json`, `CURRENT_RELEASE.json`, `paper_figures.json`
-and the updated root `PAPER_FINAL_VERSION.json` identify the same adopted
-13/32/76-node controllers. Parts I/II and frozen prediction sources are
-unchanged. Historical tags and released snapshots remain recoverable; ordinary
-root commands no longer default to their earlier controllers.
-
-This repository does not contain the original EEG archives. The subject codes
-`HUP060`, `HUP065`, and `HUP080` refer to de-identified participants in OpenNeuro dataset
-`ds004100`, version 1.1.3 (DOI: `10.18112/openneuro.ds004100.v1.1.3`; CC0 in
-the distributed dataset metadata). Users who retrain the models must obtain
-the dataset independently and comply with its current terms, ethics
-documentation, and citation requirements.
-
-The committed `artifacts/` and `output/` files are frozen numerical research
-derivatives used to reproduce the manuscript figures. Channel labels and
-seizure-onset/resection annotations are retained only at the de-identified
-electrode level required by the analysis.
-
-The additive `patient_extensions/` package contains portable source code,
-configuration templates, lightweight aggregate results and pass vectors,
-publication PDF/PNG files, and provenance/QA manifests. It does not redistribute
-patient signal arrays, serialized HUP065/HUP080 models, raw ZIP/EDF data, large
-channel-density tables, training histories, run caches, failed staging trees,
-or one-time authorization/access receipts. The two private-archive manifest
-hashes identify offline provenance ledgers only and do not provide data access.
-
-This software is for research and reproducibility only. It is not a medical
-device and must not be used to diagnose, predict, or treat an individual
-patient.
-
-The committed Joblib and PyTorch files are serialized model artifacts. Load
-only copies obtained from this repository and verify them against the hashes
-recorded in `PAPER_FINAL_VERSION.json` or the reproduction manifest; do not
-load untrusted pickle-compatible files.
+Checking released plots against their hashes, recomputing metrics from tables and running an entire fit from recordings are different operations. Controlled trajectories are model simulations, not recorded stimulation responses. This software is for research and reproducibility only; it is not a medical device.

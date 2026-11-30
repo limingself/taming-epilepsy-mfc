@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the repository and the associated manuscript."
-title: "Taming Epilepsy: Mean Field Control of Whole-Brain Dynamics"
+title: "Mean-Field Control of Amplitude Distributions in Stochastic Brain Networks: Reproduction Code"
 type: software
 authors:
   - family-names: Li
@@ -9,8 +9,8 @@ authors:
     given-names: Ting
   - family-names: Duan
     given-names: Jinqiao
-version: 2.1.0
-date-released: 2026-10-06
+version: 3.0.0
+date-released: 2026-11-30
 url: "https://github.com/limingself/taming-epilepsy-mfc"
 repository-code: "https://github.com/limingself/taming-epilepsy-mfc"
 license: MIT

@@ -13,16 +13,16 @@ RANKS = [12, 9, 22]  # descriptive occupation-W1 ranks across all 36, not a sele
 MIDDLE_W1 = (0.06714141628096315, 0.3868074304784177, 0.0226805172741997)
 SLOTS = {2: 2, 3: 5, 4: 6}
 PACKET = "output/physicad/Figures_2-4_RPFa2.pdf"
-PACKET_SHA = "e842a515a72c3e67f6a57aec3e681ba7493b145e676b76f40c508a9ba265fa0a"
+PACKET_SHA = "bb00fecf0eaebf402ff064b624edc83cde770b93a4ee44585aa93d2ba9c1029c"
 # Frozen approved page files, in PDF, PNG, SVG order. Fresh vector redraws may
 # differ in metadata; these digests identify the actual manuscript exports.
 APPROVED = {
     2: ("97def94aca71707353c78f5a5b057b704acdc7d6d453d55f97ddb0898ae3a5b8",
         "bfe02a539df987ee4559ec1000d66a892ab816a067fbd8e5223a213c9861690a",
         "20ce306f99e9448403b7245dca6b236353a9c8273dea69c5852e867d5389b787"),
-    3: ("063cec00f087d1fc3bf8345b6d5727265c2846764256933af42e52fc4d0df559",
-        "55dc893bd343cd1d871aa5290b84f4e431c18806c611a38134840fe095d8be28",
-        "9c28abab0de286db9935130ba60c849fb543f86e33fa13cfd837fc1bb73ac4b2"),
+    3: ("4f0af0d178dce5d7e15b7af3d67dfbcdb845eb167a642eca1576838bdc339070",
+        "bd511e11ed2d4d5ef46f45a3555d11c851864d92e55585d80cfa95c17a17f389",
+        "e5828050bc2541bd5b9b7fc5a0d519228d7400a99d1a14535442f8cb9d701691"),
     4: ("c0c7527e90322792757a9bdeecec8218d6f0007b977ffe99e6c7c70ff0a9e41c",
         "928cacbfc8f726a341569b8c2fc6440ecc088cfb066bac8f569b18e6b3feb06b",
         "224172522c98af914ded54a850992e347f4ddc7117e2d9a7dc850a2da1b56677"),

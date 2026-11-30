@@ -1,12 +1,11 @@
 {
-  "schema_version": 2,
-  "paper_figure_count": 10,
+  "schema_version": 3,
+  "paper_figure_count": 14,
   "backend": "Python/matplotlib",
   "formats": [
     "svg",
     "pdf",
-    "png",
-    "tiff"
+    "png"
   ],
   "figures": [
     {
@@ -16,13 +15,22 @@
       "generator": "part1_network/figure_01_plv_network_selection.py",
       "output_directory": "output/part1/figure_01",
       "stem": "hup060_part1_plv_network_selection",
-      "source_data": "output/part1/source_data/figure_01"
+      "source_data": "output/part1/source_data/figure_01",
+      "manuscript_figure": "8"
     },
     {
       "number": 2,
       "manuscript_figure": "2",
-      "display_contacts": ["RPFa3", "RPFa2", "RAFa4"],
-      "formats": ["svg", "pdf", "png"],
+      "display_contacts": [
+        "RPFa3",
+        "RPFa2",
+        "RAFa4"
+      ],
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ],
       "part": 2,
       "title": "Representative unified zero-control RC-SDE prediction, distribution, and error",
       "generator": "part2_rc_sde/figure_02_rc_sde_prediction.py",
@@ -39,7 +47,8 @@
       "output_directory": "output/part2/figure_03",
       "stem": "hup060_context3_all36_distribution_plate_6x6",
       "source_data": "output/part2/source_data/figures_02_04",
-      "provenance_note": "Exact u=0 particle branch reused as the Part III uncontrolled baseline."
+      "provenance_note": "Exact u=0 particle branch reused as the Part III uncontrolled baseline.",
+      "manuscript_figure": "S1"
     },
     {
       "number": 4,
@@ -49,13 +58,22 @@
       "output_directory": "output/part2/figure_04",
       "stem": "hup060_context3_all36_distribution_w1_summary",
       "source_data": "output/part2/source_data/figures_02_04",
-      "provenance_note": "Exact u=0 particle branch reused as the Part III uncontrolled baseline."
+      "provenance_note": "Exact u=0 particle branch reused as the Part III uncontrolled baseline.",
+      "manuscript_figure": "S2"
     },
     {
       "number": 5,
       "manuscript_figure": "3",
-      "display_contacts": ["RPFa3", "RPFa2", "RAFa4"],
-      "formats": ["svg", "pdf", "png"],
+      "display_contacts": [
+        "RPFa3",
+        "RPFa2",
+        "RAFa4"
+      ],
+      "formats": [
+        "svg",
+        "pdf",
+        "png"
+      ],
       "part": 2,
       "title": "HUP060 nested state, delay, graph and reservoir comparison (current manuscript Fig. 3)",
       "generator": "part2_rc_sde/figure_05_input_ablation.py",
@@ -67,7 +85,11 @@
     {
       "number": 6,
       "manuscript_figure": "4",
-      "display_contacts": ["RPFa3", "RPFa2", "RAFa4"],
+      "display_contacts": [
+        "RPFa3",
+        "RPFa2",
+        "RAFa4"
+      ],
       "part": 3,
       "title": "Representative Actor-WGAN mean-field control result",
       "generator": "part3_mfc/figure_06_actor_wgan_control.py",
@@ -94,7 +116,8 @@
         "svg",
         "pdf",
         "png"
-      ]
+      ],
+      "manuscript_figure": "6"
     },
     {
       "number": 8,
@@ -109,7 +132,8 @@
         "svg",
         "pdf",
         "png"
-      ]
+      ],
+      "manuscript_figure": "5"
     },
     {
       "number": 9,
@@ -125,7 +149,7 @@
         "pdf",
         "png"
       ],
-      "provenance_note": "Six panels (a–f) in one figure. Noise sensitivity and initial mismatch are included here; realized RMS is not matched. Earlier split exports are kept as history."
+      "provenance_note": "Six-panel comparator; realised RMS is not matched."
     },
     {
       "number": 10,
@@ -140,54 +164,117 @@
         "pdf",
         "png"
       ],
-      "provenance_note": "Same selected700 Full as Figs6/8; no implicit model/outer access"
+      "provenance_note": "Same selected700 Full as Figs6/8; no implicit model/outer access",
+      "manuscript_figure": "S3"
     }
   ],
   "current_part3_controller_sha256": "980952488c536b76cfc51fa5d979243e0a69be4cba1cbf36aacdc094e7b29ab0",
-  "manuscript_patient_order": ["HUP060", "HUP065", "HUP080"],
+  "manuscript_patient_order": [
+    "HUP060",
+    "HUP065",
+    "HUP080"
+  ],
   "red_manuscript_figures": {
-    "2": {"patient": "HUP060", "pipeline_slot": 2, "description": "Uncontrolled prediction versus recorded ictal amplitudes"},
-    "3": {"patient": "HUP060", "pipeline_slot": 5, "description": "Nested forecasting ablation against the same recorded window"},
-    "4": {"patient": "HUP060", "pipeline_slot": 6, "description": "Full700 control versus preictal reference"},
-    "S4": {
-      "patient": "HUP065", "contacts": 64, "actuators": 32,
-      "fit_run": "run-01", "evaluation_run": "run-02", "window_seconds": 1,
-      "runner": "patient_extensions/single_window_replay/run.py",
-      "generator": "patient_extensions/single_window_replay/render.py",
-      "pdf": "patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.pdf",
-      "png": "patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.png",
-      "metrics": "patient_extensions/single_window_replay/publication/HUP065/contact_metrics.csv"
+    "1": {
+      "description": "Three stages of network distribution control",
+      "publication_pdf": "publication/figures/Figure_1.pdf"
     },
-    "S5": {
-      "patient": "HUP080", "contacts": 96, "actuators": 76,
-      "fit_run": "run-01", "evaluation_run": "run-02", "window_seconds": 1,
-      "runner": "patient_extensions/single_window_replay/run.py",
-      "generator": "patient_extensions/single_window_replay/render.py",
-      "pdf": "patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.pdf",
-      "png": "patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.png",
-      "metrics": "patient_extensions/single_window_replay/publication/HUP080/contact_metrics.csv"
-    }
-  },
-  "historical_2026_11_25_development_figures": {
+    "2": {
+      "patient": "HUP060",
+      "pipeline_slot": 2,
+      "description": "Uncontrolled trajectory, density and error at RPFa3/RPFa2/RAFa4",
+      "publication_pdf": "publication/figures/Figure_2.pdf"
+    },
+    "3": {
+      "patient": "HUP060",
+      "pipeline_slot": 5,
+      "description": "Nested predictive feature ablation at the three display contacts",
+      "publication_pdf": "publication/figures/Figure_3.pdf"
+    },
+    "4": {
+      "patient": "HUP060",
+      "pipeline_slot": 6,
+      "description": "Three-contact mean-field control response",
+      "publication_pdf": "publication/figures/Figure_4.pdf"
+    },
+    "5": {
+      "pipeline_slot": 8,
+      "patient": "HUP060",
+      "description": "Controlled distributions at all 36 HUP060 contacts",
+      "publication_pdf": "publication/figures/Figure_5.pdf"
+    },
+    "6": {
+      "pipeline_slot": 7,
+      "patient": "HUP060",
+      "description": "Matched controller component ablations",
+      "publication_pdf": "publication/figures/Figure_6.pdf"
+    },
+    "7": {
+      "pipeline_slot": 9,
+      "patient": "HUP060",
+      "description": "Alternative control policies, MPC, noise and scale matching",
+      "publication_pdf": "publication/figures/Figure_7.pdf"
+    },
+    "8": {
+      "pipeline_slot": 1,
+      "patient": "HUP060",
+      "description": "PLV network and the 13 direct input contacts",
+      "publication_pdf": "publication/figures/Figure_8.pdf"
+    },
+    "9": {
+      "description": "Comparison of four actuator rankings",
+      "publication_pdf": "publication/figures/Figure_9.pdf"
+    },
+    "S1": {
+      "pipeline_slot": 3,
+      "patient": "HUP060",
+      "description": "Uncontrolled densities at 36 contacts",
+      "publication_pdf": "publication/figures/Figure_S1.pdf"
+    },
+    "S2": {
+      "pipeline_slot": 4,
+      "patient": "HUP060",
+      "description": "All-contact predictive distribution errors",
+      "publication_pdf": "publication/figures/Figure_S2.pdf"
+    },
+    "S3": {
+      "pipeline_slot": 10,
+      "patient": "HUP060",
+      "description": "Full-controller 1000-update training curve",
+      "publication_pdf": "publication/figures/Figure_S3.pdf"
+    },
     "S4": {
       "patient": "HUP065",
       "contacts": 64,
       "actuators": 32,
-      "generator": "patient_extensions/HUP065/development_s4/plot_all_contacts.py",
-      "pdf": "patient_extensions/HUP065/publication/HUP065_run01_free_control.pdf"
+      "fit_run": "run-01",
+      "evaluation_run": "run-02",
+      "window_seconds": 1,
+      "runner": "patient_extensions/single_window_replay/run.py",
+      "generator": "patient_extensions/single_window_replay/render.py",
+      "pdf": "patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.pdf",
+      "png": "patient_extensions/single_window_replay/publication/HUP065/HUP065_run02_full_all64.png",
+      "metrics": "patient_extensions/single_window_replay/publication/HUP065/contact_metrics.csv",
+      "description": "HUP065 run-02 controlled and free densities, 64 contacts",
+      "publication_pdf": "publication/figures/Figure_S4.pdf"
     },
     "S5": {
       "patient": "HUP080",
       "contacts": 96,
       "actuators": 76,
-      "generator": "patient_extensions/HUP080/plot_development_control.py",
-      "pdf": "patient_extensions/HUP080/publication/HUP080_refined_all96_overview.pdf"
-    },
-    "Table S17": {
-      "patient": "HUP080",
-      "generator": "patient_extensions/HUP080/summarize_development_windows.py",
-      "source": "patient_extensions/HUP080/results/table_s17_window_banks.csv",
-      "summary": "patient_extensions/HUP080/results/table_s17.csv"
+      "fit_run": "run-01",
+      "evaluation_run": "run-02",
+      "window_seconds": 1,
+      "runner": "patient_extensions/single_window_replay/run.py",
+      "generator": "patient_extensions/single_window_replay/render.py",
+      "pdf": "patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.pdf",
+      "png": "patient_extensions/single_window_replay/publication/HUP080/HUP080_run02_full_all96.png",
+      "metrics": "patient_extensions/single_window_replay/publication/HUP080/contact_metrics.csv",
+      "description": "HUP080 run-02 controlled and free densities, 96 contacts",
+      "publication_pdf": "publication/figures/Figure_S5.pdf"
     }
-  }
+  },
+  "final_artifacts": "publication/manifest.json",
+  "pipeline_slot_count": 10,
+  "figures_scope": "Computational pipeline slot IDs, not manuscript figure numbers. Use red_manuscript_figures for final order and publication/manifest.json for exact PDF digests."
 }

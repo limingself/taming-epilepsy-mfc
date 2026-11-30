@@ -30,7 +30,7 @@ ORDER = ("free", "no_wgan", "no_graph_spread", "no_deviation", "full")
 CONTROLLED = ORDER[1:]
 ABLATIONS = ORDER[1:-1]
 LABELS = {"free": "Free", "no_wgan": "−WGAN", "no_graph_spread": "−Graph",
-          "no_deviation": "−Deviation", "full": "WGAN\nFull"}
+          "no_deviation": "−Deviation", "full": "Full"}
 SHORT = {**LABELS, "no_deviation": "−Dev."}
 COLORS = {"free": "#8C8C8C", "no_wgan": "#D5962B", "no_graph_spread": "#8267A8",
           "no_deviation": "#3E9787", "full": "#2166AC"}
@@ -77,6 +77,8 @@ def main():
         raise RuntimeError("Only completed fresh ablation aggregation can be plotted")
     hashes = {str(path): sha(path) for path in required}
     audit = json.loads(required[-1].read_text(encoding="utf-8"))
+    # Original aggregation receipt predates publication; its numerical data are
+    # exactly the ones used for the final manuscript Figure 6.
     assert audit["status"] == "completed_fresh_matched_component_removal_preview_not_adopted"
     assert audit["same_actor_update_budget"] == 1000 and audit["teacher_used"] is False
     summary = pd.read_csv(required[0]).set_index("variant")
@@ -103,7 +105,7 @@ def main():
         limit = max(1., float(np.max(np.abs(all_inc))) * 1.45)
         c.set_xlim(-limit, limit)
         c.axvline(0, color="#7C7C7C", lw=.6, ls="--", zorder=0)
-        c.set_xlabel("Change vs WGAN Full (%)\nsymmetric linear scale")
+        c.set_xlabel("Change vs Full (%)\nsymmetric linear scale")
         c.xaxis.set_major_locator(MaxNLocator(5))
         for values, dy, color in ((t_inc, -.13, "#3D6FA3"), (o_inc, .18, "#B76542")):
             for row, value in zip(y, values):
@@ -113,7 +115,7 @@ def main():
     else:
         c.set_xscale("log")
         c.set_xlim(min(.075, float(all_inc.min()) / 1.7), max(410., float(all_inc.max()) * 1.7))
-        c.set_xlabel("Increase vs WGAN Full (%)\nlogarithmic scale")
+        c.set_xlabel("Increase vs Full (%)\nlogarithmic scale")
         for values, dy, color in ((t_inc, -.13, "#3D6FA3"), (o_inc, .18, "#B76542")):
             for row, value in zip(y, values):
                 rightmost = value >= 100
@@ -149,7 +151,7 @@ def main():
             value = recovery[row, col]
             d.text(col, row, f"{value:.1f}", ha="center", va="center", fontsize=9,
                    color="white" if abs(value) > limit * .56 else "#222222")
-    d.set_title("Recovery vs free (%)", loc="left", fontsize=9)
+    d.set_title("Reduction in reference distance (%)", loc="left", fontsize=9)
     d.spines[:].set_visible(False)
 
     scatter_xy = []
@@ -188,7 +190,7 @@ def main():
             f.text(position, value + lift, f"{value}/36", ha="center", fontsize=9)
     f.set_xticks(x, [SHORT[v] for v in ABLATIONS])
     f.set_ylim(0, 43)
-    f.set_ylabel("Contacts worse than WGAN Full")
+    f.set_ylabel("Contacts worse than Full")
     f.yaxis.set_major_locator(MaxNLocator(4))
     f.grid(axis="y", color="#E6E6E6", lw=.5)
     f.legend(loc="lower center", bbox_to_anchor=(.5, 1.015), fontsize=9, ncol=2,
@@ -220,7 +222,7 @@ def main():
     page.get_pixmap(matrix=fitz.Matrix(220/72, 220/72), alpha=False).save(str(out / (base.stem + "_pdf_render.png")))
     pdf.close()
     qa = {
-        "status": "fresh_ablation_original_style_preview_not_adopted", "archetype": "quantitative grid",
+        "status": "final_manuscript_figure_6_redrawn", "archetype": "quantitative grid",
         "claim": "Matched from-scratch component removals quantify changes in law error and input cost without assuming Full is always best.",
         "input_sha256": hashes, "checkpoint_sha256": audit["checkpoint_sha256"],
         "selected_epochs": audit["selected_epochs"], "same_full_as_control_and_loss_figures": True,

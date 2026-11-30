@@ -1,5 +1,5 @@
 [project]
 name = "taming-epilepsy-mfc"
-version = "1.1.0"
-description = "Reproducible PLV, Graph-RC-SDE, and Actor-WGAN mean-field control workflow for HUP060"
+version = "3.0.0"
+description = "Physica D: graph-reservoir distribution control and reproducible results for HUP060, HUP065 and HUP080"
 requires-python = ">=3.11"

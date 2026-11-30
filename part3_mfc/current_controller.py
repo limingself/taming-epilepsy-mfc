@@ -25,6 +25,10 @@ def boolean(value):return str(value).lower() in ('true','1')
 
 def verify_current(subject=None, *, check_manifest=True):
     current=read(RESULTS)
+    if subject not in (None, 'HUP060','HUP065','HUP080'):
+        raise ValueError('Unknown manuscript subject: '+str(subject))
+    if set(current['case_results']) != {'HUP060'}:
+        raise RuntimeError('HUP060 source table must not contain an external experiment')
     if sha(ROOT/'part3_mfc/model_core.py')!=CANONICAL:raise RuntimeError('Canonical scientific source bytes changed')
     checked=[]
     for patient,case in current['case_results'].items():
@@ -40,15 +44,8 @@ def verify_current(subject=None, *, check_manifest=True):
             mean=math.fsum(float(r[column]) for r in table)/len(table)
             if not math.isclose(mean,case[key],rel_tol=1e-11,abs_tol=1e-12):raise RuntimeError('Current mean endpoint mismatch: '+patient+'/'+key)
         if not re.fullmatch('[0-9a-f]{64}',case['checkpoint_sha256']):raise RuntimeError('Missing exact frozen controller SHA')
-        if patient!='HUP060':
-            if len({(r['context_index'],r['crn_bank']) for r in table})!=24:raise RuntimeError('Not all8contexts/3banks')
-            count=sum(all(boolean(r['full_gate_b_pass']) for r in table if r['channel']==channel) for channel in channels)
-            if count!=case['full_gate_b_all_conditions'] or count!={'HUP065':21,'HUP080':57}[patient]:raise RuntimeError('Current all-condition Gate-B count mismatch')
         checked.append(dict(patient=patient,channels=len(channels),direct_nodes=len(direct),rows=len(table),checkpoint_sha256=case['checkpoint_sha256']))
     if current['case_results']['HUP060']['checkpoint_sha256']!='980952488c536b76cfc51fa5d979243e0a69be4cba1cbf36aacdc094e7b29ab0':raise RuntimeError('Not current selected Full700')
-    if current['case_results']['HUP065']['selected_added_update']!=0 or current['case_results']['HUP080']['selected_added_update']!=125:raise RuntimeError('External selected lineage changed')
-    expected_sha={'HUP065':'2796775c4feb4534e9a4a294b2ab95687d77559b60bfab24cb383a42f1f25fdf','HUP080':'c25d86d1a4dd9d0860106f10e800657e8be291ed3350313f0d9d05a410ab062c'}
-    if any(current['case_results'][p]['checkpoint_sha256']!=h for p,h in expected_sha.items()):raise RuntimeError('Wrong adopted external checkpoint')
     audit=read(ROOT/'output/part3/source_data/figure_07/ablation_aggregation_qa.json')
     if audit['checkpoint_sha256']['full']!=current['case_results']['HUP060']['checkpoint_sha256']:raise RuntimeError('Component comparisons do not share current Full700')
     baseline=next(r for r in rows(ROOT/'output/part3/source_data/figure_09_trivial_baselines/trivial_baseline_summary.csv') if r['variant']=='full_actor_wgan')
@@ -58,10 +55,20 @@ def verify_current(subject=None, *, check_manifest=True):
     loss=rows(ROOT/'output/part3/source_data/figure_10_loss/HUP060_WGANGP_loss_source.csv')
     contract=read(ROOT/'output/part3/source_data/figure_10_loss/training_contract.json')
     if len(loss)!=1000 or int(loss[-1]['epoch'])!=1000 or contract['teacher_proximity_weight']!=0 or contract['gradient_penalty']!=10:raise RuntimeError('Loss is not actual Full1000/GP10/no-teacher')
-    safety=rows(ROOT/'patient_extensions/HUP080/results/trajectory_safety_metrics.csv')
-    old=sum(boolean(r['gate_c']) for r in safety)
-    revised=sum(boolean(r['finite']) and float(r['maximum_per_actuator_rms'])<=.45 and float(r['total_energy'])<=5.6862 and float(r['control_peak'])<=1.8 and float(r['saturation_fraction'])<=.01 for r in safety)
-    if len(safety)!=24 or old!=0 or revised!=24:raise RuntimeError('HUP080 old/revised budget evidence changed')
+    if subject != 'HUP060':
+        # Recompute the final S4/S5 endpoints using the same checked per-contact
+        # tables as the standalone verifier, rather than validating obsolete runs.
+        path=ROOT/'patient_extensions/single_window_replay/verify_publication.py'
+        spec=importlib.util.spec_from_file_location('single_window_verify_publication',path)
+        verifier=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(verifier)
+        results=read(ROOT/current['single_window_results'])
+        for (_,patient,_,_,_),message in zip(verifier.CASES,verifier.verify(ROOT),strict=True):
+            if subject and subject!=patient:continue
+            r=results[patient]
+            checked.append(dict(patient=patient,channels=r['contacts'],direct_nodes=r['direct_inputs'],
+                                selected_actor_update=r['selected_update'],evaluation_run=r['evaluation_run'],
+                                verified_scores=message))
     if check_manifest:
         manifest=read(ROOT/'CURRENT_PROJECT_MANIFEST.json')
         for entry in manifest['files']:
