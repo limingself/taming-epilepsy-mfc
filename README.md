@@ -1,5 +1,7 @@
 # Mean-Field Control of Amplitude Distributions in Stochastic Brain Networks
 
+[交付清单：逐文件用途、三例结果与数学原理](docs/DELIVERY_ZH.md)。第一次接手建议先读清单的前两节，再按图号查代码。
+
 **从这里开始：[中文代码与方法交接报告](docs/METHODS_ZH.md)**。本仓库以 2026-11-30 的 Physica D 终稿为准；[图表清单](publication/manifest.json)逐项对应主图 1–9、附图 S1–S5 和公开数值表。论文不随代码重新发布。
 
 ## 第一次运行
