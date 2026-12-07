@@ -104,6 +104,10 @@ def archive_contents(m, archive):
             require(digest(data) == item["source_sha256"], f"Wrong ZIP member: {member}")
             if member == CONTROLLER:
                 data = project_controllers(data)
+            elif item.get("id") == "9" and "revision" in item:
+                # The legacy ZIP was verified above. Export the separately pinned,
+                # approved revision for this figure only, not its legacy artwork.
+                data = safe_path(HERE, item["file"]).read_bytes()
             validate_one(item, data)
             yield item, data
 
@@ -162,7 +166,7 @@ def check_pdf_layout(m):
         path = str(safe_path(HERE, f["file"]))
         info = subprocess.check_output(["pdfinfo", path]).decode("utf-8", errors="replace")
         require(re.search(r"(?m)^Pages:\s+1\s*$", info), f"{f['id']}: expected a single source page")
-        if f["id"] in ("2", "3", "4", "7", "S4", "S5"):
+        if f["id"] in ("2", "3", "4", "7", "9", "S4", "S5"):
             text = subprocess.check_output(["pdftotext", "-enc", "UTF-8", "-layout", path, "-"]).decode("utf-8")
             if f["id"] in ("2", "3", "4"):
                 pos = [text.find(c) for c in m["representative_contacts"]]
@@ -171,6 +175,10 @@ def check_pdf_layout(m):
                 require("post hoc display" not in text.lower(), "Unexpected Figure 3 footer")
             if f["id"] == "7":
                 require("MPC" in text and "damping" in text.lower(), "Figure 7 is not the submitted MPC comparison")
+            if f["id"] == "9":
+                require(all(label in text for label in ("Clinical coverage", "Distance to reference", "Input amplitude",
+                                                        "Resection only", "SOZ and resection", "5/10", "2/10")),
+                        "Figure 9 is not the revised actuator-ranking comparison")
             if f["id"] in {"S4", "S5"}:
                 case, n = ("HUP065", 64) if f["id"] == "S4" else ("HUP080", 96)
                 require(case in text and f"All {n} contacts" in text, f"{f['id']}: wrong all-contact plate")

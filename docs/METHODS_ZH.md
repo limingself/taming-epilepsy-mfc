@@ -2,7 +2,7 @@
 
 **目标**：先在新环境中核对论文，再有控制地改变算法。这个项目预测的是发作期信号，控制的却是模拟输出相对发作前参考的**分布**。控制器不是要复现下一秒真实发作波形，更没有任何实测“刺激后”轨迹。把这两种任务分开，是读代码的第一步。
 
-版本依据是 2026-11-30 的 Overleaf 项目导出，主文档为 `main_physicaD_elsarticle.tex`；[终稿清单](../publication/manifest.json)记录源稿哈希、14 幅图的顺序及每个 PDF 的哈希。下文的图号均为**论文图号**，不是历史 Python 文件名中的数字。
+基础版本是 2026-11-30 的 Overleaf 项目导出，主文档为 `main_physicaD_elsarticle.tex`。图 9 按 2026-12-07 的定稿更新；请在[图表清单](../publication/manifest.json)核对各 PDF 与来源。下文的图号均为**论文图号**，不是历史 Python 文件名中的数字。
 
 ## 1. 第一天先跑什么
 
@@ -17,7 +17,7 @@ python publication/reproduce.py verify --layout
 python publication/reproduce.py export --out ../paper-figures-and-tables
 ```
 
-通过这三步，证明的是**终稿字节一致、公开数字内部一致**，不是从原始记录重新训练。若要重画或动模型，另建虚拟环境。下例使用[作者 Windows CPU / Python 3.12 的实测依赖锁](requirements-win-py312.txt)；仓库根的 [requirements-lock.txt](../requirements-lock.txt) 列主要科学计算包，不是所有平台的完整环境锁。图 9 的 PDF 重排和下文的像素比对还需 PyMuPDF（作者版本 1.27.2.3），不要误装名称相近的 `fitz` 包。
+通过这三步，证明的是**终稿字节一致、公开数字内部一致**，不是从原始记录重新训练。若要重画或动模型，另建虚拟环境。下例使用[作者 Windows CPU / Python 3.12 的实测依赖锁](requirements-win-py312.txt)；仓库根的 [requirements-lock.txt](../requirements-lock.txt) 列主要科学计算包，不是所有平台的完整环境锁。图 9 用 Matplotlib 从两张公开表直接绘制；PDF 检查和下文的像素比对使用 PyMuPDF（作者版本 1.27.2.3），不要误装名称相近的 `fitz` 包。
 
 ```powershell
 py -3.12 -m venv .venv
@@ -85,7 +85,7 @@ $D_k$ 由条件噪声头给出；$K=\alpha_u\exp(-\tau_G L_{\rm rw}^{\top})S_{\m
 
 | 读者的问题 | 终稿图号及比较 |
 |---|---|
-| 管线与选点 | 1 是流程图，8 是 36 通道 PLV 与 13 个执行器，9 比较四种选点排序。|
+| 管线与选点 | 1 是流程图，8 是 36 通道 PLV 与 13 个直接输入位置。9 比较四种排序各选 13 个输入时的临床覆盖、分布距离与命令 RMS。覆盖以 10 个带 SOZ 或切除标签的触点为分母。|
 | 动力学是否忠实于记录 | 2 是三个示例通道；3 在相同窗/噪声下比较状态、加延迟、加图、再加储备池；S1/S2 是全 36 通道预测和误差。图 3 四臂的全通道平均占据 $W_1$ 依次为 0.178、0.144、0.158、0.110。|
 | 控制改变了什么 | 4 是相同三通道的控制，5 是 HUP060 全 36 通道，S4/S5 分别是 HUP065 全 64、HUP080 全 96 通道，仅展示全通道受控分布。|
 | 哪个组件重要，和什么比较 | 6 是分别去除偏差反馈、输入热核或 critic 的等预算控制消融；7 是替代策略、跟踪 MPC、噪声/尺度比较，并非新的联合去图特征实验；S3 是训练损失曲线及 checkpoint 选择记录。|
@@ -102,7 +102,7 @@ $D_k$ 由条件噪声头给出；$K=\alpha_u\exp(-\tau_G L_{\rm rw}^{\top})S_{\m
 | 仓库公开的逐通道评分、曲线、训练标量等 | 重新运算绘图程序：主图 2–9、附图 S1–S3；无须病人 EDF 或 Full 权重 | `python reproduce_all.py redraw --out ../redraw`；只画指定图用 `--fig S1 S2` 等 |
 | HUP065/080 各自完整的单窗评估 NPZ | 重算每通道四种分布和 16 个指标，重画 S4 和 S5，不能仅用一行病例平均数反推曲线 | `python publication/redraw_supplement.py --figure S4 --input PATH/TO/eval_all64.npz --out ../check-S4 --compare-render`；S5 换病例、输入及目录 |
 
-数值核验、像素核验、原文件哈希是三个不同标准。在锁定环境中，公开数据独立重画的主图 2–9、附图 S1–S3 共 11 幅，逐页核对后，**文本和 144 dpi 像素全部与终稿一致**；其中图 5–8、S1–S3 的 PDF 原始字节也一致。可用 `python -B reproduce_all.py redraw --compare-render --out ../checked-plots` 重复此测试。S4/S5 从各自授权评估包重画，与终稿的文本和 144 dpi 像素一致。图 9 四种排序的 12 组配对噪声结果另有[从评估包重算的脚本](../publication/fig9/rescore.py)，与公开分数的最大绝对差为 $9.71\times10^{-17}$。全部图的输入和复现范围见[图表使用说明](../publication/README.md)。个体级派生曲线、采样轨迹、权重和日志只在授权环境操作，不把新输出或输入包加入 Git。
+数值核验、像素核验、原文件哈希是三个不同标准。11 月 30 日交付时，主图 2–8、附图 S1–S3 从公开数据重画后，其文本和 144 dpi 像素均与当时终稿一致；其中图 5–8、S1–S3 的 PDF 原始字节也一致。S4/S5 从各自授权评估包重画，文本和 144 dpi 像素与终稿一致。12 月 7 日替换的图 9 应与仓库当前的 `publication/figures/Figure_9.pdf` 比较：`python -B reproduce_all.py redraw --fig 9 --compare-render --out ../checked-fig9`。其四种排序的 12 组配对噪声结果另有[独立重算入口](../publication/fig9/rescore.py)；原冻结评估中，与公开分数的最大绝对差为 $9.71\times10^{-17}$。全部图的输入和复现范围见[图表使用说明](../publication/README.md)。个体级派生曲线、采样轨迹、权重和日志仅在授权环境使用。
 
 **只需重画 HUP060 的特征对照（图 3）**：从公共 source data 出发，不需要 EEG 或权重。使用新的输出目录，避免无意覆盖终稿。
 

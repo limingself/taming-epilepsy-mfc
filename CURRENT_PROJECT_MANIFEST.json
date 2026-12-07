@@ -156,8 +156,8 @@
     },
     {
       "path": "paper_figures.json",
-      "bytes": 10608,
-      "sha256": "43d9fe4241063e5ff099ba07ba5e1a1ac77a1aa674e20a184874333d53ff84dc"
+      "bytes": 10762,
+      "sha256": "6fdba41573a68f1937feca224e107a42f9fa57f393feb17a486288ce2f027f21"
     },
     {
       "path": "part3_mfc/current_controller.py",

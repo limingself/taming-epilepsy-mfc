@@ -222,7 +222,8 @@
       "publication_pdf": "publication/figures/Figure_8.pdf"
     },
     "9": {
-      "description": "Comparison of four actuator rankings",
+      "description": "HUP060: four rankings of 13 actuator contacts; clinical coverage, distance to reference across paired noise sets, and primary command RMS",
+      "redraw_script": "publication/fig9/replot.py",
       "publication_pdf": "publication/figures/Figure_9.pdf"
     },
     "S1": {

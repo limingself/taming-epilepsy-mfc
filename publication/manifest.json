@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "source": "Final Overleaf source archive (2026-11-30), not redistributed.",
+  "source": "2026-11-30 base archive. Only Figure 9 is superseded by the 2026-12-07 section 3.2.6 revision; manuscripts are not redistributed.",
   "source_zip_sha256": "e8199f060a91b118c2da5498474b2d95e0f8255170efe4cc9cc8a63937d0d423",
   "manuscript_member": "main_physicaD_elsarticle.tex",
   "manuscript_sha256": "8e00576b566c56234066f5f0aecd8fe555b6a27cc7ce9384ffc4850ff9b39262",
   "figure9_score_sources_lf_sha256": {
-    "fig9/primary.csv": "51154d8f3abf11c33d340a4ff0bdc14bd12fc7e4dbd93d889f4fe104bb9417f0",
+    "fig9/primary.csv": "791e9fb3171c9d081a7a8f44299d900e40f1cf309a9c7d0d16babdd0dba658ff",
     "fig9/paired_banks.csv": "0b6b89d0837247189c25144c5768bf2aabe67e20f41f540f51c50e09f5750b2e"
   },
   "representative_contacts": [
@@ -160,8 +160,13 @@
       "file": "figures/Figure_9.pdf",
       "archive_member": "Figure/Figure_9.pdf",
       "source_sha256": "581168e8895e14394d08b230d8197009d284766692f7feec13903f146c061e24",
-      "released_sha256": "581168e8895e14394d08b230d8197009d284766692f7feec13903f146c061e24",
-      "related_source": "publication/fig9/replot.py from the four original aggregate rows and 12 method-bank rows; publication/fig9/rescore.py verifies those scores from restricted frozen trajectories. The submitted PDF uses the Overleaf source artwork, with three TeX viewports."
+      "released_sha256": "4f5763b2b211bab14b68261813efdf8e4438aa2d14f0a1685f388bb84e7de80e",
+      "revision": {
+        "date": "2026-12-07",
+        "source_zip_sha256": "936b03a65fee7e975fee69016d56b547bb2844ca21a5fa6336de357179c05e29",
+        "archive_member": "Figure/Figure_9.pdf"
+      },
+      "related_source": "Single three-panel figure: clinical-label coverage, two W1 distances with min-max ranges over three paired noise banks, and primary-bank command RMS. publication/fig9/replot.py draws from public aggregate data; rescore.py independently checks the control scores using authorized frozen evaluations."
     },
     {
       "id": "S1",

@@ -2,7 +2,7 @@
 
 [交付清单：逐文件用途、三例结果与数学原理](docs/DELIVERY_ZH.md)。第一次接手建议先读清单的前两节，再按图号查代码。
 
-**从这里开始：[中文代码与方法交接报告](docs/METHODS_ZH.md)**。本仓库以 2026-11-30 的 Physica D 终稿为准；[图表清单](publication/manifest.json)逐项对应主图 1–9、附图 S1–S5 和公开数值表。论文不随代码重新发布。
+**从这里开始：[中文代码与方法交接报告](docs/METHODS_ZH.md)**。本仓库的基准是 2026-11-30 的 Physica D 终稿；论文图 9 已跟随 2026-12-07 定稿更新。[图表清单](publication/manifest.json)逐项对应主图 1–9、附图 S1–S5 和公开数值表。论文不随代码重新发布。
 
 ## 第一次运行
 
@@ -34,7 +34,7 @@ python -B publication/redraw_supplement.py --figure S4 --input PATH/TO/HUP065_ev
 
 | 想做什么 | 从哪里开始 |
 |---|---|
-| 修改通道选择（多频段 PLV、连通骨架、中心性和输入预算） | [网络代码](part1_network/part1_model.py)，[阈值和权重](part1_network/config.yaml)，[中心性比较](publication/fig9/) |
+| 修改通道选择（多频段 PLV、连通骨架、中心性和输入预算） | [网络代码](part1_network/part1_model.py)，[阈值和权重](part1_network/config.yaml)，[论文图 9：四种中心性排序的临床覆盖、分布距离和命令 RMS](publication/fig9/replot.py) |
 | 修改 HUP060 动力学或复查 4 个嵌套预测器 | [拟合与输入说明](part2_rc_sde/README.md)，[消融重拟合](part2_rc_sde/refit_nested_ablation.py) |
 | 修改均值场控制器、偏差反馈、辅助 critic 或 MPC | [控制入口](part3_mfc/part3_model.py)，[科学内核](part3_mfc/model_core.py)，[训练程序](part3_mfc/train_full_wgangp.py)，[MPC](part3_mfc/TRACKING_MPC.md) |
 | 从独立获取的记录准备 HUP065/HUP080、重训并评估 | [病例复现实验](patient_extensions/single_window_replay/README.md)，[数据获取与范围](DATA_NOTICE.md) |

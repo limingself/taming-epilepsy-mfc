@@ -2,7 +2,7 @@
 
 本文给接手本项目的同学。盘点基准是 [Git 提交 16405d2](https://github.com/limingself/taming-epilepsy-mfc/tree/16405d2899e048393c732b472236b53e0de8a2dc) 的 **279 个受版本控制的文件**；本清单是随后新增的第 280 项。原始 EDF、本机私有训练目录、编辑器缓存不属于交付物。相对链接从本文件所在的 docs 目录出发，在完整克隆中可直接打开。
 
-**怎么读：** 想复现实验，先读[操作报告](METHODS_ZH.md)；想知道“某个文件是什么”，在下方按文件名搜索；想改算法，先看本清单的数学说明，再跳到相应实现。经核对，以 publication 的终稿编号、哈希和病例表为发表结果的依据；历史文件名中的数字不是论文图号。
+**怎么读：** 想复现实验，先读[操作报告](METHODS_ZH.md)；想知道“某个文件是什么”，在下方按文件名搜索；想改算法，先看本清单的数学说明，再跳到相应实现。上面的文件计数是历史快照；[论文图 9](../publication/figures/Figure_9.pdf) 及其绘图入口已按 2026-12-07 定稿更新。请按 publication 清单中的论文图号查找，不按历史 Python 文件名猜图号。
 
 快捷定位：[每例结果](#patients) · [数学方法](#math) · [逐文件字典](#files)；若只关心某张图，搜索 `Figure_S4.pdf` 或 `Figure_6.pdf` 即可。
 
@@ -143,9 +143,9 @@ $$
 | [publication/test_reproduce.py](../publication/test_reproduce.py) | 为图序、文件损坏、错误源压缩包和意外覆盖等情况设置的自动测试。 |
 | [publication/redraw_supplement.py](../publication/redraw_supplement.py) | 重画附图 S3/S4/S5；S3 读公开标量，S4/S5 需对应病例的评价包，还可与原稿比图。 |
 | [publication/s3_model_log_figure.py](../publication/s3_model_log_figure.py) | 把实际训练日志标量排成 S3 的八面板。用途是读训练过程，不是新跑 1,000 步。 |
-| [publication/fig9/primary.csv](../publication/fig9/primary.csv) | 四种选点排序在主噪声组的指标和覆盖情况，供图 9 主比较。 |
-| [publication/fig9/paired_banks.csv](../publication/fig9/paired_banks.csv) | 四种排序 × 三组配对噪声的 12 行评价；三组不是三次独立训练。 |
-| [publication/fig9/replot.py](../publication/fig9/replot.py) | 从这两张表真实重建图 9 并排成终稿版面；可选比较文字及像素。 |
+| [publication/fig9/primary.csv](../publication/fig9/primary.csv) | 四种排序各一行：13 个直接输入、SOZ/切除标签的重叠与并集计数、主噪声组的逐时及占据距离和命令 RMS。 |
+| [publication/fig9/paired_banks.csv](../publication/fig9/paired_banks.csv) | 四种排序 × 三组配对噪声的 12 行评价；面板 (b) 的黑线取同一排序、同一距离在三组中的最小至最大值，不是置信区间。 |
+| [publication/fig9/replot.py](../publication/fig9/replot.py) | 从两张公开表直接绘制 (a) 临床覆盖、(b) 到参考的分布距离、(c) 命令 RMS 的横排单页图。 |
 | [publication/fig9/rescore.py](../publication/fig9/rescore.py) | 从授权的冻结配对轨迹重算图 9 分数，与已发布 4+12 行表对账，不重新训练排序策略。 |
 | [publication/tables/controller_checkpoints_and_metrics.csv](../publication/tables/controller_checkpoints_and_metrics.csv) | 可发布的 HUP060 控制组件比较及选中检查点摘要；并非权重本体或扩展病例消融。 |
 | [publication/tables/hup060_baseline_results_by_seed.csv](../publication/tables/hup060_baseline_results_by_seed.csv) | 基准输入按随机种子分列的评价记录；需要了解随机基准的离散程度时读。 |
@@ -165,7 +165,7 @@ $$
 | [publication/figures/Figure_6.pdf](../publication/figures/Figure_6.pdf) | HUP060 控制器组件消融；检查偏差反馈、辅助 critic 及输入传播的作用。 |
 | [publication/figures/Figure_7.pdf](../publication/figures/Figure_7.pdf) | 其他控制策略、MPC、噪声与初态对照；不是移除预测图特征的实验。 |
 | [publication/figures/Figure_8.pdf](../publication/figures/Figure_8.pdf) | HUP060 功能图、中心性与 13 个直接输入位置。 |
-| [publication/figures/Figure_9.pdf](../publication/figures/Figure_9.pdf) | 四种执行器排序策略的比较；候选方案有相同的输入通道数。 |
+| [publication/figures/Figure_9.pdf](../publication/figures/Figure_9.pdf) | 2026-12-07 定稿：HUP060 四种中心性排序各选 13 个输入；按同一行比较临床覆盖、与参考的距离和命令幅度。 |
 | [publication/figures/Figure_S1.pdf](../publication/figures/Figure_S1.pdf) | HUP060 36 通道无控制预测分布，全通道保真度的图形检查。 |
 | [publication/figures/Figure_S2.pdf](../publication/figures/Figure_S2.pdf) | HUP060 全通道预测分布误差，补充 S1 的目视对比。 |
 | [publication/figures/Figure_S3.pdf](../publication/figures/Figure_S3.pdf) | Full 控制器 1,000 步训练曲线，不是全局收敛证明。 |
